@@ -217,14 +217,15 @@
 }
 
 @font-face  {
-  font-family: "Berkshire Swash";
-  src: url("../assets/keykeeper/BerkshireSwash-Regular.ttf") format("truetype");
+  font-family: "Granada Keykeeper";
+  src: url("../assets/keykeeper/GranadaKeykeeper.woff") format("woff");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 
 .site-header .brand-lockup.keeper-brand {
+  --keeper-rind: #cf394c;
   width: auto;
   max-width: none;
   flex: 0 1 auto;
@@ -264,31 +265,31 @@
 }
 
 .keeper-brand .keeper-title {
-  position: relative;
-  display: block;
-  margin: 0;
-  color: #ffda87;
+  margin: .10em 0 0 -.31em;
+  color: #f3ba4c;
   white-space: nowrap;
-  font: 400 clamp(29px,3.8vw,60px)/1.16 "Berkshire Swash",Georgia,serif;
-  letter-spacing: -.032em;
-  text-shadow: 0 2px #93612d,0 4px #082c23;
+  font: 400 clamp(58px,6.6vw,92px)/.94 "Granada Keykeeper",Georgia,serif;
+  letter-spacing: 0;
+}
+
+.keeper-initial,
+.keeper-seeded-word {
+  display: inline-block;
+  position: relative;
 }
 
 .keeper-initial {
-  display: inline-block;
-  transform-origin: 48% 68%;
+  transform-origin: 68% 60%;
 }
 
-.keeper-initial:after {
-  content: "";
+.keeper-arils {
   position: absolute;
-  top: .03em;
-  right: -.02em;
-  width: .22em;
-  height: .25em;
-  background: #fff2ba;
-  clip-path: polygon(50% 0,62% 35%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 36%);
-  opacity: 0;
+  top: .25em;
+  left: .05em;
+  width: .15em;
+  height: .144em;
+  fill: var(--keeper-rind);
+  pointer-events: none;
 }
 
 .keeper-playing .keeper-hop {
@@ -303,10 +304,6 @@
 
 .keeper-playing .keeper-initial {
   animation: keeper-open .95s both;
-}
-
-.keeper-playing .keeper-initial:after {
-  animation: keeper-glint .95s both;
 }
 
 @keyframes keeper-hop {
@@ -332,7 +329,7 @@
     transform: rotate(-12deg);
   }
   43%,52% {
-    transform: translate(3px,-1px) rotate(18deg);
+    transform: translate(7px,-2px) rotate(16deg);
   }
   74% {
     transform: rotate(-3deg);
@@ -352,15 +349,6 @@
   }
 }
 
-@keyframes keeper-glint {
-  0%,41%,82%,100% {
-    opacity: 0;
-  }
-  55%,62% {
-    opacity: 1;
-  }
-}
-
 @media (max-width:720px) {
   .site-header .brand-lockup.keeper-brand {
     flex: 1;
@@ -371,19 +359,16 @@
     width: clamp(42px,14vw,76px);
   }
   .keeper-brand .keeper-title {
-    font-size: clamp(19px,5.6vw,36px);
+    font-size: clamp(29px,11vw,61px);
   }
 }
 
 @media (prefers-reduced-motion:reduce) {
-  .keeper-playing .keeper-hop,.keeper-playing .keeper-arm,.keeper-playing .keeper-initial,.keeper-playing .keeper-initial:after {
+  .keeper-playing .keeper-hop,.keeper-playing .keeper-arm,.keeper-playing .keeper-initial {
     animation: none;
   }
   .keeper-playing .keeper-initial {
     color: #fff4ce;
-  }
-  .keeper-playing .keeper-initial:after {
-    opacity: 1;
   }
 }
 
@@ -392,7 +377,7 @@
     flex-direction: row;
   }
   .keeper-brand .keeper-title {
-    font-size: clamp(16px,5vw,19px);
+    font-size: clamp(27px,10.6vw,37px);
   }
   .keeper-brand .keeper-button {
     width: 37px;

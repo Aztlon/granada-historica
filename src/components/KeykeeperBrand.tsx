@@ -16,7 +16,7 @@ function KeykeeperIllustration() {
       <path d="m20 101 19-2m24 2 16 .3" fill="none" stroke="#f3bf72" strokeWidth="1.6"/>
       <path d="M21 63q-7 9-12 5" fill="none" stroke="#402735" strokeWidth="6"/><path d="M21 63q-7 9-12 5" fill="none" stroke="#d99866" strokeWidth="3"/>
       <path d="M11 68c-1-4-3-6-5-5-1 1 0 3 0 4-4-3-6 0-3 3-3 2 0 6 4 6 4 0 6-5 4-8z" fill="#ffdb9c" strokeWidth="1.8"/>
-      <use href="#fruit-body" fill="#cf394c" strokeWidth="2.6"/>
+      <use href="#fruit-body" fill="var(--keeper-rind)" strokeWidth="2.6"/>
       <path d="M19 54c2 14 8 26 21 30 18 6 36-3 45-18-2 15-14 27-32 27-22 0-35-16-34-39z" fill="#a72640" stroke="none"/>
       <use href="#fruit-body" fill="url(#rind-speckle)" stroke="none"/>
       <path d="M24 50c2-7 7-12 14-14m-17 20 1-2" fill="none" stroke="#fc917d" strokeWidth="3.3"/>
@@ -79,7 +79,15 @@ export function KeykeeperBrand({ locale }: { locale: Locale }) {
       >
         <KeykeeperIllustration />
       </button>
-      <h1 className="keeper-title" aria-label="Granada Histórica"><span className="keeper-initial">G</span>ranada Histórica</h1>
+      <h1 className="keeper-title" aria-label="Granada Histórica">
+        <span className="keeper-initial">g</span><span className="keeper-seeded-word">ranada histórica<svg
+          className="keeper-arils" viewBox="0 0 76 72" aria-hidden="true" focusable="false"
+        >
+          <path d="M37 1Q60 20 50 32Q39 44 26 34Q14 23 37 1Z" />
+          <path d="M16 39Q34 42 32 57Q31 72 16 70Q0 68 1 54Q2 43 16 39Z" />
+          <path d="M59 38Q75 40 75 55Q75 69 60 70Q44 71 44 57Q43 44 59 38Z" />
+        </svg></span>
+      </h1>
     </div>
   )
 }
