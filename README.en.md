@@ -2,9 +2,12 @@
 
 [Español](README.md) | **English**
 
-Granada Histórica is an interactive historical atlas that places a sourced,
-uncertainty-aware reconstruction of **Granada, c. 1492** over the modern city.
-The first release is deliberately focused on the final years of Nasrid Granada.
+Granada Histórica lets you explore the city around **1100, 1492, 1550, 1800
+and 1850**. The 1492 reconstruction contains 58 reviewed geometries. The other
+periods feature excavated sites, documented places and archival surveys.
+Open **Sources** to search all 151 audited works or browse those that document
+the selected year.
+[Open the atlas](https://aztlon.github.io/granada-historica/) · [Coverage by period](docs/MULTI-PERIOD-ATLAS-PLAN.md#job-5c-public-release)
 
 The map is intended to explain not only what may have occupied a place, but how
 securely its location and date are known, which evidence supports the

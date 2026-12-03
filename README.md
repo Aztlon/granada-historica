@@ -2,10 +2,12 @@
 
 **Español** | [English](README.en.md)
 
-Granada Histórica es un atlas histórico interactivo que superpone sobre la
-ciudad actual una reconstrucción documentada y consciente de la incertidumbre
-de **Granada hacia 1492**. La primera versión se centra deliberadamente en los
-últimos años de la Granada nazarí.
+Granada Histórica permite explorar la ciudad hacia **1100, 1492, 1550, 1800 y
+1850**. La reconstrucción de 1492 reúne 58 geometrías revisadas. En los demás
+periodos se pueden consultar excavaciones, lugares documentados y planos de
+archivo. El botón **Fuentes** permite buscar entre las 151 obras auditadas o
+consultar solo las que documentan el año seleccionado.
+[Abrir el atlas](https://aztlon.github.io/granada-historica/) · [Cobertura por periodo](docs/MULTI-PERIOD-ATLAS-PLAN.md#job-5c-public-release)
 
 El mapa pretende explicar no solo qué pudo haber ocupado un lugar, sino también
 con qué grado de certeza se conocen su ubicación y su fecha, qué pruebas

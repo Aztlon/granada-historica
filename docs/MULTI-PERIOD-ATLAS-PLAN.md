@@ -95,8 +95,8 @@ Run **5a** for automated validation and both builds, **5b** for browser walkthro
 
 - [x] Run `npm run validate:data`, `npm run periods:check`, `npm test`, `npm run build`, `npm run test:e2e` and `npm run test:e2e:internal`. Update the existing build checks to cover both public evidence and restricted review data.
 - [x] Test the three walkthroughs in Spanish and English, keyboard and touch navigation, source filters, deep links, and a place that disappears on a period change. Recheck existing 1492 place links and the five-stop QR pilot.
-- [ ] Record the preview URL, selectable stops, total catalog size, unique credible sources exposed, per-stop counts, exceptions, and build/test results here. After deployment, repeat the three walkthroughs against the public URL and record the release revision.
-- [ ] **Complete when** all credible catalog entries reconcile to the public Sources view, all supported stops can be explored in the release build, and the public walkthroughs pass. A full historical reconstruction for every stop can continue after this milestone.
+- [x] Record the preview URL, selectable stops, total catalog size, unique credible sources exposed, per-stop counts, exceptions, and build/test results here. After deployment, repeat the three walkthroughs against the public URL and record the release revision.
+- [x] **Complete when** all credible catalog entries reconcile to the public Sources view, all supported stops can be explored in the release build, and the public walkthroughs pass. A full historical reconstruction for every stop can continue after this milestone.
 
 ### Job 5a automated release checks
 
@@ -140,6 +140,30 @@ npm run build
 npm run test:e2e -- e2e/place-source-navigation.spec.ts e2e/source-catalog.spec.ts e2e/period-navigation.spec.ts e2e/period-slider.spec.ts e2e/m7.spec.ts --workers=1
 npm run sources:reconcile -- --grep "reconciles mapped places" --workers=1
 ```
+
+### Job 5c public release
+
+The public atlas lives on [GitHub Pages](https://aztlon.github.io/granada-historica/). To preview the working tree locally, run `npm run dev` and open the [development map](http://localhost:5173/granada-historica/).
+
+On 3 December 2026, GitHub Pages deployed revision `4cc99b3931d25a52c7ffabf237d97e9d1ead0150`. The release workflow passed lint, historical validation, all 122 unit tests, the public build checks and the post-deployment checks for the five pilot destinations. [Release commit](https://github.com/Aztlon/granada-historica/commit/4cc99b3931d25a52c7ffabf237d97e9d1ead0150) · [Pages deployment](https://github.com/Aztlon/granada-historica/actions/runs/47151435494)
+
+All 16 live browser checks passed. Both browsers completed Escuelas, the house-to-workshop transition and the Dalmau archive walkthrough in Spanish and English. Each browser also matched every catalog ID and its claims to the ledger for the whole catalog and each selectable year, and checked the number of places in each map layer.
+
+GitHub CI also passed on the release revision. It recorded 118 passing public browser cases and seven passing internal cases. The two opt-in map-count cases ran in the live suite. Three detailed internal cases run on Chromium only. [CI run](https://github.com/Aztlon/granada-historica/actions/runs/47151435380)
+
+| Selectable year | Distinct works | Places named by the sources | Source–place links | Places on the map | Reviewed geometries |
+|---|---:|---:|---:|---:|---:|
+| c. 1100 | 17 | 16 | 29 | 2 | 0 |
+| c. 1492 | 74 | 59 | 124 | 59 | 58 |
+| c. 1550 | 56 | 45 | 66 | 2 | 0 |
+| c. 1800 | 5 | 2 | 2 | 0 | 0 |
+| c. 1850 | 9 | 5 | 5 | 4 | 0 |
+
+The registry contains 151 distinct audited works, 175 evidence associations, zero pending works and zero holds. A work can count at several stops. Of the 151 works, 117 have evidence for a selectable stop and 34 are available only in the whole catalog. Twenty of those 34 have no assigned stop. The catalog also covers c. 1600 (9 works), c. 1900 (6) and c. 1940 (10). Twelve dated source–place links await those stops.
+
+The nine period-specific reference points identify documented sites. All 58 reviewed reconstruction geometries belong to c. 1492. At c. 1800, the map opens the dated archive records for the city and its territory. The 39 candidate geometries for c. 1550 remain in the internal review build.
+
+Repeat the production walkthroughs with `npm run test:e2e:live`. The checks use the deployed site and its normal basemap in desktop Chromium and mobile WebKit. Entry points are [Placeta de las Escuelas around 1100](https://aztlon.github.io/granada-historica/?period=c1100&feature=site.placeta-escuelas-1), [the Nasrid house around 1492](https://aztlon.github.io/granada-historica/?period=c1492&feature=site.horno-del-vidrio), [the workshop around 1550](https://aztlon.github.io/granada-historica/?period=c1550&feature=site.horno-del-vidrio) and [Dalmau’s Granada around 1800](https://aztlon.github.io/granada-historica/?period=c1800).
 
 ## Job 1b walkthrough handoff
 
@@ -293,4 +317,4 @@ To repeat the reconciliation, run `npm run build` followed by `npm run sources:r
 | 3 December 2026 | 4c · Complete | Updated the existing Saturday sync. Replaying the 2025 water study by DOI returned `source.ujaen-water-route-2025`. The independently located [Trillo article](https://doi.org/10.21071/meridies.vi10.11794) entered as pending, then appeared under `source.trillo-aynadamar-2012` at c. 1100 with a reciprocal link to `water.acequia-aynadamar`. Replaying both works produced zero additions. Coverage is 151 audited works and 175 associations. The sync lists four dating and nine location follow-ups, zero pending works and zero holds. Both builds, lint, 122 unit tests and six desktop/mobile Chrome checks passed. Next is 5a, release validation. |
 | 3 December 2026 | 5a · Complete | [Automated release checks](#job-5a-automated-release-checks) passed for both builds on the working tree based on `0b20f1e`. Next is 5b, the bilingual walkthrough and accessibility review. |
 | 3 December 2026 | 5b · Complete | [Bilingual walkthroughs and accessibility](#job-5b-bilingual-walkthroughs-and-accessibility) passed on the local release build. Next is 5c, deployment and live verification. |
-| 3 December 2026 | 5c · In progress | Deploy the public atlas to GitHub Pages. Repeat the three bilingual walkthroughs and reconcile the public catalog and map layers with the release ledger. |
+| 3 December 2026 | 5c · Complete | [Public release](#job-5c-public-release) at `4cc99b3`. All 16 live checks passed. The five-stop breadth milestone is complete. |
