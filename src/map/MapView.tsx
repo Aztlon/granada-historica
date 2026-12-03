@@ -151,6 +151,10 @@ const geometryFilter = (
   geometryType,
 ]
 
+const urbanExtentFilter: ExpressionSpecification = [
+  'in', ['get', 'subtype'], ['literal', ['late_nasrid_extent', 'urban_extent']],
+]
+
 const confidenceFilter = (confidence: Confidence): ExpressionSpecification => [
   '==',
   ['get', 'confidence_location'],
@@ -735,7 +739,7 @@ function addHistoricalLayers(map: Map) {
     source: SOURCE_ID,
     filter: allFilters(
       geometryFilter('Polygon'),
-      ['==', ['get', 'subtype'], 'late_nasrid_extent'],
+      urbanExtentFilter,
     ),
     paint: {
       'fill-color': CATEGORY_CONFIG.urban_structure.color,
@@ -749,7 +753,7 @@ function addHistoricalLayers(map: Map) {
     source: SOURCE_ID,
     filter: allFilters(
       geometryFilter('Polygon'),
-      ['==', ['get', 'subtype'], 'late_nasrid_extent'],
+      urbanExtentFilter,
     ),
     paint: {
       'line-color': CATEGORY_CONFIG.urban_structure.color,
@@ -765,7 +769,7 @@ function addHistoricalLayers(map: Map) {
     source: SOURCE_ID,
     filter: allFilters(
       geometryFilter('Polygon'),
-      ['!=', ['get', 'subtype'], 'late_nasrid_extent'],
+      ['!', urbanExtentFilter],
     ),
     paint: {
       'fill-color': CATEGORY_COLOR,
@@ -854,7 +858,7 @@ function addConfidenceAreaOutline(map: Map, confidence: Confidence, dasharray: n
     filter: allFilters(
       geometryFilter('Polygon'),
       confidenceFilter(confidence),
-      ['!=', ['get', 'subtype'], 'late_nasrid_extent'],
+      ['!', urbanExtentFilter],
     ),
     paint: {
       'line-color': CATEGORY_COLOR,
@@ -1104,7 +1108,7 @@ function applyMapState(
     'historical-urban-extent-fill',
     allFilters(
       geometryFilter('Polygon'),
-      ['==', ['get', 'subtype'], 'late_nasrid_extent'],
+      urbanExtentFilter,
       categories,
     ),
   )
@@ -1112,7 +1116,7 @@ function applyMapState(
     'historical-urban-extent-outline',
     allFilters(
       geometryFilter('Polygon'),
-      ['==', ['get', 'subtype'], 'late_nasrid_extent'],
+      urbanExtentFilter,
       categories,
     ),
   )
@@ -1120,7 +1124,7 @@ function applyMapState(
     'historical-area-fill',
     allFilters(
       geometryFilter('Polygon'),
-      ['!=', ['get', 'subtype'], 'late_nasrid_extent'],
+      ['!', urbanExtentFilter],
       categories,
     ),
   )
@@ -1130,7 +1134,7 @@ function applyMapState(
       allFilters(
         geometryFilter('Polygon'),
         confidenceFilter(confidence),
-        ['!=', ['get', 'subtype'], 'late_nasrid_extent'],
+        ['!', urbanExtentFilter],
         categories,
       ),
     )
@@ -1314,7 +1318,7 @@ function buildAreaLabelCollection(
     if (!geometry || (geometry.type !== 'Polygon' && geometry.type !== 'MultiPolygon')) {
       continue
     }
-    if (feature.properties?.subtype === 'late_nasrid_extent') continue
+    if (['urban_extent', 'late_nasrid_extent'].includes(feature.properties?.subtype)) continue
 
     const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates
     const largest = polygons.reduce((current, candidate) =>

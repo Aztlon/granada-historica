@@ -102,8 +102,8 @@ describe('compatibilidad del periodo c. 1492', () => {
     const catalog = stableEntityCatalogSchema.parse(entitiesJson)
     const featureIds = new Set([...periodFeatures.map(feature => feature.id), ...publicStates.filter(state => state.state === 'mapped').map(state => state.place_id)])
 
-    expect(catalog.entities).toHaveLength(71)
-    expect(catalog.entities.filter((entity) => entity.feature_id !== null)).toHaveLength(59)
+    expect(catalog.entities).toHaveLength(96)
+    expect(catalog.entities.filter((entity) => entity.feature_id !== null)).toHaveLength(84)
     expect(catalog.entities.every((entity) => !entity.id.startsWith('gaz.'))).toBe(true)
     expect(catalog.entities.find((entity) => entity.gazetteer_id === 'gaz.gate.pesas')?.id)
       .toBe('gate.pesas')

@@ -157,6 +157,301 @@
     "source.amgr-cartografia-28-1898"
   ],
   "reviews": {
+    "source.ign-planimetria-granada": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "context",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            [
+              1867,
+              1868
+            ]
+          ],
+          "represented_dates": "1867–1868",
+          "place_ids": [
+            "quarter.san-lazaro",
+            "quarter.san-juan-dios",
+            "quarter.sagrario",
+            "quarter.san-anton"
+          ],
+          "geographic_scope": "Barrios de Granada",
+          "supports": "Identifica las calles y manzanas occidentales.",
+          "locator": "Planimetría urbana, zonas levantadas",
+          "uncertainty": "Los límites entre barrios son aproximados."
+        }
+      ]
+    },
+    "source.junta-violon-2005": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "context",
+          "stop_ids": [
+            "c1100",
+            "c1550",
+            "c1800",
+            "c1850"
+          ],
+          "historical_basis": [
+            [
+              1001,
+              1200
+            ],
+            1751,
+            [
+              1901,
+              2000
+            ]
+          ],
+          "represented_dates": "Edad Media, 1751 y siglo XX",
+          "place_ids": [
+            "water.genil"
+          ],
+          "geographic_scope": "Margen izquierda del Genil, Violón",
+          "supports": "Distingue fases medievales, el diseño de 1751 y el reencauzamiento contemporáneo.",
+          "locator": "Paseo del Violón, secuencia del muro de ribera",
+          "uncertainty": "Los extremos y las orillas exactas son aproximados.",
+          "context_for": {
+            "c1100": "Distingue fases medievales, el diseño de 1751 y el reencauzamiento contemporáneo.",
+            "c1550": "Distingue fases medievales, el diseño de 1751 y el reencauzamiento contemporáneo.",
+            "c1800": "Distingue fases medievales, el diseño de 1751 y el reencauzamiento contemporáneo.",
+            "c1850": "Distingue fases medievales, el diseño de 1751 y el reencauzamiento contemporáneo."
+          }
+        }
+      ]
+    },
+    "source.junta-san-jose-baja-2009": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "context",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1791
+          ],
+          "represented_dates": "1791",
+          "place_ids": [
+            "water.darro"
+          ],
+          "geographic_scope": "Puerta Real",
+          "supports": "Distingue los tramos cubiertos y la ampliación propuesta.",
+          "locator": "§ 3, Puerta Real",
+          "uncertainty": "Los extremos y las orillas exactas son aproximados.",
+          "context_for": {
+            "c1800": "Distingue los tramos cubiertos y la ampliación propuesta."
+          }
+        }
+      ]
+    },
+    "source.seco-cenete-1966": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1600
+            ]
+          ],
+          "represented_dates": "Siglo XVI",
+          "place_ids": [
+            "quarter.zenete"
+          ],
+          "geographic_scope": "Ladera entre Elvira y Monaita",
+          "supports": "Identifica el arrabal y su eje viario.",
+          "locator": "pp. 43–49, Mármol, habices y calle del Zenete",
+          "uncertainty": "El borde se interpola alrededor de la calle documentada."
+        }
+      ]
+    },
+    "source.martinez-visita-albaicin": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1561,
+            1569
+          ],
+          "represented_dates": "1561 y 1569",
+          "place_ids": [
+            "urban.albaicin",
+            "quarter.san-cristobal",
+            "quarter.alcazaba-qadima",
+            "quarter.san-jose",
+            "quarter.san-nicolas",
+            "quarter.albayyazin",
+            "quarter.san-juan-reyes",
+            "quarter.axares",
+            "quarter.san-bartolome",
+            "quarter.san-gregorio-alto",
+            "quarter.san-luis",
+            "quarter.rauda",
+            "quarter.san-martin",
+            "quarter.san-blas"
+          ],
+          "geographic_scope": "Albaicín de Granada",
+          "supports": "p. 263, plano del vecindario de 1561.",
+          "locator": "p. 263, plano del vecindario de 1561",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos.",
+          "context_for": {
+            "c1550": "Los hitos parroquiales sitúan los núcleos en torno a 1550. Las fechas de los documentos se indican en la ficha."
+          }
+        }
+      ]
+    },
+    "source.nunez-mezquitas-albaicin": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1501,
+            1527
+          ],
+          "represented_dates": "1501 y 1527",
+          "place_ids": [
+            "urban.albaicin",
+            "quarter.san-cristobal",
+            "quarter.albayyazin",
+            "quarter.san-bartolome",
+            "quarter.san-gregorio-alto",
+            "quarter.san-luis",
+            "quarter.rauda",
+            "quarter.san-martin",
+            "quarter.san-blas"
+          ],
+          "geographic_scope": "Albaicín de Granada",
+          "supports": "PDF pp. 10–12, reparto y habices de 1527.",
+          "locator": "PDF pp. 10–12, reparto y habices de 1527",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos.",
+          "context_for": {
+            "c1550": "Los hitos parroquiales sitúan los núcleos en torno a 1550. Las fechas de los documentos se indican en la ficha."
+          }
+        }
+      ]
+    },
+    "source.granada-santos-justo-pastor": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1799
+            ]
+          ],
+          "represented_dates": "1501–1799",
+          "place_ids": [
+            "quarter.santos-justo-pastor"
+          ],
+          "geographic_scope": "Ciudad baja de Granada",
+          "supports": "emplazamiento anterior junto a la Encarnación.",
+          "locator": "emplazamiento anterior junto a la Encarnación",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
+        }
+      ]
+    },
+    "source.junta-realejo-sondeos-2006": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1497,
+              1568
+            ]
+          ],
+          "represented_dates": "1497–1568",
+          "place_ids": [
+            "urban.lower-medina",
+            "quarter.alfajjarin",
+            "quarter.antequeruela"
+          ],
+          "geographic_scope": "Ciudad baja de Granada",
+          "supports": "p. 1666, San Cecilio, Campo del Príncipe y cerca sur.",
+          "locator": "p. 1666, San Cecilio, Campo del Príncipe y cerca sur",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
+        }
+      ]
+    },
+    "source.gamiz-panoramicas-2008": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1567
+            ]
+          ],
+          "represented_dates": "1501–1567",
+          "place_ids": [
+            "urban.lower-medina",
+            "quarter.san-ildefonso"
+          ],
+          "geographic_scope": "Ciudad baja de Granada",
+          "supports": "cap. 3, Triunfo y San Ildefonso.",
+          "locator": "cap. 3, Triunfo y San Ildefonso",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
+        }
+      ]
+    },
+    "source.luna-magdalena-1980": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1508,
+              1561
+            ]
+          ],
+          "represented_dates": "1508–1561",
+          "place_ids": [
+            "urban.lower-medina",
+            "quarter.sagrario",
+            "quarter.ramla"
+          ],
+          "geographic_scope": "Ciudad baja de Granada",
+          "supports": "pp. 188–198, Mesones, habices y padrones.",
+          "locator": "pp. 188–198, Mesones, habices y padrones",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
+        }
+      ]
+    },
     "source.hidalgo-elites-2019": {
       "status": "audited",
       "associations": [
@@ -537,6 +832,26 @@
           "supports": "La excavación distingue el rectángulo primitivo de la nave y el altar de las capillas añadidas.",
           "locator": "P. 119, il. 5, nave central y anexos",
           "uncertainty": "El contorno interior simplifica los encuentros con los pilares."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1526
+          ],
+          "context_for": {
+            "c1550": "La fábrica documentada en el primer tercio del XVI seguía en uso parroquial a mediados de siglo."
+          },
+          "represented_dates": "Primer tercio del siglo XVI",
+          "place_ids": [
+            "quarter.san-luis"
+          ],
+          "geographic_scope": "San Luis · nave y capilla mayor",
+          "supports": "La excavación distingue el rectángulo primitivo de la nave y el altar de las capillas añadidas.",
+          "locator": "P. 119, il. 5, nave central y anexos",
+          "uncertainty": "El hito sitúa el núcleo. El límite del barrio es aproximado."
         }
       ]
     },
@@ -562,6 +877,26 @@
           "supports": "El alminar exento de la mezquita de los Morabitos recibió un cuerpo de campanas hacia 1525.",
           "locator": "Alminar y cuerpo de campanas hacia 1525",
           "uncertainty": "El levantamiento sitúa la base de la torre."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1525
+          ],
+          "context_for": {
+            "c1550": "La fábrica documentada en el primer tercio del XVI seguía en uso parroquial a mediados de siglo."
+          },
+          "represented_dates": "Primer tercio del siglo XVI",
+          "place_ids": [
+            "quarter.san-jose"
+          ],
+          "geographic_scope": "San José · alminar y campanario",
+          "supports": "El alminar exento de la mezquita de los Morabitos recibió un cuerpo de campanas hacia 1525.",
+          "locator": "Alminar y cuerpo de campanas hacia 1525",
+          "uncertainty": "El hito sitúa el núcleo. El límite del barrio es aproximado."
         }
       ]
     },
@@ -914,6 +1249,27 @@
           "supports": "Relaciona los talleres extramuros con la puerta y distingue la reforma del siglo XVII.",
           "locator": "Alfares desde 1517, guerra de 1568–1570 y reformas",
           "uncertainty": "El giro interior en 1550 queda sin trazar."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1517,
+              1560
+            ]
+          ],
+          "represented_dates": "Desde 1517",
+          "place_ids": [
+            "urban.albaicin",
+            "quarter.fajalauza"
+          ],
+          "geographic_scope": "Albaicín de Granada",
+          "supports": "Alfares extramuros desde 1517.",
+          "locator": "Alfares extramuros desde 1517",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
         }
       ]
     },
@@ -1173,6 +1529,26 @@
           "supports": "La superposición localiza el patio y las naves centrales del oratorio.",
           "locator": "Pp. 51–53, figs. 4–5",
           "uncertainty": "El trazado de las dependencias añadidas antes de 1565 sigue abierto."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1527,
+              1560
+            ]
+          ],
+          "represented_dates": "Uso colegial anterior a la nueva obra de 1565",
+          "place_ids": [
+            "quarter.albayyazin"
+          ],
+          "geographic_scope": "Atrio y oratorio del Salvador, Albaicín",
+          "supports": "La superposición localiza el patio y las naves centrales del oratorio.",
+          "locator": "Pp. 51–53, figs. 4–5",
+          "uncertainty": "El hito sitúa el núcleo. El límite del barrio es aproximado."
         }
       ]
     },
@@ -1628,6 +2004,30 @@
           "supports": "Documenta el ensanche del eje norte-sur y las posteriores alteraciones de alineación.",
           "locator": "PDF p. 5, reforma de Elvira en noviembre de 1548",
           "uncertainty": "La anchura y el avance de las obras por manzana en 1550 quedan abiertos."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1548
+            ]
+          ],
+          "represented_dates": "1501–1548",
+          "place_ids": [
+            "urban.lower-medina",
+            "quarter.san-andres",
+            "quarter.santiago",
+            "quarter.san-gil",
+            "quarter.santos-justo-pastor"
+          ],
+          "geographic_scope": "Ciudad baja de Granada",
+          "supports": "PDF p. 5, parroquias del eje de Elvira y ordenanzas.",
+          "locator": "PDF p. 5, parroquias del eje de Elvira y ordenanzas",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
         }
       ]
     },
@@ -2956,6 +3356,27 @@
           "supports": "Se documentan dos hornos en Jarrería y uno en Salvador. Sus fases de producción alcanzan el siglo XVI.",
           "locator": "Pp. 676–677, 680–681 y 684, inventario de solares y síntesis.",
           "uncertainty": "Los solares actuales aproximan la localización. Se desconoce la extensión industrial entre ellos."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1600
+            ]
+          ],
+          "represented_dates": "1501–1600",
+          "place_ids": [
+            "quarter.alfajjarin",
+            "site.realejo-potteries"
+          ],
+          "geographic_scope": "Ciudad baja de Granada",
+          "supports": "pp. 676–677, 680–681 y 684, Jarrería y Salvador.",
+          "locator": "pp. 676–677, 680–681 y 684, Jarrería y Salvador",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
         }
       ]
     },
@@ -3088,6 +3509,55 @@
           "supports": "La primera campaña levantó la capilla mayor y los dos tramos contiguos entre 1528 y 1539.",
           "locator": "San Miguel Bajo, figs. 8–9, dos campañas",
           "uncertainty": "Falta precisar la línea de separación de las campañas."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1492,
+              1550
+            ]
+          ],
+          "represented_dates": "1492–1550",
+          "place_ids": [
+            "urban.lower-medina",
+            "quarter.sagrario",
+            "quarter.san-matias"
+          ],
+          "geographic_scope": "Ciudad baja de Granada",
+          "supports": "Fig. 6 y fig. 17, San Matías, Pavaneras y conclusiones.",
+          "locator": "Fig. 6 y fig. 17, San Matías, Pavaneras y conclusiones",
+          "uncertainty": "Los hitos documentan los núcleos. Los límites son interpretativos."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1528,
+              1539
+            ],
+            [
+              1551,
+              1556
+            ]
+          ],
+          "context_for": {
+            "c1550": "Las campañas delimitan la parte ya construida en 1550."
+          },
+          "represented_dates": "Campañas de 1528–1539 y 1551–1556",
+          "place_ids": [
+            "quarter.alcazaba-qadima"
+          ],
+          "geographic_scope": "San Miguel Bajo · cabecera y primeros tramos",
+          "supports": "La primera campaña levantó la capilla mayor y los dos tramos contiguos entre 1528 y 1539.",
+          "locator": "San Miguel Bajo, figs. 8–9, dos campañas",
+          "uncertainty": "El hito sitúa el núcleo. El límite del barrio es aproximado."
         }
       ]
     },
@@ -3329,7 +3799,10 @@
             "c1492",
             "c1550"
           ],
-          "historical_basis": ["medieval_granada", "post_conquest"],
+          "historical_basis": [
+            "medieval_granada",
+            "post_conquest"
+          ],
           "represented_dates": "Mezquita anterior, consagración y sustitución desde 1520",
           "place_ids": [
             "religious.san-juan-reyes"
@@ -3338,6 +3811,25 @@
           "supports": "Documenta la consagración de la mezquita y su demolición en 1520 para levantar la iglesia, conservando el alminar.",
           "locator": "Secuencia de consagración y demolición",
           "uncertainty": "El alminar conservado es una pieza heredada dentro de la construcción cristiana."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1492",
+            "c1550"
+          ],
+          "historical_basis": [
+            "medieval_granada",
+            "post_conquest"
+          ],
+          "represented_dates": "Mezquita anterior, consagración y sustitución desde 1520",
+          "place_ids": [
+            "quarter.san-juan-reyes"
+          ],
+          "geographic_scope": "Iglesia de San Juan de los Reyes",
+          "supports": "Documenta la consagración de la mezquita y su demolición en 1520 para levantar la iglesia, conservando el alminar.",
+          "locator": "Secuencia de consagración y demolición",
+          "uncertainty": "El hito sitúa el núcleo. El límite del barrio es aproximado."
         }
       ]
     },
@@ -3349,7 +3841,12 @@
           "stop_ids": [
             "c1550"
           ],
-          "historical_basis": [[1540, 1559]],
+          "historical_basis": [
+            [
+              1540,
+              1559
+            ]
+          ],
           "represented_dates": "Ampliación de 1540–1559",
           "place_ids": [
             "religious.san-cristobal"
@@ -3364,7 +3861,9 @@
           "stop_ids": [
             "c1800"
           ],
-          "historical_basis": [1804],
+          "historical_basis": [
+            1804
+          ],
           "represented_dates": "Daños en la torre, 1804",
           "place_ids": [
             "religious.san-cristobal"
@@ -3373,6 +3872,26 @@
           "supports": "El terremoto de 1804 afectó a la torre y ofrece un hito fechado para la comparación.",
           "locator": "Ficha municipal, párrafo sobre la torre",
           "uncertainty": "La ficha menciona también un daño anterior por rayo en 1577."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1540,
+              1559
+            ]
+          ],
+          "represented_dates": "Ampliación de 1540–1559",
+          "place_ids": [
+            "quarter.san-cristobal"
+          ],
+          "geographic_scope": "Iglesia de San Cristóbal",
+          "supports": "Describe la sustitución de una mezquita y la ampliación con armaduras de madera entre 1540 y 1559.",
+          "locator": "Descripción histórica del templo",
+          "uncertainty": "El hito sitúa el núcleo. El límite del barrio es aproximado."
         }
       ]
     },
@@ -3916,7 +4435,10 @@
             "c1100",
             "c1492"
           ],
-          "historical_basis": ["zirid", "medieval_granada"],
+          "historical_basis": [
+            "zirid",
+            "medieval_granada"
+          ],
           "represented_dates": "Puerta de la cerca zirí, pervivencia medieval",
           "place_ids": [
             "gate.monaita"
@@ -3925,6 +4447,26 @@
           "supports": "Identifica Monaita como entrada principal de la Alcazaba Qadima, describe su dispositivo defensivo y sitúa las amenazas de demolición en el siglo XIX, apoyando su presencia material anterior.",
           "locator": "Historia y conservación de la puerta",
           "uncertainty": "Distinguir la entrada primitiva de las reformas y riesgos de derribo posteriores."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            [
+              1801,
+              1900
+            ]
+          ],
+          "represented_dates": "Siglo XIX",
+          "place_ids": [
+            "gate.monaita"
+          ],
+          "geographic_scope": "Puerta Monaita",
+          "supports": "Documenta la conservación de la puerta.",
+          "locator": "Historia de la puerta",
+          "uncertainty": "El punto marca el acceso."
         }
       ]
     },
@@ -5305,6 +5847,58 @@
           "supports": "Distingue parcelas cultivadas y manzanas edificadas.",
           "locator": "Plano de 1853, parcelas al oeste de San Antón",
           "uncertainty": "La envolvente representa una parte del espacio agrícola."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.alcazaba-qadima",
+            "quarter.albayyazin",
+            "urban.lower-medina",
+            "urban.albaicin"
+          ],
+          "geographic_scope": "Ciudad baja y Albaicín",
+          "supports": "Sitúa los barrios, las vías y la transición de la ciudad a las huertas.",
+          "locator": "Plano de 1853",
+          "uncertainty": "Los límites entre barrios son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.san-lazaro",
+            "quarter.san-ildefonso",
+            "quarter.san-juan-dios",
+            "quarter.san-andres",
+            "quarter.santos-justo-pastor",
+            "quarter.sagrario",
+            "quarter.san-anton",
+            "quarter.san-matias",
+            "quarter.las-angustias",
+            "quarter.san-cristobal",
+            "quarter.san-bartolome",
+            "quarter.san-gregorio-alto",
+            "quarter.san-luis",
+            "quarter.san-nicolas",
+            "quarter.san-jose",
+            "quarter.san-juan-reyes"
+          ],
+          "geographic_scope": "Barrios de Granada",
+          "supports": "Relaciona las manzanas edificadas con los hitos de cada barrio.",
+          "locator": "Plano topográfico de 1853",
+          "uncertainty": "Los límites entre barrios son aproximados."
         }
       ]
     },
@@ -5795,6 +6389,88 @@
           "supports": "Sitúa la trama edificada respecto a las iglesias y al Campo del Príncipe.",
           "locator": "Fig. 1.101, claves 77 y 79",
           "uncertainty": "El perímetro del barrio es aproximado."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.alcazaba-qadima",
+            "quarter.albayyazin",
+            "urban.lower-medina",
+            "urban.albaicin"
+          ],
+          "geographic_scope": "Ciudad baja y Albaicín",
+          "supports": "Sitúa los barrios, las vías y la transición de la ciudad a las huertas.",
+          "locator": "Fig. 1.101",
+          "uncertainty": "Los límites entre barrios son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "1796",
+          "place_ids": [
+            "quarter.san-lazaro",
+            "quarter.san-ildefonso",
+            "quarter.sagrario",
+            "quarter.ramla",
+            "quarter.san-anton",
+            "quarter.san-matias",
+            "quarter.las-angustias",
+            "quarter.alfajjarin",
+            "quarter.antequeruela",
+            "quarter.san-cristobal",
+            "quarter.alcazaba-qadima",
+            "quarter.san-nicolas",
+            "quarter.albayyazin",
+            "quarter.axares"
+          ],
+          "geographic_scope": "Barrios de la ciudad baja y el Albaicín",
+          "supports": "La trama y los hitos permiten situar los núcleos edificados.",
+          "locator": "Fig. 1.069a, plano de Dalmau",
+          "uncertainty": "Los deslindes entre barrios son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.san-lazaro",
+            "quarter.san-ildefonso",
+            "quarter.san-juan-dios",
+            "quarter.san-andres",
+            "quarter.santos-justo-pastor",
+            "quarter.sagrario",
+            "quarter.san-anton",
+            "quarter.san-matias",
+            "quarter.las-angustias",
+            "quarter.san-cristobal",
+            "quarter.san-bartolome",
+            "quarter.san-gregorio-alto",
+            "quarter.san-luis",
+            "quarter.san-nicolas",
+            "quarter.san-jose",
+            "quarter.san-juan-reyes"
+          ],
+          "geographic_scope": "Barrios de Granada",
+          "supports": "Relaciona las manzanas edificadas con los hitos de cada barrio.",
+          "locator": "Fig. 1.101",
+          "uncertainty": "Los límites entre barrios son aproximados."
         }
       ]
     },
@@ -6007,6 +6683,55 @@
           "supports": "Dalmau dibuja una cortina desde el entorno de Fajalauza hasta un quiebro entre las huertas.",
           "locator": "MR/45/1, Cerca del Albaicín · tramo de Fajalauza",
           "uncertainty": "La puerta sirve de anclaje local."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "1796",
+          "place_ids": [
+            "urban.granada-extent",
+            "urban.lower-medina",
+            "urban.albaicin"
+          ],
+          "geographic_scope": "Granada, ciudad baja y Albaicín",
+          "supports": "Localiza los frentes edificados, el paisaje de huertas y el recinto palatino.",
+          "locator": "MR/45/1, plano general",
+          "uncertainty": "Los límites exteriores e interiores son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "1796",
+          "place_ids": [
+            "quarter.san-lazaro",
+            "quarter.san-ildefonso",
+            "quarter.sagrario",
+            "quarter.ramla",
+            "quarter.san-anton",
+            "quarter.san-matias",
+            "quarter.las-angustias",
+            "quarter.alfajjarin",
+            "quarter.antequeruela",
+            "quarter.san-cristobal",
+            "quarter.alcazaba-qadima",
+            "quarter.san-nicolas",
+            "quarter.albayyazin",
+            "quarter.axares"
+          ],
+          "geographic_scope": "Barrios de la ciudad baja y el Albaicín",
+          "supports": "La trama y los hitos permiten situar los núcleos edificados.",
+          "locator": "MR/45/1, manzanas y edificios",
+          "uncertainty": "Los deslindes entre barrios son aproximados."
         }
       ]
     },

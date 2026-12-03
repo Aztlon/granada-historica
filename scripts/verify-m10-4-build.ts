@@ -2,6 +2,7 @@ import { readdir, readFile, stat } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { basename, resolve } from 'node:path'
 import ts from 'typescript'
+import { packAssociation } from '../src/data/catalogEncoding.ts'
 import { deepStrictEqual } from 'node:assert/strict'
 import { buildSourceIndexes } from './place-period-sources.ts'
 import candidate from '../data/research/c1550/m10.5-candidate.json' with { type: 'json' }
@@ -25,7 +26,9 @@ const { catalog } = buildSourceIndexes()
 function verifyCatalog(node: ts.Node): boolean {
   if (ts.isObjectLiteralExpression(node) && node.properties.some(prop =>
     prop.name && ts.isStringLiteralLike(prop.name) && Object.hasOwn(catalog, prop.name.text))) {
-    deepStrictEqual(readCatalogLiteral(node), catalog)
+    deepStrictEqual(readCatalogLiteral(node), Object.fromEntries(
+      Object.entries(catalog).map(([id, entries]) => [id, entries.map(packAssociation)]),
+    ))
     return true
   }
   return ts.forEachChild(node, child => verifyCatalog(child) || undefined) ?? false

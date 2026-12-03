@@ -38,6 +38,712 @@
     }
   },
   "places": {
+    "quarter.san-juan-dios": {
+      "origin": "additional_place",
+      "periods": {
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The San Juan de Dios hospital and church locate the neighborhood on the approach from the Triunfo towards San Jerónimo. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.ign-planimetria-granada"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.zenete": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Endowment records and Mármol place this suburb below the Alcazaba walls. Calle del Zenete, from Aljibe de Cuevas to Callejón del Sauco, anchors its core. Its side boundaries are approximate.",
+          "extent_note": "Approximate occupied frontage.",
+          "audited_source_ids": [
+            "source.seco-cenete-1966"
+          ],
+          "finding_source_id": "source.seco-cenete-1966",
+          "next_source_id": "source.seco-cenete-1966",
+          "question": "Which property descriptions refine the lateral edges?"
+        }
+      }
+    },
+    "quarter.fajalauza": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Potteries documented from 1517 locate this suburb along the road outside the gate. The spread of workshops among the gardens is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.agencia-fajalauza",
+          "audited_source_ids": [
+            "source.agencia-fajalauza"
+          ],
+          "next_source_id": "source.agencia-fajalauza",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-blas": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The records attest the neighborhood. Its placement depends on a tentative identification of the mosque site at the Mentidero.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.martinez-visita-albaicin",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin"
+          ],
+          "next_source_id": "source.martinez-visita-albaicin",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-martin": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Remains attributed to the mosque on Calle San Martín place the core between El Salvador and La Rauda.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.martinez-visita-albaicin",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin"
+          ],
+          "next_source_id": "source.martinez-visita-albaicin",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.rauda": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The Cruz de la Rauda and Santa Isabel de los Abades parish anchor the eastern suburb on the uphill approach.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.martinez-visita-albaicin",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin"
+          ],
+          "next_source_id": "source.martinez-visita-albaicin",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-luis": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The church completed in 1526 on the site of the Purity mosque anchors the settlement below Fajalauza Gate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.rodriguez-san-luis-2025",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin",
+            "source.rodriguez-san-luis-2025"
+          ],
+          "next_source_id": "source.rodriguez-san-luis-2025",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "San Luis appears as a chapel on the ascent to Fajalauza. The outline follows the small group of buildings on the slope. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-gregorio-alto": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "San Gregorio and the Paso cistern locate the neighborhood between San Bartolomé and the Fajalauza road.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.martinez-visita-albaicin",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin"
+          ],
+          "next_source_id": "source.martinez-visita-albaicin",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The road and small groups of buildings by the San Gregorio chapel locate this upper core. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-bartolome": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The square anchors the parish core of San Bartolomé, to which San Lorenzo was attached.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.martinez-visita-albaicin",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin"
+          ],
+          "next_source_id": "source.martinez-visita-albaicin",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Houses cluster around the San Bartolomé chapel. Lanes into cultivated ground make the uphill edge uncertain. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-juan-reyes": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The surviving minaret and church begun in 1520 locate the streets on the upper terrace above the Axares riverfront.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.granada-san-juan-reyes",
+          "audited_source_ids": [
+            "source.granada-san-juan-reyes",
+            "source.martinez-visita-albaicin"
+          ],
+          "next_source_id": "source.granada-san-juan-reyes",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "San Juan de los Reyes church and street follow the terrace above San Pedro. The slope separates the two inhabited strips. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-jose": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The former Morabitos mosque and its minaret, adapted around 1525, locate the core on the lower slope.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.agencia-san-jose",
+          "audited_source_ids": [
+            "source.agencia-san-jose",
+            "source.martinez-visita-albaicin"
+          ],
+          "next_source_id": "source.agencia-san-jose",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "San José church locates the streets descending towards San Gregorio Bético and the head of Plaza Nueva. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "site.realejo-potteries": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "At Jarrería 5–9, excavators found two kilns at a pottery active from the Nasrid period into the seventeenth century. The kiln at Salvador 6 fell out of use late in the sixteenth century. The two areas use modern plots to show the approximate locations of the finds. The extent of the workshops and pottery activity between them remain unknown.",
+          "extent_note": "Excavated plots located by present parcels.",
+          "finding_source_id": "source.garrido-alfareros-2024",
+          "audited_source_ids": [
+            "source.garrido-alfareros-2024"
+          ],
+          "next_source_id": "source.garrido-alfareros-2024",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.santos-justo-pastor": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The former parish church stood beside the Encarnación convent on the San Jerónimo approach. The outline places the surrounding streets before the parish moved in 1799. The edge is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.granada-santos-justo-pastor",
+          "audited_source_ids": [
+            "source.granada-santos-justo-pastor",
+            "source.junta-western-wall-2006"
+          ],
+          "next_source_id": "source.granada-santos-justo-pastor",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The church beside the university, the Encarnación convent and the San Jerónimo approach anchor this core. By 1853 the parish occupied the former Jesuit church. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-gil": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "San Gil stood at the Plaza Nueva end of Calle Elvira. The outline follows the approach to the square and nearby parish streets. The edge is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.junta-western-wall-2006",
+          "audited_source_ids": [
+            "source.junta-western-wall-2006"
+          ],
+          "next_source_id": "source.junta-western-wall-2006",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.santiago": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "This middle stretch of the Elvira axis lies between San Andrés and San Gil, around Santiago church on Marqués de Falces. The edge is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.junta-western-wall-2006",
+          "audited_source_ids": [
+            "source.junta-western-wall-2006"
+          ],
+          "next_source_id": "source.junta-western-wall-2006",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-andres": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The first blocks inside Elvira Gate lead to San Andrés. The widening works of 1548 document changes along this street. The edge is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.junta-western-wall-2006",
+          "audited_source_ids": [
+            "source.junta-western-wall-2006"
+          ],
+          "next_source_id": "source.junta-western-wall-2006",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The plan places San Andrés in the first blocks of Calle Elvira inside the gate. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-nicolas": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the San Nicolás church and ridge streets. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The church and cistern locate San Nicolás along the crest above the Darro.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.martinez-visita-albaicin",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin"
+          ],
+          "next_source_id": "source.martinez-visita-albaicin",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The San Nicolás chapel and the blocks along the crest anchor this core between El Salvador and San Miguel Bajo. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-cristobal": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the San Cristóbal ridge and lanes among gardens. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The church enlargement of 1540–1559 anchors the Xarea neighborhood on the ridge.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.granada-san-cristobal",
+          "audited_source_ids": [
+            "source.granada-san-cristobal",
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin"
+          ],
+          "next_source_id": "source.granada-san-cristobal",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The chapel of San Cristóbal and the houses along the ridge locate a distinct core above San Miguel Bajo. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.las-angustias": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the Angustias church and the built frontage towards the Genil. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Las Angustias church and the blocks between Carrera de la Virgen, the Darro and the Genil anchor the southern neighborhood. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-matias": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the San Matías church and the blocks towards the southern Darro reach. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The church built between 1533 and 1541, Pavaneras and the Casa de los Tiros locate the neighborhood on the left bank of the Darro. The edge is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.ugr-urban-transformation",
+          "audited_source_ids": [
+            "source.ugr-urban-transformation"
+          ],
+          "next_source_id": "source.ugr-urban-transformation",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "San Matías church and the streets descending from Pavaneras locate the neighborhood on the left bank of the Darro. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-anton": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the Calle de San Antón and the market gardens. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The convent and Calle de San Antón anchor the built-up neighborhood beside the Darro. The outer market gardens have their own polygon. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.ign-planimetria-granada"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.sagrario": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the cathedral, Zacatín and Bib-Rambla. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The council, Royal Chapel and cathedral works anchor the streets between the main church and Bib-Rambla. The 1561 household roll opens under the name Iglesia Mayor. The edge is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.ugr-urban-transformation",
+          "audited_source_ids": [
+            "source.luna-magdalena-1980",
+            "source.ugr-urban-transformation"
+          ],
+          "next_source_id": "source.ugr-urban-transformation",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The cathedral, Sagrario and Royal Chapel locate the neighborhood between the council streets and Bib-Rambla. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.ign-planimetria-granada"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-ildefonso": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the Hospital Real and blocks north of the Triunfo. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The extramural parish and Hospital Real locate this settlement across the Campo del Triunfo. The open approach to Elvira lies beyond its southern edge. The edge is approximate.",
+          "extent_note": "Approximate occupied core.",
+          "finding_source_id": "source.gamiz-panoramicas-2008",
+          "audited_source_ids": [
+            "source.gamiz-panoramicas-2008"
+          ],
+          "next_source_id": "source.gamiz-panoramicas-2008",
+          "question": "Which property descriptions refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Hospital Real, Capuchinos and San Ildefonso locate the built frontage on the eastern side of the Campo del Triunfo. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "quarter.san-lazaro": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau shows the built-up core around the bullring and Madrid road. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The blocks beside San Juan de Letrán locate the suburb northwest of the Triunfo. The later parcel survey identifies Calle Real de San Lázaro. The neighborhood edge is approximate.",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.ign-planimetria-granada"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property descriptions refine the edges?"
+        }
+      }
+    },
+    "urban.granada-extent": {
+      "origin": "additional_place",
+      "periods": {
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The 1796 engraving shows the edge of Granada from the Triunfo to the Genil, across the lower town and the Albaicín hillside. The outline includes the Alhambra precinct. Roads, garden houses and fields make the suburban edge approximate. The Generalife is shown as a separate estate.",
+          "extent_note": "Approximate occupied extent interpreted from the 1796 engraving.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ],
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Which local controls refine the transition from occupied blocks to fields?"
+        }
+      }
+    },
     "land.huertas-san-anton": {
       "origin": "additional_place",
       "periods": {
@@ -940,11 +1646,16 @@
           "extent_note": "Identify the original opening and date the adjoining towers or street approach."
         },
         "c1850": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-9-1853",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.granada-monaita",
+          "question": "Which survey further resolves the approaches?",
+          "extent_note": "Point at surviving gateway.",
+          "finding": "The outer gate survives at the entrance to the former citadel. The city records that it narrowly escaped demolition in the nineteenth century. The point marks the surviving gateway.",
+          "audited_source_ids": [
+            "source.granada-monaita"
+          ],
+          "finding_source_id": "source.granada-monaita"
         }
       }
     },
@@ -1015,26 +1726,45 @@
           "extent_note": "Distinguish the named suburb from the later parish limits."
         },
         "c1550": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
+          "existence": "attested",
+          "extent": "approved_geometry",
           "m10_5_decision": "deferred_sensitive_spatial_claim",
-          "next_source_id": "source.ugr-urban-transformation",
-          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
-          "extent_note": "Distinguish the named suburb from the later parish limits."
+          "next_source_id": "source.lindez-albaicin-plan",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
+          "finding": "The former congregational mosque courtyard and the collegiate church established in 1527 locate this upper neighborhood.",
+          "finding_source_id": "source.lindez-albaicin-plan",
+          "audited_source_ids": [
+            "source.lindez-albaicin-plan",
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin"
+          ]
         },
         "c1800": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Distinguish the named suburb from the later parish limits."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "finding": "Dalmau shows the built-up core around the Salvador collegiate church and upper Albaicín streets. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796"
         },
         "c1850": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-9-1853",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Distinguish the named suburb from the later parish limits."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which dated streets or parcels refine the outer edge?",
+          "extent_note": "Approximate sector of the 1853 settlement.",
+          "finding": "The 1853 plan locates the Salvador parish church among the upper Albaicín blocks. The polygon approximates the occupied core in this part of the former al-Bayyazin suburb. The exact parish limits remain uncertain.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853"
         }
       }
     },
@@ -1054,26 +1784,44 @@
           "question": "Which stretches of the reconstructed enclosure can be checked against dated standing fabric?"
         },
         "c1550": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
+          "existence": "attested",
+          "extent": "approved_geometry",
           "m10_5_decision": "deferred_analytical_geometry",
-          "next_source_id": "source.granada-pepri-islamic-city",
-          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
-          "extent_note": "Identify the occupation or enclosure edges contemporary with this stop."
+          "next_source_id": "source.ugr-urban-transformation",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
+          "finding": "The church works and the square locate this neighborhood within the old Alcazaba enclosure below Monaita.",
+          "finding_source_id": "source.ugr-urban-transformation",
+          "audited_source_ids": [
+            "source.martinez-visita-albaicin",
+            "source.ugr-urban-transformation"
+          ]
         },
         "c1800": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Identify the occupation or enclosure edges contemporary with this stop."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "finding": "Dalmau shows the built-up core around the San Miguel Bajo square and hillside blocks. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796"
         },
         "c1850": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-9-1853",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Identify the occupation or enclosure edges contemporary with this stop."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which dated streets or parcels refine the outer edge?",
+          "extent_note": "Approximate sector of the 1853 settlement.",
+          "finding": "The blocks around San Miguel Bajo and Santa Isabel la Real occupy part of the former Alcazaba Qadima. The church and convent locate this core on the 1853 plan. Its outline approximates the surrounding streets.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853"
         }
       }
     },
@@ -1092,21 +1840,28 @@
           "extent": "approved_geometry",
           "audited_source_ids": [
             "source.alhambra-casa-girones-2018",
-            "source.garrido-alfareros-2024"
+            "source.garrido-alfareros-2024",
+            "source.junta-realejo-sondeos-2006"
           ],
           "m10_5_decision": "deferred_analytical_geometry",
           "next_source_id": "source.garrido-alfareros-2024",
-          "question": "Can an excavation plan locate the kiln walls within each plot or identify another active workshop between them?",
-          "extent_note": "Two separate modern plot locators. The kilns and historical property lines are untraced.",
-          "finding": "The Jarrería and Salvador pottery sites have production phases spanning the mid-sixteenth century.",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
+          "finding": "Kilns on Jarrería and Salvador, Santa Cruz la Real and the streets around Molinos locate this suburb. The excavated plots have their own footprints inside the broader district. The edge is approximate.",
           "finding_source_id": "source.garrido-alfareros-2024"
         },
         "c1800": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Separate the documented pottery sites from the limits of the potters’ quarter."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "finding": "Dalmau shows the built-up core around the Santo Domingo and the blocks below Campo del Príncipe. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796"
         },
         "c1850": {
           "existence": "attested",
@@ -1136,19 +1891,30 @@
           "question": "Identify any independently attested earlier quarter under its own identity."
         },
         "c1550": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
+          "existence": "attested",
+          "extent": "approved_geometry",
           "m10_5_decision": "deferred_analytical_geometry",
-          "next_source_id": "source.granada-centre-plan",
-          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
-          "extent_note": "Locate the settled sector separately from the parish and the wider Realejo."
+          "next_source_id": "source.junta-realejo-sondeos-2006",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
+          "finding": "Campo del Príncipe and San Cecilio church, completed in 1534, locate the hillside core. The name Antequeruela also referred to a wider area. The edge is approximate.",
+          "finding_source_id": "source.junta-realejo-sondeos-2006",
+          "audited_source_ids": [
+            "source.junta-realejo-sondeos-2006"
+          ]
         },
         "c1800": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Locate the settled sector separately from the parish and the wider Realejo."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "finding": "Dalmau shows the built-up core around the San Cecilio and the ascent from Campo del Príncipe. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796"
         },
         "c1850": {
           "existence": "attested",
@@ -1189,21 +1955,28 @@
             "source.horno-vidrio-espino",
             "source.junta-horno-vidrio-2009",
             "source.lara-axares-2017",
+            "source.martinez-visita-albaicin",
             "source.monte-piedad-hornos"
           ],
           "m10_5_decision": "deferred_analytical_geometry",
           "next_source_id": "source.lara-axares-2017",
-          "question": "Which occupied plots and lanes can be placed above the Gloria terrace at mid-century?",
-          "extent_note": "Approximate residential sector. Monte de Piedad documents a separate workshop. The excavation at Espino and Horno del Vidrio identifies an earlier house.",
-          "finding": "Casa de Castril and the first phase of Gloria 5 anchor sixteenth-century housing on the river-side terraces.",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
+          "finding": "The area approximates the Axares riverfront. Castril (1539) and Gloria 5 anchor two occupied terraces. San Juan de los Reyes is shown separately on higher ground.",
           "finding_source_id": "source.lara-axares-2017"
         },
         "c1800": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Identify dated limits between the river bank, the suburb and the citadel."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "finding": "Dalmau shows the built-up core around the San Pedro y San Pablo church and Darro riverbank. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796"
         },
         "c1850": {
           "existence": "attested",
@@ -1316,19 +2089,30 @@
           "extent_note": "Distinguish the quarter from the open market square and its street frontages."
         },
         "c1550": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
+          "existence": "attested",
+          "extent": "approved_geometry",
           "m10_5_decision": "deferred_analytical_geometry",
-          "next_source_id": "source.granada-bib-rambla-square",
-          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
-          "extent_note": "Distinguish the quarter from the open market square and its street frontages."
+          "next_source_id": "source.luna-magdalena-1980",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
+          "finding": "Endowment records and household rolls locate inns, houses and grain stores in the Bib-Rambla suburb. The outline follows the Mesones core and the approaches to the Vega gardens. The edge is approximate.",
+          "finding_source_id": "source.luna-magdalena-1980",
+          "audited_source_ids": [
+            "source.luna-magdalena-1980"
+          ]
         },
         "c1800": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Distinguish the quarter from the open market square and its street frontages."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can a street-by-street description refine the edges?",
+          "extent_note": "Approximate built core interpreted from the engraved blocks.",
+          "finding": "Dalmau shows the built-up core around the Mesones and streets towards Gracia. The polygon follows those blocks approximately. The division from neighboring districts is interpretive.",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.dalmau-ribera-1796"
         },
         "c1850": {
           "existence": "attested",
@@ -2254,30 +3038,38 @@
           "existence": "attested",
           "extent": "approved_geometry",
           "audited_source_ids": [
+            "source.agencia-fajalauza",
             "source.granada-san-jose",
+            "source.martinez-visita-albaicin",
+            "source.nunez-mezquitas-albaicin",
             "source.ugr-urban-transformation"
           ],
           "m10_5_decision": "deferred_sensitive_spatial_claim",
           "next_source_id": "source.ugr-urban-transformation",
-          "question": "Can a dated parish boundary or street description locate an edge beyond these three churches?",
-          "extent_note": "Approximate occupied sector derived from dated institutional sites. Administrative limits remain open.",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
           "finding_source_id": "source.ugr-urban-transformation",
-          "finding": "San José (1525), San Juan de los Reyes and San Miguel Bajo locate three parish sites on the hillside. At San Miguel the chancel stood by 1539 and work on the west end began in 1551. The approximate area between the churches shows the scale of this cluster. Parish boundaries and the makeup of individual streets remain unknown."
+          "finding": "This approximate area reaches from Elvira to the Darro bank, the upper parishes and the pottery suburb outside Fajalauza. The wall guides the uphill edge. Gardens and orchards also lay inside the outline. Endowment records and the 1561 household map locate the inhabited cores."
         },
         "c1800": {
-          "existence": "open",
-          "extent": "no_dated_attestation",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
-          "extent_note": "Separate a documented quarter boundary from the changing hillside settlement."
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Which local controls refine the transition from occupied blocks to fields?",
+          "extent_note": "Approximate occupied extent interpreted from the 1796 engraving.",
+          "finding": "Dalmau distinguishes hillside blocks, the Fajalauza roads and gardens between the upper neighborhoods. The Darro and Calle de Elvira guide the lower edges of the hillside sector. The transition into farmland at the outskirts is approximate.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
         },
         "c1850": {
           "existence": "attested",
           "extent": "approved_geometry",
           "next_source_id": "source.del-cid-cartografia",
-          "question": "Which dated street or parcel descriptions refine the uphill limits?",
-          "extent_note": "Approximate occupied sector, extending to the right bank of the Darro.",
-          "finding": "On the 1853 Contreras plan the hillside rises from the Darro towards the Salvador, San Cristóbal and San Luis. Streets connect housing blocks, garden houses and cultivated land. The river locates the southern edge. The northern and eastern edges approximate the transition into cultivation, and the western edge towards Elvira is approximate.",
+          "question": "Which dated streets or parcels refine the outer edge?",
+          "extent_note": "Approximate sector of the 1853 settlement.",
+          "finding": "The Albaicín covers the Darro hillside, its upper neighborhoods and the outlying settlements around San Cristóbal, San Luis and El Salvador. The 1853 plan shows houses and gardens between the roads. The outer line approximates the transition into cultivation. San Pedro and the upper neighborhoods can be explored separately.",
           "audited_source_ids": [
             "source.amgr-cartografia-9-1853",
             "source.del-cid-cartografia"
@@ -2360,22 +3152,26 @@
           "extent": "approved_geometry",
           "audited_source_ids": [
             "source.alhambra-corral-carbon",
+            "source.gamiz-panoramicas-2008",
+            "source.junta-realejo-sondeos-2006",
+            "source.junta-western-wall-2006",
+            "source.luna-magdalena-1980",
             "source.ugr-urban-transformation"
           ],
           "m10_5_decision": "deferred_sensitive_spatial_claim",
           "next_source_id": "source.ugr-urban-transformation",
-          "question": "Which dated riverbank edges and bridge approaches can extend these two sectors?",
-          "extent_note": "Approximate occupied sector derived from dated institutional sites. Administrative limits remain open.",
+          "question": "Which property descriptions refine the edges?",
+          "extent_note": "Approximate occupied core.",
           "finding_source_id": "source.ugr-urban-transformation",
-          "finding": "On the right bank the former Great Mosque, city council, Royal Chapel and cathedral works locate the institutional centre. On the left bank the Corral del Carbón, San Matías (works of 1533–1541) and Pavaneras locate another centre. Both areas are approximate. The crossing and the outer limits of the lower town require separate evidence."
+          "finding": "The outline joins the Elvira neighborhoods, the cathedral district, the Bib-Rambla suburb and the left-bank districts as far as the Realejo kilns. Hospital Real and San Jerónimo anchor the outer edge. The line estimates where housing and religious precincts gave way to open land."
         },
         "c1800": {
           "existence": "attested",
           "extent": "approved_geometry",
-          "next_source_id": "source.amgr-cartografia-3-1796",
-          "question": "Which adjoining blocks towards Elvira or west of Bib-Rambla belong to the same urban sector?",
-          "extent_note": "The approximate sector follows these blocks to the riverbank.",
-          "finding": "Dalmau places the cathedral, Bib-Rambla and the market blocks beside the Darro crossings. The approximate sector follows these blocks to the riverbank. Its extent towards Elvira and west of the square remains open.",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Which local controls refine the transition from occupied blocks to fields?",
+          "extent_note": "Approximate occupied extent interpreted from the 1796 engraving.",
+          "finding": "This approximate sector follows the blocks of San Lázaro and Hospital Real, the Triunfo, the cathedral and La Magdalena. It crosses the Darro to include San Matías and the Realejo and reaches the built frontages towards the Genil. The outer fields mark a gradual transition.",
           "finding_source_id": "source.dalmau-ribera-1796",
           "audited_source_ids": [
             "source.dalmau-ribera-1796"
@@ -2385,9 +3181,9 @@
           "existence": "attested",
           "extent": "approved_geometry",
           "next_source_id": "source.del-cid-cartografia",
-          "question": "Which dated street lists refine the district edges towards Trinidad and the Vega?",
-          "extent_note": "Approximate built blocks sharing the Mesones frontage.",
-          "finding": "In 1853 this approximate sector includes the university and Trinidad blocks, the cathedral, Bib-Rambla and the Alcaicería rebuilt after the 1843 fire. It reaches the Darro crossings and the Mesones frontage. Lower town is a descriptive atlas name. The edge towards La Magdalena follows the built frontages approximately. The northern limit is also uncertain.",
+          "question": "Which dated streets or parcels refine the outer edge?",
+          "extent_note": "Approximate sector of the 1853 settlement.",
+          "finding": "Lower town is the atlas name for the approximate sector at the foot of the Albaicín. The 1853 plan shows blocks from the Hospital Real and San Jerónimo approaches through La Magdalena and San Antón to Las Angustias by the Genil. Across the Darro it includes San Matías and the Realejo neighborhoods. Its edges towards farmland and the hillsides are approximate.",
           "finding_source_id": "source.amgr-cartografia-9-1853",
           "audited_source_ids": [
             "source.amgr-cartografia-9-1853",
@@ -3123,19 +3919,20 @@
         "c1100": {
           "existence": "attested",
           "extent": "approved_geometry",
-          "finding": "The centreline follows the river drawn past Axares and the medina to the Genil. The bends are approximate and the historical width is unresolved.",
+          "finding": "Map 4 reconstructs the Zirid reach from Axares to the Genil. Upstream the line follows the 1492 valley corridor. The mouth meets the reconstructed Genil channel. Individual valley bends are approximate. The modern DERA hydrographic axis guides the outer reaches.",
           "finding_source_id": "source.ujaen-water-route-2025",
           "audited_source_ids": [
             "source.granada-tableros-cadi",
             "source.ujaen-water-route-2025"
           ],
           "next_source_id": "source.ujaen-water-route-2025",
-          "question": "Can the historical banks be located independently of the reconstructed centreline?"
+          "question": "Can the historical banks be located independently of the reconstructed centreline?",
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends."
         },
         "c1550": {
           "existence": "attested",
           "extent": "approved_geometry",
-          "finding": "In 1549 Siloé inspected the right bank between the Plaza Nueva arch and Gallinería Bridge. In 1550 the merchants were in dispute over the wall below their shops. The line approximates the channel and continues to the Carbón crossing. The survey describes the proposed wall.",
+          "finding": "The line approximates the channel from the valley to the Genil. Purple marks the passage beneath Plaza Nueva. The 1549 survey and 1550 litigation locate the merchants’ bank between the square and Gallinería bridge. Elsewhere the 1492 corridor guides the alignment. Vault portals and bends are approximate. The modern DERA hydrographic axis guides the outer reaches.",
           "audited_source_ids": [
             "source.galera-zacatin-1999",
             "source.ugr-water-ordinances-2022"
@@ -3145,26 +3942,27 @@
           "m10_5_decision": "internal_candidate",
           "next_source_id": "source.galera-zacatin-1999",
           "question": "Can excavation or a contemporary measured plan fix the bank faces beside the shops?",
-          "extent_note": "Public geometry limited to the locally anchored channel reach.",
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends.",
           "finding_source_id": "source.galera-zacatin-1999"
         },
         "c1800": {
           "existence": "attested",
           "extent": "approved_geometry",
-          "finding": "The engraving shows the open Darro beside the Zacatín and crossings over the water.",
+          "finding": "Dalmau’s 1796 plan shows open reaches beside the Zacatín and the bend leading down to the Genil. Purple marks covered crossings at Plaza Nueva, the Zacatín and Puerta Real. The 1791 file describes a proposed extension. The upper valley follows the approximate 1492 corridor. The modern DERA hydrographic axis guides the outer reaches.",
           "finding_source_id": "source.dalmau-ribera-1796",
           "audited_source_ids": [
-            "source.dalmau-ribera-1796"
+            "source.dalmau-ribera-1796",
+            "source.junta-san-jose-baja-2009"
           ],
-          "extent_note": "Two centerlines represent about 127 m of visible channel upstream of the Puente del Carbón.",
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends.",
           "next_source_id": "source.amgr-cartografia-3-1796",
           "question": "Which open reaches farther downstream can be aligned to independent controls?"
         },
         "c1850": {
           "existence": "attested",
           "extent": "approved_geometry",
-          "extent_note": "Continuous valley-to-Genil axis with dated covered sections and approximate portals.",
-          "finding": "In 1853 the Darro flowed openly through the valley and along the Carrera del Darro. Purple marks passages beneath Plaza Nueva, the Zacatín crossings and the Puerta Real vault, extended in 1850. Contreras still shows open water between crossings near the Carmen. The vault at 23 Reyes Católicos dates to 1858. Below Puerta Real the river continued to the Genil. The valley axis and present underground course guide the approximate alignment. Vault portals and the confluence are estimated.",
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends.",
+          "finding": "In 1853 the Darro flowed openly through the valley and along the Carrera del Darro. Purple marks passages beneath Plaza Nueva, the Zacatín crossings and the Puerta Real vault, extended in 1850. Contreras still shows open water between crossings near the Carmen. The vault at 23 Reyes Católicos dates to 1858. Below Puerta Real the river continued to the Genil. The valley axis and present underground course guide the approximate alignment. Vault portals and the confluence are estimated. The modern DERA hydrographic axis guides the outer reaches.",
           "finding_source_id": "source.junta-darro-reyes-catolicos",
           "audited_source_ids": [
             "source.amgr-cartografia-9-1853",
@@ -3186,18 +3984,21 @@
           "extent": "approved_geometry",
           "next_source_id": "source.ujaen-water-route-2025",
           "question": "Which local bank or bridge controls improve the reach at the confluence?",
-          "finding": "The trace follows the Genil on either side of the Darro confluence as reconstructed in Map 4. It represents a generalized channel axis.",
+          "finding": "Map 4 locates the Zirid confluence. At the Violón the excavators tentatively date an early bank wall to the Zirid–Almoravid period. Beyond the reconstructed reach the line follows the 1492 corridor into the Vega. Individual bends are approximate. The modern DERA hydrographic axis guides the outer reaches.",
           "finding_source_id": "source.ujaen-water-route-2025",
           "audited_source_ids": [
+            "source.junta-violon-2005",
             "source.ujaen-water-route-2025"
-          ]
+          ],
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends."
         },
         "c1550": {
           "existence": "attested",
           "extent": "approved_geometry",
-          "finding": "The ordinances confirmed in 1538 and printed in 1552 document use of the Genil’s water. The stone bridge fixes the river crossing near the mouth of the Darro. The line approximates the reach between them. The 1550 banks and exact position of the river mouth remain uncertain.",
+          "finding": "The line approximates the reach at the stone bridge and Darro mouth, then follows the 1492 corridor into the Vega. The 1538–1552 ordinances document water use. Successive bank works excavated at the Violón leave the exact bank positions uncertain. The modern DERA hydrographic axis guides the outer reaches.",
           "audited_source_ids": [
             "source.junta-puente-genil-2006",
+            "source.junta-violon-2005",
             "source.ugr-cadi-ordinances-2025",
             "source.ugr-water-ordinances-2022"
           ],
@@ -3206,7 +4007,7 @@
           "m10_5_decision": "internal_candidate",
           "next_source_id": "source.junta-puente-genil-2006",
           "question": "Can a sixteenth-century plan fix the mouth or extend the reach up or downstream?",
-          "extent_note": "Public geometry limited to the locally anchored channel reach.",
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends.",
           "finding_source_id": "source.junta-puente-genil-2006"
         },
         "c1800": {
@@ -3214,24 +4015,27 @@
           "extent": "approved_geometry",
           "next_source_id": "source.dalmau-ribera-1796",
           "question": "Which local bank or bridge controls improve the reach at the confluence?",
-          "finding": "The line follows the approximate centre of the Genil on the 1796 plan either side of the confluence. Alignment is less precise outside the city centre. Channel widths and bank boundaries remain open.",
+          "finding": "Dalmau’s 1796 plan shows the urban channel on both sides of the confluence. Excavations at the Violón identified successive left-bank walls. The upper and Vega reaches extend the surveyed line along the 1492 corridor. Their bends are approximate. The modern DERA hydrographic axis guides the outer reaches.",
           "finding_source_id": "source.dalmau-ribera-1796",
           "audited_source_ids": [
-            "source.dalmau-ribera-1796"
-          ]
+            "source.dalmau-ribera-1796",
+            "source.junta-violon-2005"
+          ],
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends."
         },
         "c1850": {
           "existence": "attested",
           "extent": "approved_geometry",
           "next_source_id": "source.amgr-cartografia-9-1853",
           "question": "Which locally registered nineteenth-century sheets resolve the peripheral bends and the position of the Darro mouth?",
-          "finding": "Contreras shows the Genil between Puente Verde and Puente del Genil, near the mouth of the Darro. Both bridges anchor the 1853 plan to the urban channel. Upstream and out into the Vega the line extends the corridor using the modern hydrographic reference. The outlying bends, exact position of the confluence and banks in 1853 remain uncertain.",
+          "finding": "Contreras shows the Genil between Puente Verde and Puente del Genil, near the mouth of the Darro. Both bridges anchor the 1853 plan to the urban channel. Upstream and out into the Vega the line extends the corridor using the modern DERA hydrographic reference. The outlying bends, exact position of the confluence and banks in 1853 remain uncertain. At the Violón, excavation confirms changes to the left bank and later realignment.",
           "finding_source_id": "source.amgr-cartografia-9-1853",
           "audited_source_ids": [
             "source.amgr-cartografia-9-1853",
-            "source.junta-puente-genil-2006"
+            "source.junta-puente-genil-2006",
+            "source.junta-violon-2005"
           ],
-          "extent_note": "Two-bridge registration through the city; approximate DERA reference outside the locally controlled reach."
+          "extent_note": "Full atlas corridor with a period-specific urban reach and approximate peripheral bends."
         }
       }
     },

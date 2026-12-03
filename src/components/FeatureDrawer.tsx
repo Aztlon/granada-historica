@@ -656,7 +656,7 @@ const ENGLISH_SUBTYPE_LABELS: Record<string, string> = {
   madrasa: 'Madrasa', river: 'River', irrigation_channel: 'Historic irrigation channel',
   lost_bridge: 'Lost bridge', palatine_city: 'Palatine city', palatine_estate: 'Palatine estate',
   cultivated_land: 'Cultivated land',
-  urban_sector: 'Urban sector', late_nasrid_extent: 'Approximate urban extent', defensive_wall: 'Wall or enclosure',
+  urban_sector: 'Urban sector', urban_extent: 'Urban extent', late_nasrid_extent: 'Approximate urban extent', defensive_wall: 'Wall or enclosure',
   historical_route: 'Historic route', city_gate: 'City gate', lost_city_gate: 'Lost city gate',
   palatine_gate: 'Palatine gate', congregational_mosque: 'Congregational mosque', river_gate_bridge: 'River gate-bridge',
   silk_market: 'Silk market', funduq: 'Funduq and merchant lodging', hospital: 'Hospital', hammam: 'Public bath',

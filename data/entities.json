@@ -3,6 +3,772 @@
   "generated_from": "data/gazetteer.json",
   "entities": [
     {
+      "id": "quarter.san-juan-dios",
+      "gazetteer_id": "gaz.quarter.san-juan-dios",
+      "feature_id": "quarter.san-juan-dios",
+      "canonical_name": "San Juan de Dios",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Plano de 1853 y levantamiento posterior de 1867–1868.",
+        "note": "Núcleo en torno al hospital y la iglesia.",
+        "source_refs": [
+          "source.amgr-cartografia-9-1853",
+          "source.del-cid-cartografia",
+          "source.ign-planimetria-granada"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "Permanece el eje de San Juan de Dios."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.amgr-cartografia-9-1853",
+        "source.del-cid-cartografia",
+        "source.ign-planimetria-granada"
+      ],
+      "notes": "Barrio occidental de la ciudad baja."
+    },
+    {
+      "id": "quarter.zenete",
+      "gazetteer_id": "gaz.quarter.zenete",
+      "feature_id": "quarter.zenete",
+      "canonical_name": "El Zenete",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "contemporary_documentary",
+        "attested_name": "Zenete",
+        "date_note": "Descripción de Mármol, siglo XVI.",
+        "note": "Arrabal bajo la Alcazaba.",
+        "source_refs": [
+          "source.seco-cenete-1966"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "Permanece el eje de la calle del Zenete."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.seco-cenete-1966"
+      ],
+      "notes": "La envolvente sitúa el núcleo de la ladera."
+    },
+    {
+      "id": "quarter.fajalauza",
+      "gazetteer_id": "gaz.quarter.fajalauza",
+      "feature_id": "quarter.fajalauza",
+      "canonical_name": "Fajalauza",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.agencia-fajalauza"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.agencia-fajalauza"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-blas",
+      "gazetteer_id": "gaz.quarter.san-blas",
+      "feature_id": "quarter.san-blas",
+      "canonical_name": "San Blas",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.martinez-visita-albaicin",
+          "source.nunez-mezquitas-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.martinez-visita-albaicin",
+        "source.nunez-mezquitas-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-martin",
+      "gazetteer_id": "gaz.quarter.san-martin",
+      "feature_id": "quarter.san-martin",
+      "canonical_name": "San Martín",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.martinez-visita-albaicin",
+          "source.nunez-mezquitas-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.martinez-visita-albaicin",
+        "source.nunez-mezquitas-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.rauda",
+      "gazetteer_id": "gaz.quarter.rauda",
+      "feature_id": "quarter.rauda",
+      "canonical_name": "La Rauda",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.martinez-visita-albaicin",
+          "source.nunez-mezquitas-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.martinez-visita-albaicin",
+        "source.nunez-mezquitas-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-luis",
+      "gazetteer_id": "gaz.quarter.san-luis",
+      "feature_id": "quarter.san-luis",
+      "canonical_name": "San Luis",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.rodriguez-san-luis-2025",
+          "source.martinez-visita-albaicin",
+          "source.nunez-mezquitas-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.rodriguez-san-luis-2025",
+        "source.martinez-visita-albaicin",
+        "source.nunez-mezquitas-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-gregorio-alto",
+      "gazetteer_id": "gaz.quarter.san-gregorio-alto",
+      "feature_id": "quarter.san-gregorio-alto",
+      "canonical_name": "San Gregorio Alto",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.martinez-visita-albaicin",
+          "source.nunez-mezquitas-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.martinez-visita-albaicin",
+        "source.nunez-mezquitas-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-bartolome",
+      "gazetteer_id": "gaz.quarter.san-bartolome",
+      "feature_id": "quarter.san-bartolome",
+      "canonical_name": "San Bartolomé",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.martinez-visita-albaicin",
+          "source.nunez-mezquitas-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.martinez-visita-albaicin",
+        "source.nunez-mezquitas-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-juan-reyes",
+      "gazetteer_id": "gaz.quarter.san-juan-reyes",
+      "feature_id": "quarter.san-juan-reyes",
+      "canonical_name": "San Juan de los Reyes",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.granada-san-juan-reyes",
+          "source.martinez-visita-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.granada-san-juan-reyes",
+        "source.martinez-visita-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-jose",
+      "gazetteer_id": "gaz.quarter.san-jose",
+      "feature_id": "quarter.san-jose",
+      "canonical_name": "San José",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.agencia-san-jose",
+          "source.martinez-visita-albaicin"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.agencia-san-jose",
+        "source.martinez-visita-albaicin"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "site.realejo-potteries",
+      "gazetteer_id": "gaz.site.realejo-potteries",
+      "feature_id": "site.realejo-potteries",
+      "canonical_name": "Alfares del Realejo",
+      "entity_type": "sector",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.garrido-alfareros-2024"
+        ]
+      },
+      "survival": {
+        "status": "buried",
+        "note": "Solares excavados."
+      },
+      "parent_ids": [
+        "quarter.alfajjarin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.garrido-alfareros-2024"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.santos-justo-pastor",
+      "gazetteer_id": "gaz.quarter.santos-justo-pastor",
+      "feature_id": "quarter.santos-justo-pastor",
+      "canonical_name": "Santos Justo y Pastor",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.granada-santos-justo-pastor",
+          "source.junta-western-wall-2006"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.granada-santos-justo-pastor",
+        "source.junta-western-wall-2006"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-gil",
+      "gazetteer_id": "gaz.quarter.san-gil",
+      "feature_id": "quarter.san-gil",
+      "canonical_name": "San Gil",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.junta-western-wall-2006"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.junta-western-wall-2006"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.santiago",
+      "gazetteer_id": "gaz.quarter.santiago",
+      "feature_id": "quarter.santiago",
+      "canonical_name": "Santiago",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.junta-western-wall-2006"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.junta-western-wall-2006"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-andres",
+      "gazetteer_id": "gaz.quarter.san-andres",
+      "feature_id": "quarter.san-andres",
+      "canonical_name": "San Andrés",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "reconstructed",
+        "attested_name": null,
+        "date_note": "Núcleo del siglo XVI.",
+        "note": "Etiqueta cartográfica basada en los lugares documentados.",
+        "source_refs": [
+          "source.junta-western-wall-2006"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama se ha transformado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.junta-western-wall-2006"
+      ],
+      "notes": "Geometría por periodo."
+    },
+    {
+      "id": "quarter.san-nicolas",
+      "gazetteer_id": "gaz.quarter.san-nicolas",
+      "feature_id": "quarter.san-nicolas",
+      "canonical_name": "San Nicolás",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "quarter.san-cristobal",
+      "gazetteer_id": "gaz.quarter.san-cristobal",
+      "feature_id": "quarter.san-cristobal",
+      "canonical_name": "San Cristóbal",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.albaicin"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "quarter.las-angustias",
+      "gazetteer_id": "gaz.quarter.las-angustias",
+      "feature_id": "quarter.las-angustias",
+      "canonical_name": "Las Angustias",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "quarter.san-matias",
+      "gazetteer_id": "gaz.quarter.san-matias",
+      "feature_id": "quarter.san-matias",
+      "canonical_name": "San Matías",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "quarter.san-anton",
+      "gazetteer_id": "gaz.quarter.san-anton",
+      "feature_id": "quarter.san-anton",
+      "canonical_name": "San Antón",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "quarter.sagrario",
+      "gazetteer_id": "gaz.quarter.sagrario",
+      "feature_id": "quarter.sagrario",
+      "canonical_name": "El Sagrario",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "quarter.san-ildefonso",
+      "gazetteer_id": "gaz.quarter.san-ildefonso",
+      "feature_id": "quarter.san-ildefonso",
+      "canonical_name": "San Ildefonso",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "quarter.san-lazaro",
+      "gazetteer_id": "gaz.quarter.san-lazaro",
+      "feature_id": "quarter.san-lazaro",
+      "canonical_name": "San Lázaro",
+      "entity_type": "quarter",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Núcleo representado en 1796.",
+        "note": "Etiqueta de barrio basada en el topónimo local.",
+        "source_refs": [
+          "source.dalmau-ribera-1796",
+          "source.del-cid-cartografia"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La trama y los límites han cambiado."
+      },
+      "parent_ids": [
+        "urban.lower-medina"
+      ],
+      "related_ids": [],
+      "source_refs": [
+        "source.dalmau-ribera-1796",
+        "source.del-cid-cartografia"
+      ],
+      "notes": "Núcleo edificado hacia 1800."
+    },
+    {
+      "id": "urban.granada-extent",
+      "gazetteer_id": "gaz.urban.granada-extent",
+      "feature_id": "urban.granada-extent",
+      "canonical_name": "Granada",
+      "entity_type": "sector",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "contemporary_documentary",
+        "attested_name": "Granada",
+        "date_note": "Plano de Dalmau, 1796.",
+        "note": "La extensión sigue la ocupación urbana representada en el plano.",
+        "source_refs": [
+          "source.dalmau-ribera-1796"
+        ]
+      },
+      "survival": {
+        "status": "landscape_continuity",
+        "note": "La extensión urbana ha cambiado."
+      },
+      "parent_ids": [],
+      "related_ids": [
+        "urban.lower-medina",
+        "urban.albaicin"
+      ],
+      "source_refs": [
+        "source.dalmau-ribera-1796"
+      ],
+      "notes": "Envolvente urbana de la ciudad por periodo."
+    },
+    {
       "id": "land.huertas-san-anton",
       "gazetteer_id": "gaz.land.huertas-san-anton",
       "feature_id": "land.huertas-san-anton",

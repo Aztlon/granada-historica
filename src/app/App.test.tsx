@@ -42,7 +42,7 @@ describe('App', () => {
     render(<App />)
     const slider = screen.getByRole('slider', { name: 'Periodo histórico' })
     const map = await screen.findByLabelText('Mapa moderno interactivo del centro de Granada')
-    for (const [index, year, count] of [[0, 1100, 21], [2, 1550, 56], [3, 1800, 19], [4, 1850, 29], [1, 1492, 60]]) {
+    for (const [index, year, count] of [[0, 1100, 21], [2, 1550, 80], [3, 1800, 35], [4, 1850, 48], [1, 1492, 60]]) {
       fireEvent.change(slider, { target: { value: String(index) } })
       expect(slider.getAttribute('aria-valuetext')).toContain(`Hacia ${year}. `)
       expect(map).toHaveAttribute('data-feature-count', String(count))

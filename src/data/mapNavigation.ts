@@ -1,10 +1,11 @@
+import indexedPlaces from 'virtual:place-period-sources'
 import { historicalFeatureCollection } from './historicalData'
 import { defaultPeriodId, publicPeriods } from './periods'
 import { mapPath, parseAppRoute } from './pilot'
 import { featureIdSchema } from './schema'
 import { publicPeriodData } from './publicPeriodsData'
 
-export const placePeriodSources = new Map(Object.entries(__PLACE_PERIOD_SOURCES__))
+export const placePeriodSources = new Map(Object.entries(indexedPlaces))
 const mappedPlaces = new Set(historicalFeatureCollection.features.map(feature => feature.id))
 
 export function readMapNavigation(url: URL, internal: boolean) {

@@ -91,6 +91,7 @@ export const SUBTYPE_LABELS: Record<string, string> = {
   palatine_estate: 'Finca palatina',
   cultivated_land: 'Terreno de cultivo',
   urban_sector: 'Sector urbano',
+  urban_extent: 'Extensión urbana',
   late_nasrid_extent: 'Extensión urbana aproximada',
   defensive_wall: 'Muralla o cerca',
   historical_route: 'Ruta histórica',

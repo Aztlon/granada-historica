@@ -134,9 +134,32 @@ it('publishes the dated square, market sector and open river reaches alongside t
   expect(shapes.get('commerce.alcaiceria')).not.toEqual(baseline.get('commerce.alcaiceria'))
   const river = shapes.get('water.darro')
   if (river?.type !== 'MultiLineString') throw Error('Expected the open reaches of the Darro')
-  expect(river.coordinates).toHaveLength(2)
-  expect(river.coordinates[0].at(-1)![1]).toBeGreaterThan(river.coordinates[1][0][1])
+  expect(river.coordinates).toHaveLength(7)
   expect(shapes.get('gate.bib-rambla')).toBe(baseline.get('gate.bib-rambla'))
+})
+
+it('maps the full river corridors and a connected confluence at each non-Nasrid stop', () => {
+  const index = indexPublicPeriods(__PUBLIC_PERIOD_STATES__, baseline, 'c1492')
+  const referenceDarro = baseline.get('water.darro')
+  const referenceGenil = baseline.get('water.genil')
+  if (referenceDarro?.type !== 'LineString' || referenceGenil?.type !== 'LineString') throw Error('Missing reference rivers')
+  for (const [stop, covered] of [
+    ['c1100', undefined], ['c1550', [1]], ['c1800', [1, 3, 5]], ['c1850', [1, 3, 5, 7]],
+  ] as const) {
+    const features = index.features(stop, 'es')
+    const darro = features.find(f => f.id === 'water.darro')
+    const genil = features.find(f => f.id === 'water.genil')?.geometry
+    if (!darro || genil?.type !== 'LineString') throw Error('Missing rivers at ' + stop)
+    const geom = darro.geometry
+    if (geom.type !== 'LineString' && geom.type !== 'MultiLineString') throw Error('Missing Darro axis')
+    const reaches = geom.type === 'LineString' ? [geom.coordinates] : geom.coordinates
+    expect(reaches[0][0]).toEqual(referenceDarro.coordinates[0])
+    expect(genil.coordinates[0]).toEqual(referenceGenil.coordinates[0])
+    expect(genil.coordinates.at(-1)).toEqual(referenceGenil.coordinates.at(-1))
+    expect(genil.coordinates).toContainEqual(reaches.at(-1)!.at(-1))
+    expect(darro.properties.covered_parts).toEqual(covered)
+    for (let i = 1; i < reaches.length; i++) expect(reaches[i][0]).toEqual(reaches[i - 1].at(-1))
+  }
 })
 
 it('keeps the two documented c1550 canal reaches separate and reuses the precinct and building sites', () => {

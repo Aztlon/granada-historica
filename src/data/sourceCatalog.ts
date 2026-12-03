@@ -1,9 +1,10 @@
+import { unpackAssociation } from './catalogEncoding'
 import { sources } from './historicalData'
 import { normalizeSearchText } from './search'
 
 const audited = __SOURCE_CATALOG__
 const catalog = sources.flatMap(source => {
-  const associations = audited[source.id]
+  const associations = audited[source.id]?.map(unpackAssociation)
   if (!associations?.length) return []
   const citation = normalizeSearchText([source.id, source.title, source.author, source.publisher,
     source.year, source.identifier].join(' '))

@@ -7,8 +7,11 @@ declare module 'virtual:source-citations' {
   export default citations
 }
 declare const __PERIOD_REGISTRY__: import('./data/periodSchema').PeriodRegistry
-declare const __PLACE_PERIOD_SOURCES__: Record<string, { name: string; periods: Record<string, string[]> }>
-declare const __SOURCE_CATALOG__: Record<string, import('./data/schema').CatalogAssociation[]>
+declare module 'virtual:place-period-sources' {
+  const places: Record<string, { name: string; periods: Record<string, string[]> }>
+  export default places
+}
+declare const __SOURCE_CATALOG__: Record<string, ReturnType<typeof import('./data/catalogEncoding').packAssociation>[]>
 declare module 'virtual:candidate-items' {
   const items: unknown
   export default items

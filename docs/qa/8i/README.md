@@ -1,6 +1,8 @@
 # Job 8i · Granada at c. 1492 and c. 1850
 
-The public map loads 60 distinct places in 1492 and 29 in 1850. Four of the eight 1492 barrio identities have separate 1850 polygons. Both major rivers now span the city, but all nine baseline irrigation channels lack an 1850 line. The upper Albaicín and the inhabited land between Ciudad baja, the Genil and the Realejo are the most consequential district gaps in these views.
+**Checkpoint before the district revision.** The paired captures below document the 8i baseline. The [updated city view](1850-districts.jpg) shows the expanded parents, San Miguel Bajo, El Salvador and Puerta Monaita. Prioritize 8i3 for further district coverage.
+
+At that checkpoint the public map loaded 60 distinct places in 1492 and 29 in 1850. Four of the eight 1492 barrio identities have separate 1850 polygons. Both major rivers now span the city, but all nine baseline irrigation channels lack an 1850 line. The upper Albaicín and the inhabited land between Ciudad baja, the Genil and the Realejo are the most consequential district gaps in these views.
 
 ## Matched captures
 
@@ -62,7 +64,7 @@ Each job handles at most two shapes. For a polygon or line, record a dated locat
 | Job | Bounded deliverable |
 |---|---|
 | **8i1 · Generalife** | Correct the 1850 estate presentation and confirm its label at the city camera. Preserve the existing estate footprint and approximate grade. |
-| **8i2 · Upper Albaicín** | Test up to two barrio cores at the former Qadima and upper al-Bayyazin locations against Contreras’s keyed churches and dated street lists. Resolve their relationship to the parent polygon. |
+| **8i2 · Upper Albaicín · cores mapped** | Test up to two barrio cores at the former Qadima and upper al-Bayyazin locations against Contreras’s keyed churches and dated street lists. Resolve their relationship to the parent polygon. |
 | **8i3 · Southern town** | Locate San Matías and Las Angustias. Draw up to two supported inhabited cores and reconcile their edges with Ciudad baja and Realejo. |
 | **8i4 · Southern fringe** | Resolve La Loma’s later settlement toward Vistillas/Los Ángeles and the built San Antón approach beside the huertas. Document the successor identity or the remaining evidence gap for each. |
 | **8i5 · Northern approach** | Use Hospital Real and the period road network to locate San Ildefonso’s built core. Publish one supported outline or record the unresolved edges. |
