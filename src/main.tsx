@@ -9,6 +9,7 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 import { initializeCloudflareAnalytics } from './analytics/cloudflare'
 import { App } from './app/App'
 import './styles/global.css'
+import './styles/keykeeper.css'
 
 initializeCloudflareAnalytics()
 

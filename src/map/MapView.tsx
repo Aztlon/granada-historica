@@ -12,6 +12,7 @@ import type {
 } from '@maplibre/maplibre-gl-style-spec'
 import type { Feature, FeatureCollection, Point, Polygon, Position } from 'geojson'
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
+import { drawKeykeeperPin } from './keykeeperPin'
 import { CATEGORY_CONFIG } from '../data/categories'
 import type {
   Confidence,
@@ -48,6 +49,8 @@ const HISTORICAL_LAYER_IDS = [
   'historical-point-probable',
   'historical-point-approximate',
   'historical-point-disputed',
+  'keykeeper-place',
+  'keykeeper-route',
   'historical-selection-area',
   'historical-selection-line',
   'historical-selection-point',
@@ -773,14 +776,14 @@ function addHistoricalLayers(map: Map) {
     type: 'line',
     source: SOURCE_ID,
     filter: allFilters(geometryFilter('Polygon'), ['==', ['get', 'id'], '']),
-    paint: { 'line-color': '#f8d47b', 'line-width': 5 },
+    paint: { 'line-color': '#a73249', 'line-width': 5 },
   })
   map.addLayer({
     id: 'historical-selection-line',
     type: 'line',
     source: SOURCE_ID,
     filter: allFilters(geometryFilter('LineString'), ['==', ['get', 'id'], '']),
-    paint: { 'line-color': '#f8d47b', 'line-width': 7, 'line-opacity': 0.88 },
+    paint: { 'line-color': '#a73249', 'line-width': 7, 'line-opacity': 0.88 },
   })
   map.addLayer({
     id: 'historical-selection-point',
@@ -790,12 +793,30 @@ function addHistoricalLayers(map: Map) {
     paint: {
       'circle-radius': 12,
       'circle-color': 'rgba(0, 0, 0, 0)',
-      'circle-stroke-color': '#f8d47b',
+      'circle-stroke-color': '#a73249',
       'circle-stroke-width': 4,
     },
   })
 
   addHistoricalLabels(map)
+
+  map.addImage('keykeeper-pin', drawKeykeeperPin(), { pixelRatio: 2 })
+  for (const id of ['keykeeper-place', 'keykeeper-route']) {
+    map.addLayer({
+      id,
+      type: 'symbol',
+      source: SOURCE_ID,
+      filter: ['==', ['get', 'id'], ''],
+      layout: {
+        'icon-image': 'keykeeper-pin',
+        'icon-anchor': 'bottom',
+        'icon-size': 0.92,
+        'icon-allow-overlap': true,
+        'icon-ignore-placement': true,
+        'symbol-placement': id === 'keykeeper-route' ? 'line-center' : 'point',
+      },
+    })
+  }
 }
 
 function addConfidenceAreaOutline(map: Map, confidence: Confidence, dasharray: number[]) {
@@ -1150,6 +1171,11 @@ function applyMapState(
   )
 
   const selected = selectedFeatureId ?? ''
+  const selectedFilter: ExpressionSpecification = ['==', ['get', 'id'], selected]
+  map.setFilter('keykeeper-route', allFilters(geometryFilter('LineString'), categories, selectedFilter))
+  map.setFilter('keykeeper-place', allFilters(['!=', ['geometry-type'], 'LineString'], categories, selectedFilter))
+  map.setPaintProperty('keykeeper-route', 'icon-opacity', historicalOpacity)
+  map.setPaintProperty('keykeeper-place', 'icon-opacity', historicalOpacity)
   map.setFilter(
     'historical-selection-area',
     allFilters(geometryFilter('Polygon'), ['==', ['get', 'id'], selected]),
