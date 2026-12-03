@@ -1,7 +1,7 @@
-import type { HistoricalFeature } from './schema'
+import type { AtlasMapFeature } from './schema'
 
 export interface HistoricalSearchResult {
-  feature: HistoricalFeature
+  feature: AtlasMapFeature
   matchedOn: string | null
   score: number
 }
@@ -16,7 +16,7 @@ export function normalizeSearchText(value: string) {
 }
 
 export function searchHistoricalFeatures(
-  features: readonly HistoricalFeature[],
+  features: readonly AtlasMapFeature[],
   query: string,
   limit = 8,
 ): HistoricalSearchResult[] {
@@ -33,7 +33,7 @@ export function searchHistoricalFeatures(
 }
 
 function rankFeature(
-  feature: HistoricalFeature,
+  feature: AtlasMapFeature,
   normalizedQuery: string,
   tokens: readonly string[],
 ): HistoricalSearchResult | null {

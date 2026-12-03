@@ -148,8 +148,15 @@ export const featureCollectionSchema = z.object({
   features: z.array(historicalFeatureSchema),
 })
 
+export const sourceIdSchema = z.string().regex(/^source\.[a-z0-9][a-z0-9-]*$/)
+export const periodIdSchema = z.string().regex(/^c[1-9][0-9]{2,3}$/)
+export const localizedLabelSchema = z.object({
+  es: z.string().min(1),
+  en: z.string().min(1),
+})
+
 export const sourceSchema = z.object({
-  id: z.string().min(1),
+  id: sourceIdSchema,
   author: z.string().min(1),
   title: z.string().min(1),
   year: z.number().int().nullable(),
@@ -295,8 +302,25 @@ export type Confidence = (typeof CONFIDENCE_VALUES)[number]
 export type EvidenceBasis = (typeof EVIDENCE_BASIS_VALUES)[number]
 export type GeometryMethod = (typeof GEOMETRY_METHOD_VALUES)[number]
 export type HistoricalFeature = z.infer<typeof historicalFeatureSchema>
+export type AtlasMapFeature = Pick<HistoricalFeature, 'type' | 'id' | 'geometry'> & {
+  properties: Pick<HistoricalFeature['properties'], 'name' | 'historical_name' | 'modern_name' | 'aliases'
+    | 'modern_search_terms' | 'category' | 'subtype'> & { confidence: { location: Confidence } }
+}
+export type AtlasMapCollection = { type: 'FeatureCollection'; features: AtlasMapFeature[] }
 export type HistoricalFeatureCollection = z.infer<typeof featureCollectionSchema>
 export type HistoricalSource = z.infer<typeof sourceSchema>
+export type SourceCitation = Omit<HistoricalSource, 'notes' | 'reuse_status'>
+
+export interface CatalogAssociation {
+  role: string
+  stop_ids: string[]
+  represented_dates: string | null
+  places: { id: string; name: string }[]
+  geographic_scope: string
+  supports: string
+  locator: string
+  uncertainty: string
+}
 export type GeometryAuditEntry = z.infer<typeof geometryAuditEntrySchema>
 export type GazetteerEntry = z.infer<typeof gazetteerEntrySchema>
 export type InventoryStatus = (typeof INVENTORY_STATUS_VALUES)[number]

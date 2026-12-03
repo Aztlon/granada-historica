@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useEffectEvent, useMemo, useRef, useState } from 'react'
 import {
   Map,
   NavigationControl,
@@ -17,7 +17,7 @@ import { CATEGORY_CONFIG } from '../data/categories'
 import type {
   Confidence,
   FeatureCategory,
-  HistoricalFeatureCollection,
+  AtlasMapCollection,
 } from '../data/schema'
 import type { PlaceStop } from '../data/pilotSchema'
 import type { LocationFix } from '../location/types'
@@ -171,7 +171,7 @@ const allFilters = (...filters: ExpressionSpecification[]): ExpressionSpecificat
 ]
 
 interface MapViewProps {
-  featureCollection: HistoricalFeatureCollection
+  featureCollection: AtlasMapCollection
   historicalVisible: boolean
   historicalOpacity: number
   modernVisible: boolean
@@ -245,20 +245,26 @@ export function MapView({
     }
   }, [historicalOpacity, historicalVisible, modernStrength, modernVisible, selectedFeatureId, visibleCategories])
 
+  const renderedData = useMemo<FeatureCollection>(() => ({
+    type: 'FeatureCollection',
+    features: featureCollection.features.map(feature => ({
+      type: feature.type,
+      id: feature.id,
+      geometry: feature.geometry,
+      properties: {
+        id: feature.id, name: feature.properties.name, category: feature.properties.category,
+        subtype: feature.properties.subtype, confidence_location: feature.properties.confidence.location,
+      },
+    })) as Feature[],
+  }), [featureCollection])
+  const areaLabelData = useMemo(() => buildAreaLabelCollection(renderedData), [renderedData])
+  const getInitialSources = useEffectEvent(() => ({
+    renderedData, areaLabelData, featureCollection, pilotPlaces, activePlaceId,
+  }))
+  const selectMapFeature = useEffectEvent(onSelectFeature)
+
   useEffect(() => {
     if (!containerRef.current) return
-
-    const renderedData: FeatureCollection = {
-      type: 'FeatureCollection',
-      features: featureCollection.features.map((feature) => ({
-        ...feature,
-        properties: {
-          ...feature.properties,
-          confidence_location: feature.properties.confidence.location,
-        },
-      })) as Feature[],
-    }
-    const areaLabelData = buildAreaLabelCollection(renderedData)
 
     const map = new Map({
       container: containerRef.current,
@@ -279,6 +285,7 @@ export function MapView({
     map.addControl(new ScaleControl({ maxWidth: 110, unit: 'metric' }), 'bottom-left')
 
     map.once('load', () => {
+      const initial = getInitialSources()
       styleBasemap(map)
       basemapVisibilityRef.current = new globalThis.Map(
         (map.getStyle().layers ?? []).map((layer) => [
@@ -288,16 +295,16 @@ export function MapView({
       )
       map.addSource(SOURCE_ID, {
         type: 'geojson',
-        data: renderedData,
+        data: initial.renderedData,
         attribution: 'Datos históricos: Granada Histórica',
       })
       map.addSource(AREA_LABEL_SOURCE_ID, {
         type: 'geojson',
-        data: areaLabelData,
+        data: initial.areaLabelData,
       })
       map.addSource(PILOT_PLACES_SOURCE_ID, {
         type: 'geojson',
-        data: buildPilotPlaceCollection(pilotPlaces),
+        data: buildPilotPlaceCollection(initial.pilotPlaces, initial.activePlaceId),
       })
       map.addSource(VISITOR_LOCATION_SOURCE_ID, {
         type: 'geojson',
@@ -319,7 +326,7 @@ export function MapView({
         current.selectedFeatureId,
         basemapVisibilityRef.current,
       )
-      focusFeature(map, featureCollection, current.selectedFeatureId)
+      focusFeature(map, initial.featureCollection, current.selectedFeatureId)
       setStatus('ready')
     })
 
@@ -329,7 +336,7 @@ export function MapView({
 
     const selectFeature = (event: MapLayerMouseEvent) => {
       const featureId = event.features?.[0]?.properties?.id
-      if (typeof featureId === 'string') onSelectFeature(featureId)
+      if (typeof featureId === 'string') selectMapFeature(featureId)
     }
     const showPointer = () => {
       map.getCanvas().style.cursor = 'pointer'
@@ -367,7 +374,13 @@ export function MapView({
       mapRef.current = null
       map.remove()
     }
-  }, [featureCollection, onLocationFollowChange, onSelectFeature, onSelectPlace, pilotPlaces, text.locale])
+  }, [onLocationFollowChange, onSelectPlace, text.locale])
+
+  useEffect(() => {
+    const map = mapRef.current
+    map?.getSource<GeoJSONSource>(SOURCE_ID)?.setData(renderedData)
+    map?.getSource<GeoJSONSource>(AREA_LABEL_SOURCE_ID)?.setData(areaLabelData)
+  }, [areaLabelData, renderedData])
 
   useEffect(() => {
     const map = mapRef.current
@@ -1233,7 +1246,7 @@ function applyHistoricalOpacity(map: Map, opacity: number) {
 
 function focusFeature(
   map: Map,
-  collection: HistoricalFeatureCollection,
+  collection: AtlasMapCollection,
   selectedFeatureId: string | null,
 ) {
   if (!selectedFeatureId) return

@@ -83,7 +83,6 @@ export function messages(locale: Locale) {
     language: en ? 'Español' : 'English',
     languageLabel: en ? 'Change language to Spanish' : 'Cambiar idioma a inglés',
     periodEyebrow: en ? 'Historical view' : 'Vista histórica',
-    period: en ? 'Granada, c. 1492' : 'Granada, c. 1492',
     layers: en ? 'Layers' : 'Capas',
     mapView: en ? 'Map view' : 'Vista del mapa',
     closeLayers: en ? 'Close layers panel' : 'Cerrar el panel de capas',

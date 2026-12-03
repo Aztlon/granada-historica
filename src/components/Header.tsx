@@ -1,10 +1,10 @@
 import { KeykeeperBrand } from './KeykeeperBrand'
 import { SearchBox } from './SearchBox'
-import type { HistoricalFeature } from '../data/schema'
+import type { AtlasMapFeature } from '../data/schema'
 import type { Messages } from '../i18n/messages'
 
 interface HeaderProps {
-  features: readonly HistoricalFeature[]
+  features: readonly AtlasMapFeature[]
   onSelectFeature: (featureId: string) => void
   onOpenInfo: () => void
   onToggleLocale: () => void

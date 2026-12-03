@@ -1,4 +1,3 @@
-import periodsJson from '../../data/periods.json'
 import areasRaw from '../../data/research/c1550/areas.geojson?raw'
 import linesRaw from '../../data/research/c1550/lines.geojson?raw'
 import candidateJson from '../../data/research/c1550/m10.5-candidate.json'
@@ -7,6 +6,7 @@ import titleDecisionsJson from '../../data/research/c1550/period-title-decisions
 import pointsRaw from '../../data/research/c1550/points.geojson?raw'
 import { publicEntityPresentations } from './entityPresentation'
 import type { InternalComparisonDataset } from './internalComparisonTypes'
+import { getPeriodDefinition } from './periods'
 import {
   entityPresentationRegistrySchema,
   periodTitleDecisionRegistrySchema,
@@ -15,7 +15,6 @@ import {
   M10_5_FEATURE_IDS,
   c1550M10_5CandidateSchema,
   periodFeatureCollectionSchema,
-  periodRegistrySchema,
 } from './temporalSchema'
 
 const collections = [pointsRaw, linesRaw, areasRaw].map((raw) =>
@@ -24,9 +23,7 @@ const collections = [pointsRaw, linesRaw, areasRaw].map((raw) =>
 const candidate = c1550M10_5CandidateSchema.parse(candidateJson)
 const researchPresentations = entityPresentationRegistrySchema.parse(researchPresentationsJson)
 const titleDecisions = periodTitleDecisionRegistrySchema.parse(titleDecisionsJson)
-const period = periodRegistrySchema.parse(periodsJson).periods.find(({ id }) => id === 'c1550')
-
-if (!period) throw new Error('No se encuentra la definición del periodo c1550.')
+const period = getPeriodDefinition('c1550')
 
 const featuresById = new Map(
   collections.flatMap((collection) => collection.features).map((feature) => [feature.id, feature]),

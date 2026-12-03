@@ -3,12 +3,10 @@ import geometryAuditJson from '../../data/geometry-audit.json'
 import gazetteerJson from '../../data/gazetteer.json'
 import linesRaw from '../../data/geo/lines.geojson?raw'
 import pointsRaw from '../../data/geo/points.geojson?raw'
-import sourcesJson from '../../data/sources.json'
 import {
   featureCollectionSchema,
   gazetteerSchema,
   geometryAuditSchema,
-  sourceRegistrySchema,
   type HistoricalFeatureCollection,
 } from './schema'
 
@@ -16,7 +14,7 @@ const collections = [pointsRaw, linesRaw, areasRaw].map((raw) =>
   featureCollectionSchema.parse(JSON.parse(raw)),
 )
 
-export const sources = sourceRegistrySchema.parse(sourcesJson)
+export const sources = __SOURCE_CITATIONS__
 export const sourcesById = new Map(sources.map((source) => [source.id, source]))
 export const geometryAudit = geometryAuditSchema.parse(geometryAuditJson)
 export const geometryAuditByFeatureId = new Map(

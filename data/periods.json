@@ -1,13 +1,93 @@
 {
+  "default_period_id": "c1492",
   "periods": [
     {
+      "id": "c1100",
+      "located_sites": [{
+        "publication_status": "publishable",
+        "place_id": "gate.monaita",
+        "source_id": "source.granada-monaita",
+        "note": {
+          "es": "Monaita daba acceso a la Alcazaba Qadima. El punto señala la puerta conservada. Las reformas posteriores modificaron el acceso.",
+          "en": "Monaita was an entrance to the Alcazaba Qadima. The point marks the surviving gate. Later alterations changed the entrance."
+        }
+      }, {
+        "publication_status": "publishable",
+        "place_id": "site.placeta-escuelas-1",
+        "source_id": "source.junta-placeta-escuelas-2011",
+        "note": {
+          "es": "En 2011, las catas en los muros de la casa dejaron ver 8,5 m de tapial de calicanto, con un alzado conservado de hasta 4,02 m. Los arqueólogos atribuyeron esta fábrica a la primera cerca zirí del siglo XI y distinguieron reparaciones posteriores. Situaron el torreón en la linde con el n.º 2. En 2025, el seguimiento de la demolición volvió a documentar restos de la muralla en el solar.",
+          "en": "In 2011, archaeologists examining the house walls recorded 8.5 m of lime-and-stone rammed earth, surviving up to 4.02 m high. They attributed this fabric to the first Zirid enclosure of the eleventh century and distinguished later repairs. They located the tower at the boundary with No. 2. Monitoring during demolition in 2025 again documented wall remains on the plot."
+        },
+        "excavation": {
+          "name": {"es": "Muralla de la Placeta de las Escuelas, 1", "en": "Excavated wall at 1 Placeta de las Escuelas"},
+          "category": "walls_gates",
+          "aliases": ["Placeta de las Escuelas", "San Juan de los Reyes", "Alcazaba Qadima"],
+          "parcel_reference": "7552005VG4175B",
+          "parcel_record": "https://www.granada.org/inet/regiourb.nsf/fae0305c435d5f7ac12589b400238263/b04cb57e2f663ba9c1258b78002f2c14/%24FILE/Certificado%20Pleno%2026-7-24.pdf",
+          "coordinates": [-3.5921649, 37.1798290],
+          "extent": {
+            "es": "El punto localiza la parcela excavada. El tramo medido pertenece a la primera cerca de la Alcazaba Qadima. Prolongar el trazado fuera del solar requiere relacionar este hallazgo con otras excavaciones. La posición exacta de los extremos del tramo queda abierta en el mapa.",
+            "en": "The point locates the excavation parcel. The measured section belongs to the first enclosure of the Alcazaba Qadima. Its course beyond the plot is inferred by comparing finds from other excavations. The exact endpoints of this section remain unmapped."
+          }
+        }
+      }],
+      "representative_year": 1100,
+      "evidence_window": {
+        "from_year": 1001,
+        "to_year": 1100
+      },
+      "status": "none",
+      "source_access": "public",
+      "label": {
+        "es": "Granada, c. 1100 — La ciudad zirí",
+        "en": "Granada, c. 1100 — The Zirid city"
+      },
+      "short_label": { "es": "c. 1100", "en": "c. 1100" },
+      "interpretation": {
+        "es": "Las defensas y el abastecimiento de agua de la ciudad zirí a lo largo del siglo XI.",
+        "en": "The defenses and water supply of the Zirid city over the eleventh century."
+      },
+      "coverage": {
+        "es": "Los sondeos de la Placeta de las Escuelas documentan un tramo de la cerca. La atribución al siglo XI de la torre más antigua de Laurel Alta es provisional.",
+        "en": "Excavations at Placeta de las Escuelas document a section of the enclosure. The earlier tower at Laurel Alta is provisionally dated to the eleventh century."
+      }
+    },
+    {
       "id": "c1492",
+      "located_sites": [{
+        "publication_status": "publishable",
+        "place_id": "site.horno-del-vidrio",
+        "source_id": "source.horno-vidrio-espino",
+        "phase": {"es": "Casa nazarí", "en": "Nasrid house"},
+        "note": {
+          "es": "El pórtico norte de Horno del Vidrio 14 se abría al patio de una vivienda nazarí. En Espino 1 se conservan partes de las crujías sur y este de la misma casa. La excavación identificó también conducciones de agua de los siglos XIV y XV.",
+          "en": "At Horno del Vidrio 14, the north portico opened onto the courtyard of a Nasrid house. Parts of its south and east wings survive at Espino 1. The excavation also identified water channels dating to the fourteenth and fifteenth centuries."
+        },
+        "excavation": {
+          "name": {"es": "Horno del Vidrio y Monte de Piedad", "en": "Horno del Vidrio and Monte de Piedad"},
+          "category": "urban_structure",
+          "aliases": ["Horno del Vidrio 14", "Espino 1", "Monte de Piedad 7–9", "Axares"],
+          "parcel_reference": "7752510VG4175B",
+          "parcel_record": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36721/75/AAA_2023_414_gallegocastellon_callehornodelvidrio14_granada.pdf#page=9",
+          "coordinates": [-3.5906205, 37.1794044],
+          "extent": {
+            "es": "El punto sitúa la parcela del pórtico norte. Los restos de las dos parcelas permiten reconocer una casa. Su perímetro completo y el uso de cada habitación hacia 1492 siguen abiertos.",
+            "en": "The point marks the parcel containing the north portico. The remains on the two parcels identify one house. Its full footprint and the use of individual rooms around 1492 remain uncertain."
+          }
+        }
+      }],
       "representative_year": 1492,
       "evidence_window": {
         "from_year": 1482,
         "to_year": 1492
       },
       "status": "published",
+      "source_access": "public",
+      "coverage": {
+        "es": "La reconstrucción revisada incluye las puertas, barrios, cauces y edificios de la Granada nazarí tardía.",
+        "en": "The reviewed reconstruction includes the gates, quarters, waterways and buildings of late Nasrid Granada."
+      },
       "label": {
         "es": "Granada, c. 1492",
         "en": "Granada, c. 1492"
@@ -23,12 +103,52 @@
     },
     {
       "id": "c1550",
+      "located_sites": [{
+        "publication_status": "publishable",
+        "place_id": "religious.madraza-yusufiyya",
+        "source_id": "source.ugr-madraza",
+        "point_use": {
+          "name": {"es": "Cabildo de Granada (antigua Madraza)", "en": "Granada city council (former Madraza)"},
+          "category": "commerce_civic",
+          "subtype": "municipal_council"
+        },
+        "note": {
+          "es": "La antigua Madraza pasó al Cabildo en 1501. Hasta 1513 se incorporó un edificio contiguo para albergar la sala de reuniones de los veinticuatro. El punto señala el Palacio de la Madraza en la calle Oficios. La planta de la sede municipal hacia 1550 queda abierta.",
+          "en": "The city council took over the former Madraza in 1501. By 1513 an adjoining building housed the meeting room of the twenty-four councillors. The point marks the Palacio de la Madraza on Calle Oficios. The extent of the council premises around 1550 remains uncertain."
+        }
+      }, {
+        "publication_status": "publishable",
+        "place_id": "site.horno-del-vidrio",
+        "source_id": "source.monte-piedad-hornos",
+        "phase": {"es": "Taller de vidrio morisco", "en": "Morisco glass workshop"},
+        "note": {
+          "es": "En la estancia oriental de Monte de Piedad 7–9, dos hornos cortan un empedrado anterior. El mayor se apoya en un muro preexistente. El suelo y los peldaños de acceso ayudaron a identificar el espacio de trabajo. Las dos memorias de 2023 describen este mismo par de hornos.",
+          "en": "In the eastern room at Monte de Piedad 7–9, two furnaces cut through earlier paving. The larger furnace was built against an existing wall. The floor and entrance steps helped identify the workspace. Both reports from the 2023 fieldwork describe this same pair of furnaces."
+        },
+        "excavation": {
+          "name": {"es": "Horno del Vidrio y Monte de Piedad", "en": "Horno del Vidrio and Monte de Piedad"},
+          "category": "commerce_civic",
+          "aliases": ["Horno del Vidrio 14", "Espino 1", "Monte de Piedad 7–9", "Axares", "hornos", "glassworks"],
+          "parcel_reference": "7752508VG4175B",
+          "parcel_record": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36721/75/AAA_2023_414_gallegocastellon_callehornodelvidrio14_granada.pdf#page=9",
+          "coordinates": [-3.5904608, 37.1793017],
+          "extent": {
+            "es": "El punto sitúa la parcela del taller en la zona C de la excavación. Su atribución al siglo XVI permite incluirlo en este corte. Se desconocen los años exactos de funcionamiento de los hornos.",
+            "en": "The point marks the workshop parcel in excavation zone C. The workshop is dated to the sixteenth century. Its precise years of operation are unknown."
+          }
+        }
+      }],
       "representative_year": 1550,
       "evidence_window": {
         "from_year": 1540,
         "to_year": 1560
       },
       "status": "research",
+      "source_access": "public",
+      "coverage": {
+        "es": "Las fuentes documentan obras imperiales, antiguas mezquitas y los hornos de vidrio de Monte de Piedad. La reconstrucción urbana sigue en revisión.",
+        "en": "Sources document imperial building works, former mosques and the glass furnaces at Monte de Piedad. The city reconstruction is under review."
+      },
       "label": {
         "es": "Granada, c. 1550 — La ciudad morisca y renacentista",
         "en": "Granada, c. 1550 — The Morisco and Renaissance city"
@@ -41,6 +161,117 @@
         "es": "La transformación cristiana e imperial de la ciudad heredada mientras la Granada morisca seguía siendo una realidad urbana esencial.",
         "en": "The Christian and imperial transformation of the inherited city while Morisco Granada remained an essential urban reality."
       }
+    },
+    {
+      "id": "c1800",
+      "featured_sources": [
+        {
+          "source_id": "source.amgr-cartografia-3-1796",
+          "label": { "es": "1796 · Plano de la ciudad", "en": "1796 · City plan" }
+        },
+        {
+          "source_id": "source.amgr-cartografia-6-1819",
+          "label": { "es": "1819 · Ciudad y término municipal", "en": "1819 · City and municipal territory" }
+        },
+        {
+          "source_id": "source.granada-archive-cabildo-index",
+          "label": { "es": "1800–1810 · Índice de actas del Cabildo", "en": "1800–1810 · Council minutes index" }
+        }
+      ],
+      "representative_year": 1800,
+      "evidence_window": {
+        "from_year": 1796,
+        "to_year": 1819
+      },
+      "status": "none",
+      "source_access": "public",
+      "label": {
+        "es": "Granada, c. 1800 — Los planos de Dalmau",
+        "en": "Granada, c. 1800 — Dalmau’s surveys"
+      },
+      "short_label": { "es": "c. 1800", "en": "c. 1800" },
+      "interpretation": {
+        "es": "La ciudad y su término entre finales del siglo XVIII y principios del XIX.",
+        "en": "The city and its municipal territory in the late eighteenth and early nineteenth centuries."
+      },
+      "coverage": {
+        "es": "El levantamiento de Dalmau de 1796 representa la ciudad. El de 1819 abarca también el término municipal y los pagos de la Vega.",
+        "en": "Dalmau’s 1796 survey depicts the city. His 1819 survey also covers the municipal territory and the agricultural districts of the Vega."
+      }
+    },
+    {
+      "id": "c1850",
+      "representative_year": 1850,
+      "evidence_window": { "from_year": 1831, "to_year": 1872 },
+      "status": "none",
+      "source_access": "public",
+      "short_label": { "es": "c. 1850", "en": "c. 1850" },
+      "label": { "es": "Granada, c. 1850 — Mercados, plazas y el Darro", "en": "Granada, c. 1850 — Markets, squares and the Darro" },
+      "interpretation": {
+        "es": "Los planos urbanos y las excavaciones permiten seguir la transformación del centro de Granada a mediados del siglo XIX.",
+        "en": "City plans and excavations document changes in central Granada in the mid-nineteenth century."
+      },
+      "coverage": {
+        "es": "El incendio de 1843 transformó la Alcaicería y Bib-Rambla. El plano de 1853 y el sondeo de Reyes Católicos 23 permiten seguir las obras del Darro.",
+        "en": "The 1843 fire reshaped the Alcaicería and Bib-Rambla. The 1853 city plan and the excavation at 23 Reyes Católicos document work along the Darro."
+      },
+      "featured_sources": [{
+        "source_id": "source.amgr-cartografia-9-1853",
+        "label": { "es": "1853 · Plano de José Contreras", "en": "1853 · José Contreras’s city plan" }
+      }],
+      "located_sites": [{
+        "publication_status": "publishable",
+        "place_id": "commerce.alcaiceria",
+        "source_id": "source.granada-centre-plan",
+        "point_use": {
+          "name": { "es": "Alcaicería tras el incendio de 1843", "en": "Alcaicería after the 1843 fire" },
+          "category": "commerce_civic", "subtype": "silk_market",
+          "parcel": { "reference": "6947305VG4164F", "coordinates": [-3.5988403, 37.1754397] }
+        },
+        "note": {
+          "es": "La Alcaicería se reconstruyó tras el incendio de 1843. El punto sitúa el mercado en la actual calle Alcaicería, 1. La extensión exacta de las tiendas reconstruidas queda abierta.",
+          "en": "The market was rebuilt after the 1843 fire. The point locates it at present-day 1 Calle Alcaicería. The extent of the rebuilt shops remains uncertain."
+        }
+      }, {
+        "publication_status": "publishable",
+        "place_id": "water.darro",
+        "source_id": "source.junta-darro-reyes-catolicos",
+        "point_use": {
+          "name": { "es": "Bóveda del Darro · Reyes Católicos 23", "en": "Darro vault · Reyes Católicos 23" },
+          "category": "water_infrastructure", "subtype": "river_vault",
+          "parcel": { "reference": "7047606VG4174F", "coordinates": [-3.5988884, 37.1748089] }
+        },
+        "note": {
+          "es": "El tramo entre la plaza del Carmen y el puente del Carbón se terminó en 1858. En Reyes Católicos 23, la excavación relacionó la cimentación de la fachada con el muro lateral de la bóveda. El punto corresponde a la dirección actual del sondeo.",
+          "en": "The section from Plaza del Carmen to Puente del Carbón was completed in 1858. At 23 Reyes Católicos, excavators linked the façade foundation to the side wall of the vault. The point marks the present-day address of the excavation."
+        }
+      }, {
+        "publication_status": "publishable",
+        "place_id": "urban.plaza-bib-rambla",
+        "source_id": "source.granada-bib-rambla-square",
+        "point_use": {
+          "name": { "es": "Plaza de Bib-Rambla", "en": "Bib-Rambla square" },
+          "category": "urban_structure", "subtype": "square",
+          "parcel": { "reference": "6946802VG4164F", "coordinates": [-3.5999109, 37.1748076] }
+        },
+        "note": {
+          "es": "El incendio de la Alcaicería de 1843 afectó a la plaza. El punto señala su borde actual a la altura del número 3. La ficha municipal deja abierta la extensión de los daños.",
+          "en": "The Alcaicería fire of 1843 affected the square. The point marks its present-day edge at No. 3. The municipal account leaves the extent of the damage open."
+        }
+      }, {
+        "publication_status": "publishable",
+        "place_id": "religious.santa-cruz-real",
+        "source_id": "source.granada-santa-cruz-real",
+        "point_use": {
+          "name": { "es": "Convento de Santa Cruz la Real", "en": "Santa Cruz la Real convent" },
+          "category": "religion_learning", "subtype": "convent",
+          "parcel": { "reference": "7245307VG4174E", "coordinates": [-3.5950601, 37.1733636] }
+        },
+        "note": {
+          "es": "La desamortización del siglo XIX fragmentó el convento. El Coristado quedó separado en la plaza de los Campos. El punto sitúa la dirección municipal del conjunto en la plaza de Santo Domingo, 8. Se desconoce la fecha de cada segregación.",
+          "en": "Nineteenth-century confiscation divided the convent property. The novices’ quarters became a separate building on Plaza de los Campos. The point marks the listed convent address at 8 Plaza de Santo Domingo. Individual divisions remain undated."
+        }
+      }]
     }
   ]
 }

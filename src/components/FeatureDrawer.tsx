@@ -1,29 +1,40 @@
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useEffectEvent, useRef, type ReactNode } from 'react'
 import {
   SUBTYPE_LABELS,
 } from '../data/categories'
 import { gazetteerSummary } from '../data/historicalData'
+import { getPeriodDefinition, publicPeriods } from '../data/periods'
+import type { PeriodDefinition } from '../data/periodSchema'
 import type {
   ComparisonPeriod,
   InternalPeriodDetail,
   PeriodUnavailableSelection,
 } from '../data/internalComparisonTypes'
 import type { LocalizedEntityPresentation } from '../data/entityPresentation'
-import type { GazetteerEntry, HistoricalFeature, HistoricalSource } from '../data/schema'
+import type { GazetteerEntry, HistoricalFeature, SourceCitation } from '../data/schema'
 import type { Messages } from '../i18n/messages'
+
+function cadastralPointUrl(reference: string) {
+  return `https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_CPMRC?Provincia=Granada&Municipio=Granada&SRS=EPSG:4326&RC=${encodeURIComponent(reference)}`
+}
 
 interface FeatureDrawerProps {
   isOpen: boolean
   feature: HistoricalFeature | null
   gazetteerEntry: GazetteerEntry | null
-  sourcesById: ReadonlyMap<string, HistoricalSource>
+  sourcesById: ReadonlyMap<string, SourceCitation>
   onClose: () => void
   isLanguageFallback: boolean
   presentation?: LocalizedEntityPresentation | null
   periodDetail?: InternalPeriodDetail | null
   unavailableSelection?: PeriodUnavailableSelection | null
-  onSelectPeriod?: (period: ComparisonPeriod) => void
-  currentPeriod?: ComparisonPeriod
+  placeName?: string
+  documentedStops: PeriodDefinition[]
+  periodSources: SourceCitation[]
+  site?: NonNullable<PeriodDefinition['located_sites']>[number]
+  onOpenSource: (id: string, opener: HTMLButtonElement) => void
+  onSelectPeriod: (period: string) => void
+  currentPeriod: string
   text: Messages
 }
 
@@ -37,13 +48,22 @@ export function FeatureDrawer({
   presentation = null,
   periodDetail = null,
   unavailableSelection = null,
+  placeName,
+  documentedStops,
+  periodSources,
+  site,
+  onOpenSource,
   onSelectPeriod,
-  currentPeriod = 'c1492',
+  currentPeriod,
   text,
 }: FeatureDrawerProps) {
   const closeButtonRef = useRef<HTMLButtonElement>(null)
-  const drawerRef = useRef<HTMLElement>(null)
+  const periodControlRef = useRef<HTMLSelectElement>(null)
+  const drawerRef = useRef<HTMLDivElement>(null)
   const returnFocusRef = useRef<HTMLElement | null>(null)
+  const closeFromKeyboard = useEffectEvent(onClose)
+  const en = text.locale === 'en'
+  const period = getPeriodDefinition(currentPeriod)
 
   useEffect(() => {
     if (!isOpen) return
@@ -51,13 +71,14 @@ export function FeatureDrawer({
     returnFocusRef.current = document.activeElement as HTMLElement | null
     closeButtonRef.current?.focus()
     const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.target instanceof Element && event.target.closest('dialog[open]')) return
       if (event.key === 'Escape') {
-        onClose()
+        closeFromKeyboard()
         return
       }
       if (event.key !== 'Tab' || !drawerRef.current) return
       const focusable = [...drawerRef.current.querySelectorAll<HTMLElement>(
-        'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])',
       )]
       if (focusable.length === 0) return
       const first = focusable[0]
@@ -76,7 +97,7 @@ export function FeatureDrawer({
       window.removeEventListener('keydown', handleKeyDown)
       returnFocusRef.current?.focus()
     }
-  }, [isOpen, onClose])
+  }, [isOpen])
 
   return (
     <>
@@ -89,7 +110,7 @@ export function FeatureDrawer({
         tabIndex={isOpen ? 0 : -1}
         onClick={onClose}
       />
-      <aside
+      <div
         ref={drawerRef}
         className={`feature-drawer ${isOpen ? 'feature-drawer--open' : ''}`}
         role="dialog"
@@ -104,14 +125,14 @@ export function FeatureDrawer({
             <p className="panel-kicker">
               {periodDetail
                 ? text.categoryLabels[periodDetail.feature.properties.category]
-                : feature
+                : site?.excavation ? (en ? 'Excavation site' : 'Parcela excavada') : feature
                   ? text.categoryLabels[feature.properties.category]
-                  : unavailableSelection
+                  : placeName || unavailableSelection
                     ? (text.locale === 'en' ? 'Period comparison' : 'Comparación de periodos')
                     : text.aboutProject}
             </p>
             <h2 id="drawer-title">
-              {feature?.properties.name ?? unavailableSelection?.name ?? text.projectTitle}
+              {feature?.properties.name ?? unavailableSelection?.name ?? placeName ?? text.projectTitle}
             </h2>
           </div>
           <button
@@ -125,29 +146,26 @@ export function FeatureDrawer({
           </button>
         </div>
 
-        {feature && onSelectPeriod && (
-          <div className="drawer-period-switch" role="group" aria-label={text.locale === 'en' ? 'Compare historical period' : 'Comparar periodo histórico'}>
-            <span>{text.locale === 'en' ? `Viewing ${currentPeriod === 'c1492' ? 'c. 1492' : 'c. 1550'}` : `Vista ${currentPeriod === 'c1492' ? 'c. 1492' : 'c. 1550'}`}</span>
-            <button
-              type="button"
-              onClick={() => onSelectPeriod(currentPeriod === 'c1492' ? 'c1550' : 'c1492')}
-            >
-              {text.locale === 'en'
-                ? `Compare in ${currentPeriod === 'c1492' ? 'c. 1550' : 'c. 1492'}`
-                : `Comparar en ${currentPeriod === 'c1492' ? 'c. 1550' : 'c. 1492'}`}
-            </button>
-          </div>
+        {(placeName || feature) && (
+          <label className="drawer-period-switch">
+            {en ? 'Period for this place' : 'Periodo de este lugar'}
+            <select ref={periodControlRef} value={currentPeriod} onChange={event => onSelectPeriod(event.target.value)}>
+              {publicPeriods.map(stop => (
+                <option key={stop.id} value={stop.id}>{stop.short_label[text.locale]}</option>
+              ))}
+            </select>
+          </label>
         )}
 
         {periodDetail ? (
           <PeriodFeatureDetails detail={periodDetail} sourcesById={sourcesById} text={text} />
-        ) : unavailableSelection && onSelectPeriod ? (
+        ) : unavailableSelection ? (
           <UnavailablePeriodDetails
             selection={unavailableSelection}
             onSelectPeriod={onSelectPeriod}
             text={text}
           />
-        ) : feature ? (
+        ) : feature && !site ? (
           <FeatureDetails
             feature={feature}
             gazetteerEntry={gazetteerEntry}
@@ -156,10 +174,66 @@ export function FeatureDrawer({
             presentation={presentation}
             text={text}
           />
+        ) : placeName ? (
+          <div className="drawer-content">
+            {site?.phase && <h3>{site.phase[text.locale]}</h3>}
+            {site && <p className="drawer-lede">{site.note[text.locale]}</p>}
+            {site?.point_use?.parcel && <a target="_blank" rel="noreferrer"
+              href={cadastralPointUrl(site.point_use.parcel.reference)}>
+              {en ? 'Cadastral reference point' : 'Punto de referencia catastral'} · {site.point_use.parcel.reference}
+            </a>}
+            {site?.excavation && (
+              <DetailSection title={en ? 'Extent of the observation' : 'Alcance de la observación'}>
+                <p>{site.excavation.extent[text.locale]}</p>
+                <p><a href={site.excavation.parcel_record} target="_blank" rel="noreferrer">
+                  {en ? 'Parcel identification' : 'Identificación de la parcela'}
+                </a> · <a href={site.excavation.coordinate_record ?? cadastralPointUrl(site.excavation.parcel_reference)} target="_blank" rel="noreferrer">
+                  {en ? 'Cadastral point' : 'Punto catastral'} · {site.excavation.parcel_reference}
+                </a></p>
+              </DetailSection>
+            )}
+            {!periodSources.length && (
+              <>
+                <p className="drawer-lede" role="status">{en
+                  ? `The atlas has no documented evidence for this place around ${period.representative_year}.`
+                  : `El atlas aún no documenta este lugar hacia ${period.representative_year}.`}</p>
+                <p>{en ? 'Explore this place in a documented period.' : 'Consulta este lugar en un periodo documentado.'}</p>
+                <div className="documented-periods">
+                  {documentedStops.map(stop => (
+                    <button key={stop.id} type="button" className="period-switch-button" onClick={() => {
+                      periodControlRef.current?.focus()
+                      onSelectPeriod(stop.id)
+                    }}>
+                      {en ? 'View in' : 'Ver en'} {stop.short_label[text.locale]}
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
         ) : (
           <ProjectIntroduction text={text} />
         )}
-      </aside>
+        {periodSources.length > 0 && (
+          <section className="drawer-content sources-section">
+            <h3>{feature && !site
+              ? (en ? 'Catalog records for' : 'Fichas del catálogo para')
+              : (en ? 'Sources for' : 'Fuentes para')} {period.short_label[text.locale]}</h3>
+            <p>{en ? 'The catalog links these sources to this place or its surroundings.' : 'El catálogo vincula estas fuentes con este lugar o su entorno.'}</p>
+            <ul className="drawer-catalog-links">
+              {periodSources.map(source => (
+                <li key={source.id}>
+                  <button type="button" className="catalog-place-link" aria-haspopup="dialog"
+                    onClick={event => onOpenSource(source.id, event.currentTarget)}>{source.title}</button>
+                  {source.url && (!feature || site) && <a href={source.url} target="_blank" rel="noreferrer"
+                    aria-label={source.title}>{en ? 'Original record' : 'Registro original'} ↗</a>}
+                  {!source.url && source.identifier && <small>{source.identifier}</small>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
     </>
   )
 }
@@ -219,7 +293,7 @@ function FeatureDetails({
 }: {
   feature: HistoricalFeature
   gazetteerEntry: GazetteerEntry | null
-  sourcesById: ReadonlyMap<string, HistoricalSource>
+  sourcesById: ReadonlyMap<string, SourceCitation>
   isLanguageFallback: boolean
   presentation: LocalizedEntityPresentation | null
   text: Messages
@@ -326,7 +400,7 @@ function PeriodFeatureDetails({
   text,
 }: {
   detail: InternalPeriodDetail
-  sourcesById: ReadonlyMap<string, HistoricalSource>
+  sourcesById: ReadonlyMap<string, SourceCitation>
   text: Messages
 }) {
   const { feature, review, localizedFeature } = detail
@@ -482,7 +556,7 @@ function SourceList({
   id = 'sources-title',
 }: {
   citations: HistoricalFeature['properties']['citations']
-  sourcesById: ReadonlyMap<string, HistoricalSource>
+  sourcesById: ReadonlyMap<string, SourceCitation>
   text: Messages
   id?: string
 }) {

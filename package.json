@@ -32,8 +32,12 @@
     "qr:generate": "tsx scripts/generate-m7-assets.ts",
     "test": "vitest run",
     "test:e2e": "node scripts/run-e2e.mjs",
+    "test:e2e:live": "playwright test --config playwright.live.config.ts",
     "test:e2e:internal": "npm run build:internal && node scripts/run-e2e.mjs e2e/m10-4.spec.ts",
     "test:watch": "vitest",
+    "sources:coverage": "tsx scripts/source-coverage.ts",
+    "sources:sync": "tsx scripts/sync-sources.ts",
+    "sources:reconcile": "node scripts/run-e2e.mjs --reconcile",
     "validate:data": "tsx scripts/validate-data.ts"
   },
   "dependencies": {

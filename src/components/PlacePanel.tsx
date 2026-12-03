@@ -30,7 +30,7 @@ export function PlacePanel({
   onClearLocation,
 }: PlacePanelProps) {
   const closeRef = useRef<HTMLButtonElement>(null)
-  const panelRef = useRef<HTMLElement>(null)
+  const panelRef = useRef<HTMLDivElement>(null)
   const returnFocusRef = useRef<HTMLElement | null>(null)
   const onCloseRef = useRef(onClose)
   const en = locale === 'en'
@@ -72,7 +72,7 @@ export function PlacePanel({
     : null
 
   return (
-    <aside
+    <div
       ref={panelRef}
       className={`place-panel ${isOpen ? 'place-panel--open' : ''}`}
       role="dialog"
@@ -150,7 +150,7 @@ export function PlacePanel({
           onSelectPlace={onSelectPlace}
         />
       </div>
-    </aside>
+    </div>
   )
 }
 

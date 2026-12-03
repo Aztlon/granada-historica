@@ -4,6 +4,7 @@ import { Header } from '../components/Header'
 import { LayerControl } from '../components/LayerControl'
 import { MapLocationControl } from '../components/MapLocationControl'
 import { PeriodSelector } from '../components/PeriodSelector'
+import { SourcesPanel } from '../components/SourcesPanel'
 import { PlacePanel } from '../components/PlacePanel'
 import { CATEGORY_CONFIG } from '../data/categories'
 import {
@@ -18,7 +19,6 @@ import {
 } from '../data/historicalData'
 import {
   localizeInternalComparison,
-  type ComparisonPeriod,
   type InternalComparisonDataset,
   type InternalComparisonLoader,
   type PeriodUnavailableSelection,
@@ -26,7 +26,6 @@ import {
 import {
   localizeFeature,
   localizeFeatures,
-  parseAppRoute,
   pilotRoute,
   placeById,
   placePath,
@@ -35,13 +34,14 @@ import {
   type AppRoute,
 } from '../data/pilot'
 import type { Locale, PlaceStop } from '../data/pilotSchema'
-import { featureIdSchema, type FeatureCategory, type HistoricalFeatureCollection } from '../data/schema'
+import { defaultPeriodId, excavationNamesById, getPeriodDefinition, locatedSiteCollection, publicPeriods } from '../data/periods'
+import { placePeriodSources, readMapNavigation, writeMapNavigation } from '../data/mapNavigation'
+import type { AtlasMapCollection, FeatureCategory } from '../data/schema'
 import { messages } from '../i18n/messages'
 import { useMapLocation } from '../location/useMapLocation'
 
 const MapView = lazy(() => import('../map/MapView').then((module) => ({ default: module.MapView })))
 const NO_PILOT_PLACES: readonly PlaceStop[] = []
-const EMPTY_FEATURE_COLLECTION: HistoricalFeatureCollection = { type: 'FeatureCollection', features: [] }
 const DEFAULT_INTERNAL_COMPARISON_LOADER: InternalComparisonLoader | null = __ENABLE_INTERNAL_C1550__
   ? () => import('../data/internalComparisonData').then((module) => module.internalComparisonDataset)
   : null
@@ -55,15 +55,10 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
   const routeReopenRef = useRef<HTMLButtonElement>(null)
   const restoreRouteFocusRef = useRef(false)
   const initialUrl = useMemo(() => new URL(window.location.href), [])
-  const initialFeatureId = useMemo(
-    () => getFeatureId(initialUrl, isInternalComparison),
+  const { featureId: initialFeatureId, period: initialPeriod, route: initialRoute } = useMemo(
+    () => readMapNavigation(initialUrl, isInternalComparison),
     [initialUrl, isInternalComparison],
   )
-  const initialPeriod = useMemo(
-    () => getComparisonPeriod(initialUrl, isInternalComparison),
-    [initialUrl, isInternalComparison],
-  )
-  const initialRoute = useMemo(() => parseAppRoute(initialUrl.pathname), [initialUrl])
   const [locale, setLocale] = useState<Locale>(() => resolveLocale(initialUrl, navigator.languages))
   const [appRoute, setAppRoute] = useState<AppRoute>(initialRoute)
   const [isDrawerOpen, setIsDrawerOpen] = useState(Boolean(initialFeatureId))
@@ -76,7 +71,9 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
   const [modernStrength, setModernStrength] = useState(0.55)
   const [historicalOpacity, setHistoricalOpacity] = useState(0.85)
   const [selectedFeatureId, setSelectedFeatureId] = useState<string | null>(initialFeatureId)
-  const [comparisonPeriod, setComparisonPeriod] = useState<ComparisonPeriod>(initialPeriod)
+  const [comparisonPeriod, setComparisonPeriod] = useState(initialPeriod)
+  // undefined closes the catalog; null opens the period list; an ID opens that record.
+  const [catalogSource, setCatalogSource] = useState<string | null>()
   const [internalDataset, setInternalDataset] = useState<InternalComparisonDataset | null>(null)
   const [internalDataError, setInternalDataError] = useState(false)
   const [visibleCategories, setVisibleCategories] = useState<Set<FeatureCategory>>(
@@ -104,22 +101,29 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
     () => localizeFeatures(historicalFeatureCollection.features, locale),
     [locale],
   )
-  const localizedCollection = useMemo<HistoricalFeatureCollection>(() => ({
-    ...historicalFeatureCollection,
-    features: localizedFeatures,
-  }), [localizedFeatures])
   const internalView = useMemo(
     () => internalDataset ? localizeInternalComparison(internalDataset, locale) : null,
     [internalDataset, locale],
   )
-  const activeCollection = comparisonPeriod === 'c1550'
-    ? internalView?.collection ?? EMPTY_FEATURE_COLLECTION
-    : localizedCollection
-  const activeFeatures = activeCollection.features
+  const privateReview = isInternalComparison && comparisonPeriod === 'c1550'
+  const period = getPeriodDefinition(comparisonPeriod)
   const localizedFeaturesById = useMemo(
     () => new Map(localizedFeatures.map((feature) => [feature.id, feature])),
     [localizedFeatures],
   )
+  const siteCollection = useMemo(() => locatedSiteCollection(period, localizedFeaturesById, locale),
+    [period, localizedFeaturesById, locale])
+  const activeCollection = useMemo<AtlasMapCollection>(() => {
+    const reconstruction = comparisonPeriod === defaultPeriodId ? localizedFeatures
+      : privateReview ? internalView?.collection.features : undefined
+    if (!reconstruction) return siteCollection
+    const mappedIds = new Set(reconstruction.map(feature => feature.id))
+    return {
+      type: 'FeatureCollection',
+      features: [...reconstruction, ...siteCollection.features.filter(feature => !mappedIds.has(feature.id))],
+    }
+  }, [comparisonPeriod, localizedFeatures, privateReview, internalView, siteCollection])
+  const activeFeatures = activeCollection.features
   const selectedOriginalFeature = useMemo(
     () => comparisonPeriod === 'c1492'
       ? historicalFeatureCollection.features.find((feature) => feature.id === selectedFeatureId) ?? null
@@ -131,16 +135,30 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
     [locale, selectedOriginalFeature],
   )
   const selectedPresentation = useMemo(() => {
-    if (comparisonPeriod !== 'c1492' || !selectedFeatureId) return null
+    if (!selectedFeatureId) return null
     const presentation = publicEntityPresentationsById.get(selectedFeatureId)
     return presentation ? localizeEntityPresentation(presentation, locale) : null
-  }, [comparisonPeriod, locale, selectedFeatureId])
+  }, [locale, selectedFeatureId])
   const selectedFeature = activeFeatures.find((feature) => feature.id === selectedFeatureId) ?? null
+  const coverage = selectedFeatureId ? placePeriodSources.get(selectedFeatureId) : undefined
+  const placeName = selectedFeatureId && (
+    selectedPresentation?.canonicalName ?? excavationNamesById.get(selectedFeatureId)?.[locale]
+    ?? coverage?.name ?? localizedFeaturesById.get(selectedFeatureId)?.properties.name
+    ?? internalView?.detailsById.get(selectedFeatureId)?.localizedFeature.properties.name
+  )
+  const documentedStops = publicPeriods.filter(stop => {
+    if (!selectedFeatureId) return false
+    if (coverage?.periods[stop.id]?.length) return true
+    if (stop.id === defaultPeriodId) return localizedFeaturesById.has(selectedFeatureId)
+    return stop.id === internalDataset?.period.id && internalView?.detailsById.has(selectedFeatureId)
+  })
+  const periodSources = (coverage?.periods[comparisonPeriod] ?? []).flatMap(id => sourcesById.get(id) ?? [])
   const selectedPeriodDetail = comparisonPeriod === 'c1550' && selectedFeatureId
     ? internalView?.detailsById.get(selectedFeatureId) ?? null
     : null
   const unavailableSelection = useMemo<PeriodUnavailableSelection | null>(() => {
     if (!selectedFeatureId || selectedFeature || !internalView) return null
+    if (comparisonPeriod !== 'c1550' && comparisonPeriod !== 'c1492') return null
     if (comparisonPeriod === 'c1550') {
       const publicFeature = localizedFeatures.find((feature) => feature.id === selectedFeatureId)
       if (!publicFeature) return null
@@ -171,35 +189,47 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
     return counts
   }, [activeFeatures])
 
-  const selectFeature = useCallback((featureId: string) => {
+  const selectFeature = useCallback((featureId: string, targetPeriod = comparisonPeriod) => {
+    const target = getPeriodDefinition(targetPeriod)
+    const site = target.located_sites?.find(candidate => candidate.place_id === featureId)
+    const reviewCategory = targetPeriod === 'c1550'
+      ? internalView?.detailsById.get(featureId)?.localizedFeature.properties.category : undefined
+    const category = reviewCategory ?? site?.point_use?.category ?? site?.excavation?.category
+      ?? (targetPeriod === defaultPeriodId || site ? localizedFeaturesById.get(featureId)?.properties.category : undefined)
+    if (!category && !placePeriodSources.get(featureId)?.periods[targetPeriod]?.length) return
+    setComparisonPeriod(targetPeriod)
     setSelectedFeatureId(featureId)
     setIsDrawerOpen(true)
     setIsPlacePanelOpen(false)
     setIsHistoricalVisible(true)
-    const feature = activeFeatures.find((candidate) => candidate.id === featureId)
-    if (feature) {
-      setVisibleCategories((current) => current.has(feature.properties.category)
-        ? current
-        : new Set(current).add(feature.properties.category))
-    }
-    updateUrlState(featureId, comparisonPeriod, true)
-  }, [activeFeatures, comparisonPeriod])
+    if (category) setVisibleCategories((current) => current.has(category)
+      ? current
+      : new Set(current).add(category))
+    setAppRoute(writeMapNavigation(featureId, targetPeriod))
+  }, [comparisonPeriod, internalView, localizedFeaturesById])
 
   const closeDrawer = useCallback(() => {
     setIsDrawerOpen(false)
     setSelectedFeatureId(null)
-    updateUrlState(null, comparisonPeriod, isInternalComparison)
-    if (appRoute.kind === 'place' || appRoute.kind === 'route') setIsPlacePanelOpen(true)
-  }, [appRoute.kind, comparisonPeriod, isInternalComparison])
+    const route = writeMapNavigation(null, comparisonPeriod)
+    setAppRoute(route)
+    setIsPlacePanelOpen(route.kind === 'place' || route.kind === 'route')
+  }, [comparisonPeriod])
 
-  const selectPeriod = useCallback((period: ComparisonPeriod) => {
-    if (period === 'c1550' && !internalDataset) return
+  const selectPeriod = useCallback((period: string, replace = false) => {
+    if (period === comparisonPeriod) return
+    const site = getPeriodDefinition(period).located_sites?.find(candidate => candidate.place_id === selectedFeatureId)
+    const category = site?.point_use?.category ?? site?.excavation?.category
+    if (category) {
+      setVisibleCategories(current => current.has(category) ? current : new Set(current).add(category))
+    }
     setComparisonPeriod(period)
     setIsHistoricalVisible(true)
     setIsLayerControlOpen(false)
-    setIsPlacePanelOpen(false)
-    updateUrlState(selectedFeatureId, period, true)
-  }, [internalDataset, selectedFeatureId])
+    const route = writeMapNavigation(selectedFeatureId, period, replace)
+    setAppRoute(route)
+    setIsPlacePanelOpen(!selectedFeatureId && period === defaultPeriodId && Boolean(route.place || route.kind === 'route'))
+  }, [comparisonPeriod, selectedFeatureId])
 
   const selectPlace = useCallback((placeId: string) => {
     const place = placeById.get(placeId)
@@ -218,8 +248,10 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
     const url = new URL(window.location.href)
     url.pathname = routePath()
     url.searchParams.delete('feature')
+    url.searchParams.delete('period')
     window.history.pushState({}, '', `${url.pathname}${url.search}${url.hash}`)
     setAppRoute({ kind: 'route', place: null })
+    setComparisonPeriod(defaultPeriodId)
     setSelectedFeatureId(null)
     setIsDrawerOpen(false)
     setIsPlacePanelOpen(true)
@@ -236,6 +268,13 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
     restoreRouteFocusRef.current = false
   }, [isPlacePanelOpen])
 
+  function openCatalog(sourceId: string | null, opener: HTMLButtonElement) {
+    // The native dialog restores the previously focused element. Touching a
+    // button in WebKit leaves focus elsewhere unless we set it before showModal.
+    opener.focus({ preventScroll: true })
+    setCatalogSource(sourceId)
+  }
+
   const toggleLocale = useCallback(() => {
     const next: Locale = locale === 'es' ? 'en' : 'es'
     const url = new URL(window.location.href)
@@ -246,14 +285,15 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
 
   useEffect(() => {
     const restoreUrlState = () => {
+      setCatalogSource(undefined)
       const url = new URL(window.location.href)
-      const restoredRoute = parseAppRoute(url.pathname)
-      const featureId = getFeatureId(url, isInternalComparison)
-      const restoredPeriod = getComparisonPeriod(url, isInternalComparison)
+      const { route: restoredRoute, featureId, period: restoredPeriod } = readMapNavigation(url, isInternalComparison)
       setLocale(resolveLocale(url, navigator.languages))
       setAppRoute(restoredRoute)
       setSelectedFeatureId(featureId)
       setComparisonPeriod(restoredPeriod)
+      setIsLayerControlOpen(false)
+      setIsHistoricalVisible(true)
       setIsDrawerOpen(Boolean(featureId))
       setIsPlacePanelOpen(!featureId && (restoredRoute.kind === 'place' || restoredRoute.kind === 'route'))
     }
@@ -323,7 +363,7 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
           setSelectedFeatureId(null)
           setIsPlacePanelOpen(false)
           setIsDrawerOpen(true)
-          updateUrlState(null, comparisonPeriod, isInternalComparison)
+          setAppRoute(writeMapNavigation(null, comparisonPeriod))
         }}
         onToggleLocale={toggleLocale}
         text={text}
@@ -337,7 +377,7 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
             historicalOpacity={historicalOpacity}
             modernVisible={isModernVisible}
             modernStrength={modernStrength}
-            selectedFeatureId={selectedFeatureId}
+            selectedFeatureId={selectedFeature?.id ?? null}
             visibleCategories={[...visibleCategories]}
             pilotPlaces={showPilot ? pilotRoute.stops : NO_PILOT_PLACES}
             activePlaceId={appRoute.place?.id ?? null}
@@ -352,21 +392,7 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
           />
         </Suspense>
 
-        {isInternalComparison && appRoute.kind === 'map' ? (
-          <PeriodSelector
-            locale={locale}
-            period={comparisonPeriod}
-            isC1550Ready={Boolean(internalDataset)}
-            onChange={selectPeriod}
-          />
-        ) : (
-          <div className="period-badge" aria-label={text.periodEyebrow}>
-            <span className="period-badge__eyebrow">{text.periodEyebrow}</span>
-            <strong>{comparisonPeriod === 'c1550' ? 'Granada, c. 1550' : text.period}</strong>
-          </div>
-        )}
-
-        {comparisonPeriod === 'c1550' && !internalDataset && (
+        {privateReview && !internalDataset && (
           <div className={`map-status ${internalDataError ? 'map-status--error' : ''}`} role="status">
             {internalDataError
               ? (locale === 'en' ? 'The internal c. 1550 slice could not be loaded.' : 'No se ha podido cargar el corte interno de c. 1550.')
@@ -374,15 +400,36 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
           </div>
         )}
 
-        {showPilot && !isPlacePanelOpen && !isDrawerOpen && (
-          <button ref={routeReopenRef} className="route-reopen-button" type="button" onClick={() => setIsPlacePanelOpen(true)}>
-            {appRoute.place ? appRoute.place.title[locale] : pilotRoute.title[locale]}
-          </button>
-        )}
+        <div className="map-period-tools">
+          {appRoute.kind === 'map' || comparisonPeriod !== defaultPeriodId ? (
+            <PeriodSelector
+              locale={locale}
+              periodId={comparisonPeriod}
+              internal={isInternalComparison}
+              onChange={selectPeriod}
+              onOpenSource={openCatalog}
+            />
+          ) : (
+            <div className="period-badge" aria-label={text.periodEyebrow}>
+              <span className="period-badge__eyebrow">{text.periodEyebrow}</span>
+              <strong>{getPeriodDefinition(comparisonPeriod).label[locale]}</strong>
+            </div>
+          )}
 
-        {pilotRoute.status === 'active' && appRoute.kind === 'map' && (
-          <button ref={routeReopenRef} className="route-reopen-button" type="button" onClick={openRoute}>{pilotRoute.title[locale]}</button>
-        )}
+          <SourcesPanel periodId={comparisonPeriod} locale={locale} sourceId={catalogSource}
+            onOpen={opener => openCatalog(null, opener)} onClose={() => setCatalogSource(undefined)}
+            onSelectPlace={selectFeature} />
+
+          {showPilot && !isPlacePanelOpen && !isDrawerOpen && (
+            <button ref={routeReopenRef} className="route-reopen-button" type="button" onClick={() => setIsPlacePanelOpen(true)}>
+              {appRoute.place ? appRoute.place.title[locale] : pilotRoute.title[locale]}
+            </button>
+          )}
+
+          {pilotRoute.status === 'active' && appRoute.kind === 'map' && (
+            <button ref={routeReopenRef} className="route-reopen-button" type="button" onClick={openRoute}>{pilotRoute.title[locale]}</button>
+          )}
+        </div>
 
         <div className="map-control-stack">
           <MapLocationControl
@@ -417,11 +464,15 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
 
         <div className="map-note" role="note">
           <span className="map-note__mark" aria-hidden="true" />
-          <span>{comparisonPeriod === 'c1550'
+          <span>{privateReview
             ? (locale === 'en'
                 ? `M10.5 candidate · ${internalDataset?.records.length ?? 0} research features · specialist approval pending`
                 : `Candidato M10.5 · ${internalDataset?.records.length ?? 0} entidades en investigación · aprobación especialista pendiente`)
-            : text.auditNote(geometryAuditSummary.verified, geometryAuditSummary.total)}</span>
+            : comparisonPeriod === defaultPeriodId
+              ? text.auditNote(geometryAuditSummary.verified, geometryAuditSummary.total)
+              : siteCollection.features.length
+                ? (locale === 'en' ? 'Documented sites · select a point to see its evidence' : 'Lugares documentados · selecciona un punto para consultar sus fuentes')
+                : (locale === 'en' ? 'Base map · historical geometry unavailable for this period' : 'Mapa base · sin geometría histórica publicada para este periodo')}</span>
         </div>
       </section>
 
@@ -440,42 +491,23 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
 
       <FeatureDrawer
         isOpen={isDrawerOpen}
-        feature={selectedFeature}
+        feature={selectedLocalization?.feature ?? selectedPeriodDetail?.localizedFeature ?? null}
         gazetteerEntry={selectedOriginalFeature ? gazetteerByFeatureId.get(selectedOriginalFeature.id) ?? null : null}
         sourcesById={sourcesById}
         onClose={closeDrawer}
         isLanguageFallback={comparisonPeriod === 'c1492' ? selectedLocalization?.isFallback ?? false : false}
         presentation={selectedPresentation}
         periodDetail={selectedPeriodDetail}
-        unavailableSelection={unavailableSelection}
-        onSelectPeriod={isInternalComparison ? selectPeriod : undefined}
+        unavailableSelection={periodSources.length ? null : unavailableSelection}
+        placeName={selectedFeature?.properties.name ?? placeName ?? undefined}
+        documentedStops={documentedStops}
+        periodSources={periodSources}
+        site={period.located_sites?.find(site => site.place_id === selectedFeatureId)}
+        onOpenSource={openCatalog}
+        onSelectPeriod={selectPeriod}
         currentPeriod={comparisonPeriod}
         text={text}
       />
     </main>
   )
-}
-
-function getFeatureId(url: URL, allowInternalFeature: boolean) {
-  const candidate = url.searchParams.get('feature')
-  if (historicalFeatureCollection.features.some((feature) => feature.id === candidate)) return candidate
-  if (allowInternalFeature && featureIdSchema.safeParse(candidate).success) return candidate
-  return null
-}
-
-function getComparisonPeriod(url: URL, allowInternalPeriod: boolean): ComparisonPeriod {
-  return allowInternalPeriod && url.searchParams.get('period') === 'c1550' ? 'c1550' : 'c1492'
-}
-
-function updateUrlState(
-  featureId: string | null,
-  period: ComparisonPeriod,
-  includePeriod: boolean,
-) {
-  const url = new URL(window.location.href)
-  if (featureId) url.searchParams.set('feature', featureId)
-  else url.searchParams.delete('feature')
-  if (includePeriod) url.searchParams.set('period', period)
-  else url.searchParams.delete('period')
-  window.history.pushState({}, '', `${url.pathname}${url.search}${url.hash}`)
 }

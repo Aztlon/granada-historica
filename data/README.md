@@ -6,7 +6,18 @@ disputed, rejected, and still-unlocated entities. `content/` is reserved for
 long-form feature content if keeping it inside GeoJSON becomes cumbersome.
 `sources.json` is the normalized source registry, and `geometry-audit.json`
 records the independent cartographic review state.
-`periods.json` registers represented dates and their publication state.
+`periods.json` defines the atlas stops, the default for existing links
+(`c1492`), the documentary windows and the Spanish and English coverage
+descriptions. A window describes the focus of a stop. Each associated source
+retains its own dates and uncertainty in the coverage ledger.
+`source_access: public` designates audited evidence for public discovery.
+The independent `status` field describes the city reconstruction: `none`,
+`research`, `published` or `retired`. Only a published reconstruction
+supplies public city geometry.
+Each `located_sites` entry requires `publication_status: "publishable"` and
+an audited link from its source to that place at that stop. A parcel reference
+locates the observation. Reuse of a point from the reconstruction requires
+both publishable geometry and a verified audit for the original point.
 `entity-presentations.json` supplies the canonical Spanish name, sourced
 period-agnostic lede, and optional English lede for every public information
 sheet.
@@ -26,6 +37,86 @@ Do not add placeholder historical claims to production data. Seed features must
 be clearly marked as demo material or pass historical review.
 
 ## Adding a feature
+
+### Source coverage inventory
+
+Run `npm run sources:coverage` for the ordered inventory and pending, audited,
+and held totals. Run `npm run sources:coverage -- source.ugr-madraza` to see
+one source's existing references, including claim text and locators where
+available. Use `npm run --silent sources:coverage -- --json` for the complete
+machine-readable report.
+
+[The coverage ledger](research/source-coverage.json) fixes the original 150
+IDs in batch order. Later registry entries appear after the baseline.
+The report reads structured citations, source references and geometry references
+from the project's JSON and GeoJSON at run time. Each seed includes a repository
+path and JSON Pointer to the original occurrence. Generated period projections
+and internal research records also contribute links. Several occurrences can
+describe the same claim or place.
+
+Save audit work in `reviews`, keyed by source ID. An absent review counts as
+`pending`. A partial review can save completed associations under `pending`.
+An `audited` review needs at least one association. A `held` review records
+a reason. Each association records:
+
+- `role` (`place`, `area`, `context`, `modern_reference` or `research_notice`).
+- `stop_ids` lists proposed circa stops where the association is useful. A work
+  on a broad period, a modern survey or a research notice may have an empty
+  list. Read the represented dates and uncertainty for the actual chronology.
+  The coverage report groups unique audited source IDs by stop and checks
+  that every period with public source access has supporting audited records.
+    Record provisional windows for future stops in the ledger's
+    `candidate_windows`. On activation, move the window to `periods.json`.
+- `represented_dates` (the historical date or range as described by the
+  evidence, or null when unresolved or inapplicable). Publication and fieldwork
+  dates belong to the bibliographic record or citation context.
+  - `historical_basis` records the historical years, closed year ranges or
+    named phases supporting a stop. For example, the 1795 Vico impression has
+    `[[1590, 1595]]`; the Cabildo index has two disjoint ranges. Phase labels
+    preserve qualitative dating when a source gives no precise year. Select
+    the relevant `stop_ids` explicitly. The validator checks those selections
+    against the evidence. It never generates stops from matching years.
+  - `context_for` records why a dated antecedent or later testimony is relevant
+    outside the stop's window. For example, San Matías's 1775 alteration helps
+    explain the church interior at c. 1800. Keep 1775 as the event year.
+- `place_ids` (existing IDs when available) and `geographic_scope` (the
+  specific place, area or extent supported).
+- `supports`, `locator` and `uncertainty` (claim, source location and limits).
+
+### Recurring catalog sync
+
+The Saturday 10:00 Granada Histórica sync processes the Friday brief. It also
+reports discoveries made independently when the brief is unavailable.
+
+1. Run `npm run --silent sources:sync` to see changes since the last recorded
+   run and the outstanding reviews. A new registry ID with no audit appears
+   as pending immediately.
+2. Save proposed bibliographic entries in a temporary JSON array using the
+   `sources.json` fields. Run `npm run --silent sources:sync -- --match findings.json`.
+   The matcher compares the registry and earlier findings in the same file.
+   Reuse the canonical ID for `existing`. For `needs_review`, compare the
+   original edition and identifiers. Append verified distinct works to
+   `sources.json`.
+3. Use the coverage workflow above to audit claims. Record a hold reason under
+   `status: "held"`. An association can include `follow_up.date` or
+   `follow_up.location` to explain a remaining gap even when some dating or
+   geography is known. A dated citywide survey can stay scoped to the city.
+4. Run `npm run validate:data` and `npm run --silent sources:coverage -- --json`.
+   Finish with `npm run --silent sources:sync -- --record`. The JSON report
+   separates new registry IDs, additions in the map's Sources panel, and new
+   links at selectable stops. It lists pending IDs, dating and location work,
+   hold reasons and identity conflicts. A new place link can open a source
+   drawer before the place has approved geometry.
+
+Checkpoints are local to the checkout in `research-local/catalog-sync/`.
+The first comparison uses the original 150 IDs and their current public links.
+Subsequent comparisons use the last saved registry and public link sets.
+Read-only runs leave the checkpoint available for retries. Recording identical
+sets produces an empty additions report and reuses the checkpoint.
+
+### Feature workflow
+
+For source discovery, the [Friday research briefs](https://chatgpt.com/share/6b1172be-63a0-83eb-b8d8-d58e5da6fdb3) are indexed through 27 November 2026. The [20 November ledger](https://github.com/Aztlon/granada-historica/commit/e89eeb5e88b1a5213245c24431d49c9ace858911) gives the reading priorities and limitations of the first 24 findings. Its R01 water study already appears as `source.ujaen-water-route-2025`. Later briefs can add a distinct publication or edition to `sources.json` after matching its DOI, archival identifier and title. The `notes` field records the place, historical period and limits of the evidence. A press item or campaign announcement can be followed up when a technical report appears.
 
 1. Add the feature to `points.geojson`, `lines.geojson`, or `areas.geojson`.
 2. Give the top-level feature and its properties the same permanent ID.

@@ -1,19 +1,31 @@
 import periodsJson from '../../data/periods.json'
 import c1550InventoryJson from '../../data/research/c1550-inventory.json'
+import { defaultPeriodId, getPeriodDefinition, publicPeriods } from './periods'
 import {
   c1550ResearchInventorySchema,
   featurePeriodStateSchema,
-  periodDefinitionSchema,
   periodHistoricalFeatureSchema,
-  periodRegistrySchema,
 } from './temporalSchema'
+import { periodDefinitionSchema, periodRegistrySchema } from './periodSchema'
 
 describe('multi-period research contracts', () => {
-  it('keeps c. 1492 published and c. 1550 private research', () => {
-    const registry = periodRegistrySchema.parse(periodsJson)
+  it('loads chronological stops with public sources and independent reconstruction states', () => {
+    expect(publicPeriods.map(period => [period.id, period.source_access, period.status])).toEqual([
+      ['c1100', 'public', 'none'],
+      ['c1492', 'public', 'published'],
+      ['c1550', 'public', 'research'],
+      ['c1800', 'public', 'none'],
+      ['c1850', 'public', 'none'],
+    ])
+    expect(defaultPeriodId).toBe('c1492')
+    expect(getPeriodDefinition(defaultPeriodId).short_label.en).toBe('c. 1492')
+  })
 
-    expect(registry.periods.find((period) => period.id === 'c1492')?.status).toBe('published')
-    expect(registry.periods.find((period) => period.id === 'c1550')?.status).toBe('research')
+  it('rejects duplicate IDs, a missing default, and incomplete bilingual coverage', () => {
+    const first = periodsJson.periods[0]
+    expect(periodRegistrySchema.safeParse({ ...periodsJson, periods: [...periodsJson.periods, first] }).success).toBe(false)
+    expect(periodRegistrySchema.safeParse({ ...periodsJson, periods: [first] }).success).toBe(false)
+    expect(periodDefinitionSchema.safeParse({ ...first, coverage: { es: first.coverage.es } }).success).toBe(false)
   })
 
   it('validates the complete initial c. 1550 inventory', () => {
@@ -47,13 +59,8 @@ describe('multi-period research contracts', () => {
 
   it('rejects a representative year outside its evidence window', () => {
     expect(periodDefinitionSchema.safeParse({
-      id: 'c1550',
-      representative_year: 1550,
+      ...getPeriodDefinition('c1550'),
       evidence_window: { from_year: 1560, to_year: 1570 },
-      status: 'research',
-      label: { es: 'Granada, c. 1550', en: 'Granada, c. 1550' },
-      short_label: { es: 'c. 1550', en: 'c. 1550' },
-      interpretation: { es: 'Estado de prueba.', en: 'Test state.' },
     }).success).toBe(false)
   })
 

@@ -3,6 +3,8 @@ import { resolve } from 'node:path'
 
 const origin = 'http://127.0.0.1:4173/granada-historica/'
 const testArguments = process.argv.slice(2)
+const reconcile = testArguments[0] === '--reconcile'
+if (reconcile) testArguments.splice(0, 1, 'e2e/source-batch.spec.ts', 'e2e/source-catalog.spec.ts')
 const useInternalBuild = testArguments.some((argument) => argument.includes('m10-4'))
 const server = spawn(process.execPath, [resolve('scripts/serve-dist.mjs')], {
   stdio: 'inherit',
@@ -22,6 +24,7 @@ try {
       stdio: 'inherit',
       env: {
         ...process.env,
+        RECONCILE_SOURCES: reconcile ? '1' : '0',
         M10_INTERNAL_E2E: useInternalBuild ? '1' : '0',
       },
     },

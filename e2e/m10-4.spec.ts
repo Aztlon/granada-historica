@@ -7,24 +7,20 @@ test.setTimeout(45_000)
 test('offers an accessible discrete period selector with durable URLs', async ({ page, browserName }) => {
   await page.goto('?period=c1492&lang=en')
 
-  const group = page.getByRole('group', { name: 'Historical period' })
-  await expect(group).toBeVisible()
+  const slider = page.getByRole('slider', { name: 'Historical period' })
+  await expect(slider).toBeVisible()
   await expect(page.getByText('Internal review · not for publication')).toBeVisible()
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex,nofollow')
 
-  const c1492 = page.getByRole('radio', { name: 'c. 1492' })
-  const c1550 = page.getByRole('radio', { name: 'c. 1550' })
-  await expect(c1550).toBeEnabled({ timeout: browserName === 'webkit' ? 20_000 : 5_000 })
   if (browserName !== 'webkit') {
-    await c1492.focus()
-    await page.keyboard.press('ArrowRight')
-    await expect(c1550).toBeChecked()
+    await slider.press('ArrowRight')
+    await expect(slider).toHaveValue('2')
     await expect(page).toHaveURL(/period=c1550/)
-    await expect(page.getByText('Two documented snapshots; no year-by-year timeline.')).toBeVisible()
+    await expect(slider).toHaveAttribute('aria-valuetext', /^Circa 1550\./)
   }
 
   if (browserName !== 'webkit') {
-    const selectorBox = await page.getByTestId('internal-period-selector').boundingBox()
+    const selectorBox = await page.locator('.period-selector').boundingBox()
     const viewport = page.viewportSize()
     expect(selectorBox).not.toBeNull()
     expect(viewport).not.toBeNull()
@@ -32,7 +28,7 @@ test('offers an accessible discrete period selector with durable URLs', async ({
     expect(selectorBox!.x + selectorBox!.width).toBeLessThanOrEqual(viewport!.width)
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
     const results = await new AxeBuilder({ page })
-      .include('[data-testid="internal-period-selector"]')
+      .include('.period-selector')
       .analyze()
     expect(seriousViolations(results.violations)).toEqual([])
   }
@@ -65,7 +61,7 @@ test('never turns a review-slice omission into historical absence', async ({ pag
   if (browserName === 'webkit') {
     await page.goto('?period=c1550&feature=gate.mawrur&lang=en')
   } else {
-    await page.getByRole('button', { name: 'Compare in c. 1550' }).click()
+    await page.getByRole('combobox', { name: 'Period for this place' }).selectOption('c1550')
   }
   await expect(page.getByText('Not represented in this review slice'))
     .toBeVisible({ timeout: browserName === 'webkit' ? 30_000 : 5_000 })
@@ -73,6 +69,16 @@ test('never turns a review-slice omission into historical absence', async ({ pag
   await expect(page.getByText('You are still viewing c. 1550.')).toBeVisible()
   await expect(page).toHaveURL(/period=c1550/)
   await expect(page).toHaveURL(/feature=gate.mawrur/)
+})
+
+test('uses the internal review point when the Madraza also has a public marker', async ({ page }) => {
+  await page.goto('?period=c1550&lang=en')
+  const search = page.locator('.search-shell input')
+  if (!await search.isVisible()) await page.locator('.mobile-search-button').click()
+  await search.fill('Chapter House')
+  await page.getByRole('option', { name: /Chapter House \(former Yusufiyya Madrasa\)/ }).click()
+  await expect(page.getByRole('heading', { name: 'Chapter House (former Yusufiyya Madrasa)' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Relationships around 1550' })).toBeVisible()
 })
 
 test('shows an added M10.5 entity with relationship and phase limits', async ({ page, browserName }) => {

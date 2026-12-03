@@ -1490,6 +1490,11 @@ The architecture should support something conceptually like:
 
 Do not implement the slider until there are at least two historically defensible states.
 
+The [multi-period atlas delivery plan](MULTI-PERIOD-ATLAS-PLAN.md) brings
+forward a discrete slider for browsing dated evidence. A stop may show an
+excavated site, historical plan or group of documented places while review of
+the wider city reconstruction continues. Each stop describes its coverage.
+
 ### Later possibilities
 
 - 1492 / 1550 / 1600 / 1800 / 1900 / present presets;

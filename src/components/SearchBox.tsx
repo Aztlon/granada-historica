@@ -1,10 +1,10 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { searchHistoricalFeatures } from '../data/search'
-import type { HistoricalFeature } from '../data/schema'
+import type { AtlasMapFeature } from '../data/schema'
 import type { Messages } from '../i18n/messages'
 
 interface SearchBoxProps {
-  features: readonly HistoricalFeature[]
+  features: readonly AtlasMapFeature[]
   onSelectFeature: (featureId: string) => void
   text: Messages
 }

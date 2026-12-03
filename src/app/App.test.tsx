@@ -7,8 +7,11 @@ import { App } from './App'
 const loadInternalComparison = async () => internalComparisonDataset
 
 vi.mock('../map/MapView', () => ({
-  MapView: ({ onSelectFeature }: { onSelectFeature: (featureId: string) => void }) => (
-    <div aria-label="Mapa moderno interactivo del centro de Granada">
+  MapView: ({ onSelectFeature, featureCollection }: {
+    onSelectFeature: (featureId: string) => void
+    featureCollection: { features: unknown[] }
+  }) => (
+    <div aria-label="Mapa moderno interactivo del centro de Granada" data-feature-count={featureCollection.features.length}>
       <button
         type="button"
         onClick={() => onSelectFeature('gate.elvira')}
@@ -32,7 +35,20 @@ describe('App', () => {
     expect(
       await screen.findByLabelText('Mapa moderno interactivo del centro de Granada'),
     ).toBeVisible()
-    expect(screen.queryByTestId('internal-period-selector')).not.toBeInTheDocument()
+    expect(screen.getByRole('slider', { name: 'Periodo histórico' })).toHaveValue('1')
+  })
+
+  it('muestra los lugares documentados y la reconstrucción disponible en cada corte público', async () => {
+    render(<App />)
+    const slider = screen.getByRole('slider', { name: 'Periodo histórico' })
+    const map = await screen.findByLabelText('Mapa moderno interactivo del centro de Granada')
+    for (const [index, year, count] of [[0, 1100, 2], [2, 1550, 2], [3, 1800, 0], [4, 1850, 4], [1, 1492, 59]]) {
+      fireEvent.change(slider, { target: { value: String(index) } })
+      expect(slider.getAttribute('aria-valuetext')).toContain(`Hacia ${year}. `)
+      expect(map).toHaveAttribute('data-feature-count', String(count))
+      expect(screen.queryByText(/Cargando el corte interno/)).not.toBeInTheDocument()
+      expect(screen.getByRole('button', { name: `c. ${year}` })).toHaveAttribute('aria-pressed', 'true')
+    }
   })
 
   it('abre y cierra el panel de capas', async () => {
@@ -181,7 +197,7 @@ describe('App', () => {
     render(<App internalComparisonLoader={loadInternalComparison} />)
 
     expect(await screen.findByRole('heading', { name: 'Palacio de Carlos V' })).toBeVisible()
-    expect(screen.getByRole('radio', { name: 'c. 1550' })).toBeChecked()
+    expect(screen.getByRole('button', { name: 'c. 1550' })).toHaveAttribute('aria-pressed', 'true')
     expect(screen.getByText('Nueva construcción')).toBeVisible()
     expect(screen.getByText('En construcción')).toBeVisible()
     expect(screen.getByRole('heading', { name: 'Fuentes' })).toBeVisible()
@@ -189,7 +205,7 @@ describe('App', () => {
     expect(screen.getByText(/6 de 6 aprobaciones pendientes/)).toBeVisible()
     expect(document.querySelector('meta[name="robots"]')).toHaveAttribute('content', 'noindex,nofollow')
 
-    await user.click(screen.getByRole('radio', { name: 'c. 1492' }))
+    await user.click(screen.getByRole('button', { name: 'c. 1492' }))
     expect(screen.getByRole('heading', { name: 'Palacio de Carlos V' })).toBeVisible()
     expect(screen.getByText('Aún no presente hacia 1492')).toBeVisible()
     expect(screen.getByText('Sigues viendo c. 1492.')).toBeVisible()
@@ -210,18 +226,18 @@ describe('App', () => {
     )
     render(<App internalComparisonLoader={loadInternalComparison} />)
 
-    await user.click(await screen.findByRole('radio', { name: 'c. 1550' }))
+    await user.click(await screen.findByRole('button', { name: 'c. 1550' }))
     expect(screen.getByRole('heading', { name: 'Fajalauza Gate' })).toBeVisible()
     expect(screen.getByText('Research state — not approved for publication')).toBeVisible()
     expect(screen.getByText(/probably continued as an enclosure passage around 1550/)).toBeVisible()
     expect(screen.queryByText('Not represented in this review slice')).not.toBeInTheDocument()
-    expect(screen.getByRole('radio', { name: 'c. 1550' })).toBeChecked()
+    expect(screen.getByRole('button', { name: 'c. 1550' })).toHaveAttribute('aria-pressed', 'true')
   })
 
   it('restaura periodo y entidad internos mediante el historial', async () => {
     window.history.replaceState({}, '', '/granada-historica/?period=c1492&lang=es')
     render(<App internalComparisonLoader={loadInternalComparison} />)
-    await screen.findByRole('radio', { name: 'c. 1550' })
+    await screen.findByRole('button', { name: 'c. 1550' })
 
     act(() => {
       window.history.pushState(
@@ -233,10 +249,10 @@ describe('App', () => {
     })
 
     expect(await screen.findByRole('heading', { name: 'Puerta de las Granadas' })).toBeVisible()
-    expect(screen.getByRole('radio', { name: 'c. 1550' })).toBeChecked()
+    expect(screen.getByRole('button', { name: 'c. 1550' })).toHaveAttribute('aria-pressed', 'true')
   })
 
-  it('ignora c1550 en el modo público y no expone su selector', () => {
+  it('abre el periodo solicitado aunque falte evidencia local y ofrece solo periodos documentados', () => {
     window.history.replaceState(
       {},
       '',
@@ -245,9 +261,11 @@ describe('App', () => {
     render(<App />)
 
     expect(screen.getByRole('heading', { name: 'Puerta de Elvira' })).toBeVisible()
-    expect(screen.getByText('Granada, c. 1492')).toBeVisible()
-    expect(screen.queryByTestId('internal-period-selector')).not.toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: /Comparar en c\. 1550/ })).not.toBeInTheDocument()
+    expect(screen.getByRole('slider', { name: 'Periodo histórico' })).toHaveValue('2')
+    expect(screen.getByText('El atlas aún no documenta este lugar hacia 1550.')).toBeVisible()
+    expect(screen.getByRole('button', { name: 'Ver en c. 1100' })).toBeVisible()
+    expect(screen.getByRole('button', { name: 'Ver en c. 1492' })).toBeVisible()
+    expect(screen.queryByRole('button', { name: 'Ver en c. 1800' })).not.toBeInTheDocument()
   })
 
   it('presenta una conversión como cambio material y funcional, no como demolición', async () => {

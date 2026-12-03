@@ -7,19 +7,12 @@ cubrirse dentro del proyecto, no dependencias institucionales.
 
 ## Alcance seguro
 
-La experiencia carga exclusivamente las 39 entidades del candidato M10.5. No
-presenta el resto del inventario como si su contenido estuviera revisado y no
-deriva una imagen completa de la ciudad de 1550. La interfaz identifica de
-forma permanente el entorno como «revisión
-interna · no publicar» y aplica `noindex,nofollow`.
-
-Los dos estados son cortes discretos:
-
-- `c1492`: estado público existente;
-- `c1550`: año representativo 1550 con ventana documental 1540–1560.
-
-No existe deslizador, interpolación ni selección de años intermedios. La
-interfaz explica expresamente que no es una cronología año por año.
+El deslizador permite elegir los cortes documentados. En c. 1550 (ventana
+1540–1560), la herramienta interna añade las 39 geometrías candidatas M10.5
+al mapa. Cuando una ficha comparte lugar con un punto público, como la Madraza,
+el revisor ve la versión candidata. Las 18 fichas con texto preparado conservan
+su decisión de aplazar la geometría. La interfaz interna muestra el aviso
+«revisión interna · no publicar» y aplica `noindex,nofollow`.
 
 ## Activación y compilación
 
@@ -30,8 +23,8 @@ npm run dev
 npm run build
 ```
 
-El modo interno requiere el modo Vite `internal`, definido en
-`.env.internal`, y genera una salida distinta e ignorada por Git:
+La revisión requiere el modo Vite `internal` y la opción
+`VITE_ENABLE_INTERNAL_C1550=true` de `.env.internal`.
 
 ```sh
 npm run dev:internal
@@ -39,11 +32,11 @@ npm run build:internal
 npm run test:e2e:internal
 ```
 
-`build:internal` escribe en `dist-internal/`; el flujo público continúa
-publicando únicamente `dist/`. La verificación de compilación falla si encuentra
-marcadores narrativos privados de c. 1550 en la salida pública. En la compilación
-interna, los datos forman un fragmento dinámico separado que solo contiene las
-39 fichas del candidato.
+`build:internal` escribe en `dist-internal/`. La compilación pública escribe en
+`dist/` y rechaza las importaciones directas de `data/research/` en el cliente.
+El catálogo recibe una selección de los campos auditados al compilar. La
+verificación de los archivos de salida comprueba las variantes geométricas,
+los textos de revisión y las copias de archivos de investigación.
 
 ## Contrato de URL
 
@@ -57,12 +50,15 @@ explícito:
 ```
 
 Cambiar de periodo mantiene `feature`. Atrás/adelante restaura idioma, periodo y
-entidad. En la compilación pública, `period=c1550` se ignora y nunca provoca la
-carga del paquete de investigación.
+entidad. En la compilación pública, `period=c1550` abre las fuentes auditadas y
+los dos puntos documentados, la Casa del Cabildo en la antigua Madraza y la
+parcela del taller de vidrio. El enlace al Palacio de Carlos V abre sus fuentes
+sobre las fases de obra. En la compilación interna, el mismo enlace abre además
+la geometría candidata y su decisión cartográfica.
 
 ## Semántica de cambio
 
-Cada ficha de c. 1550 muestra por separado:
+Cada ficha candidata de c. 1550 muestra por separado:
 
 1. cambio respecto al estado anterior (`retained`, `altered`, `converted`,
    `replaced`, `demolished`, `newly_built` o `unknown`);
@@ -97,8 +93,8 @@ Ambos mensajes mantienen el periodo seleccionado y ofrecen un cambio explícito.
   paquete privado y valida las 39 fichas.
 - `src/data/internalComparisonTypes.ts` transforma cada estado temporal en la
   colección que consumen mapa y búsqueda, sin alterar el modelo público.
-- `src/components/PeriodSelector.tsx` implementa dos radios nativos con teclado
-  y semántica de grupo.
+- `src/components/PeriodSelector.tsx` permite cambiar de corte con el
+  deslizador, el teclado y los botones de año.
 - `FeatureDrawer` presenta estado, fase, incertidumbre, citas y el cambio de
   periodo accesible desde el diálogo.
 - `scripts/verify-m10-4-build.ts` comprueba aislamiento y presupuesto de la
@@ -113,12 +109,12 @@ de publicación.
 M10.4 añade pruebas para:
 
 - carga exacta de 39 entidades y validación bilingüe del esquema;
-- activación solo mediante flag, `noindex` y aislamiento del paquete público;
+- activación en modo interno, `noindex` y aislamiento del paquete de investigación;
 - URLs durables, historial y conservación de la selección;
 - estados convertidos, de nueva construcción y en obra;
 - omisión del corte frente a ausencia histórica;
 - fuentes, confianza y ambigüedad cartográfica;
-- radios nativos mediante teclado y análisis automatizado de accesibilidad;
+- manejo del deslizador mediante teclado y análisis automatizado de accesibilidad;
 - interacción completa, accesibilidad y desbordamiento en Chromium de
   escritorio, más una comprobación de carga del selector y la envolvente móvil
   en WebKit;

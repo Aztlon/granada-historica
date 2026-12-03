@@ -56,7 +56,7 @@ for (const stop of route.stops) {
     margin: 4,
     color: { dark: '#18241fff', light: '#ffffffff' },
   })
-  const actual = await readFile(resolve(root, 'public', 'pilot', 'qr', `${stop.slug}.svg`), 'utf8')
+  const actual = await readFile(resolve(dist, 'pilot', 'qr', `${stop.slug}.svg`), 'utf8')
   if (actual !== expected) throw new Error(`El QR de ${stop.slug} no codifica su URL canónica exacta.`)
 
   const placeHtml = await readFile(resolve(dist, 'place', stop.slug, 'index.html'), 'utf8')

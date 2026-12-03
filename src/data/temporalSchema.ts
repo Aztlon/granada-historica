@@ -13,9 +13,12 @@ import {
   geometryAuditEntrySchema,
   geometrySchema,
   historicalPropertiesSchema,
+  periodIdSchema,
+  localizedLabelSchema,
 } from './schema'
 
-export const PERIOD_STATUS_VALUES = ['published', 'research', 'retired'] as const
+export type { PeriodDefinition } from './periodSchema'
+
 export const PERIOD_PRESENCE_VALUES = ['present', 'absent', 'unknown', 'not_applicable'] as const
 export const PERIOD_CHANGE_VALUES = [
   'not_applicable',
@@ -50,50 +53,6 @@ export const GEOMETRY_ACTION_VALUES = [
   'create_new',
   'none',
 ] as const
-
-export const periodIdSchema = z.string().regex(/^c[0-9]{3,4}$/)
-
-const localizedLabelSchema = z.object({
-  es: z.string().min(1),
-  en: z.string().min(1),
-})
-
-export const periodDefinitionSchema = z
-  .object({
-    id: periodIdSchema,
-    representative_year: z.number().int(),
-    evidence_window: z.object({
-      from_year: z.number().int(),
-      to_year: z.number().int(),
-    }),
-    status: z.enum(PERIOD_STATUS_VALUES),
-    label: localizedLabelSchema,
-    short_label: localizedLabelSchema,
-    interpretation: localizedLabelSchema,
-  })
-  .superRefine((period, context) => {
-    if (period.evidence_window.from_year > period.evidence_window.to_year) {
-      context.addIssue({
-        code: 'custom',
-        path: ['evidence_window'],
-        message: 'La ventana documental debe comenzar antes de terminar.',
-      })
-    }
-    if (
-      period.representative_year < period.evidence_window.from_year
-      || period.representative_year > period.evidence_window.to_year
-    ) {
-      context.addIssue({
-        code: 'custom',
-        path: ['representative_year'],
-        message: 'El año representativo debe quedar dentro de la ventana documental.',
-      })
-    }
-  })
-
-export const periodRegistrySchema = z.object({
-  periods: z.array(periodDefinitionSchema).min(1),
-})
 
 export const featurePeriodStateSchema = z.object({
   period_id: periodIdSchema,
@@ -1570,7 +1529,6 @@ export const c1550ResearchPackageManifestSchema = z.object({
   deferred_geometry: z.array(deferredGeometrySchema).min(1),
 })
 
-export type PeriodDefinition = z.infer<typeof periodDefinitionSchema>
 export type FeaturePeriodState = z.infer<typeof featurePeriodStateSchema>
 export type PeriodHistoricalFeature = z.infer<typeof periodHistoricalFeatureSchema>
 export type CompatibilityPeriodFeature = z.infer<typeof compatibilityPeriodFeatureSchema>

@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
+import route from '../data/pilot-route.json' with { type: 'json' }
 
 const stops = [
   ['bib-rambla', 'Puerta de Bibarrambla'],
@@ -16,6 +17,9 @@ for (const [slug, title] of stops) {
     await expect(page.getByText(/Parada \d de 5/)).toBeVisible()
     await page.reload()
     await expect(page.getByRole('heading', { name: title })).toBeVisible()
+    await page.getByRole('button', { name: 'Abrir la ficha histórica completa' }).click()
+    expect(new URL(page.url()).searchParams.get('feature')).toBe(route.stops.find(stop => stop.slug === slug)!.primary_feature_id)
+    await expect(page.getByRole('combobox', { name: 'Periodo de este lugar' })).toHaveValue('c1492')
 
     const qr = await request.get(`pilot/qr/${slug}.svg`)
     expect(qr.ok()).toBeTruthy()
@@ -225,15 +229,15 @@ test('reports an outside-pilot fix without leaving the route', async ({ page, co
   await expect(page.getByRole('heading', { name: 'Bibarrambla Gate' })).toBeVisible()
 })
 
-test('has no serious accessibility violations in the route and feature panels', async ({ page }) => {
+test('checks accessibility of the route and feature panels', async ({ page }) => {
   await page.goto('route/bib-rambla/?lang=es')
   const routeResults = await new AxeBuilder({ page }).include('.place-panel').analyze()
-  expect(seriousViolations(routeResults.violations)).toEqual([])
+  expect(routeResults.violations.map(({ id }) => id)).toEqual([])
 
   await page.getByRole('button', { name: /Puerta de Bibarrambla/ }).click()
   await page.getByRole('button', { name: 'Abrir la ficha histórica completa' }).click()
   const featureResults = await new AxeBuilder({ page }).include('.feature-drawer').analyze()
-  expect(seriousViolations(featureResults.violations)).toEqual([])
+  expect(featureResults.violations.map(({ id }) => id)).toEqual([])
 })
 
 test('has no serious accessibility violations in the generated review materials', async ({ page }) => {

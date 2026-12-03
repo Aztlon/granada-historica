@@ -4,6 +4,10 @@ The product scope and milestone definitions live in [SPEC.md](SPEC.md). This
 file turns the remaining milestones into issue-ready work without expanding
 the agreed v0.1 scope.
 
+The [multi-period atlas delivery plan](MULTI-PERIOD-ATLAS-PLAN.md) tracks the
+snapping year slider and public discovery of sources across all documented
+periods. Its checklist runs alongside the M10.5 review of the c. 1550 city.
+
 ## M0 — Specification and repository setup
 
 - [x] Product specification and historical methodology

@@ -35,13 +35,14 @@ import {
   M10_5_GEOMETRY_WAVE_2_FEATURE_IDS,
   periodFeatureCollectionSchema,
   periodGeometryAuditSchema,
-  periodRegistrySchema,
   stableEntityCatalogSchema,
   type CompatibilityPeriodFeature,
   type PeriodHistoricalFeature,
 } from '../src/data/temporalSchema'
 
 import { auditSpatialRelationships } from '../src/data/spatialAudit'
+import { periodRegistrySchema } from '../src/data/periodSchema'
+import { buildSourceIndexes, validateMapReferences } from './place-period-sources'
 
 const repositoryRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -85,14 +86,7 @@ async function validate() {
   }
 
   const periods = periodResult.success ? periodResult.data.periods : []
-  const periodIds = new Set<string>()
-  for (const period of periods) {
-    if (periodIds.has(period.id)) errors.push(`  - Periodo duplicado: ${period.id}`)
-    periodIds.add(period.id)
-  }
-  if (!periods.some((period) => period.id === 'c1492' && period.status === 'published')) {
-    errors.push('  - El registro debe conservar c1492 como periodo publicado.')
-  }
+  const periodIds = new Set(periods.map(period => period.id))
   if (!periods.some((period) => period.id === 'c1550' && period.status === 'research')) {
     errors.push('  - El registro debe conservar c1550 como periodo de investigación hasta su revisión.')
   }
@@ -1183,10 +1177,12 @@ async function validate() {
   }
 
   const auditResult = geometryAuditSchema.safeParse(await readJson('data/geometry-audit.json'))
+  const indexes = buildSourceIndexes()
   if (!auditResult.success) {
     errors.push(formatIssues('data/geometry-audit.json', auditResult.error.issues))
   } else {
     const auditedFeatureIds = new Set<string>()
+    errors.push(...validateMapReferences(periods, indexes, featureById, auditResult.data))
     for (const entry of auditResult.data) {
       if (auditedFeatureIds.has(entry.feature_id)) {
         errors.push(`  - Revisión geométrica duplicada: ${entry.feature_id}`)
@@ -1217,22 +1213,23 @@ async function validate() {
     errors.push(formatIssues('data/geometry-audit-periods.json', periodAuditResult.error.issues))
   } else {
     const compositeKeys = new Set<string>()
-    const periodAuditByFeatureId = new Map(
-      periodAuditResult.data.map((entry) => [entry.feature_id, entry]),
+    const auditByPeriodAndFeature = new Map(
+      periodAuditResult.data.map((entry) => [`${entry.period_id}:${entry.feature_id}`, entry]),
     )
+    const geometryKeys = new Set(compatibilityFeatures.map(feature => `${feature.properties.period_id}:${feature.id}`))
 
     for (const entry of periodAuditResult.data) {
       const key = `${entry.period_id}:${entry.feature_id}`
       if (compositeKeys.has(key)) errors.push(`  - Revisión geométrica temporal duplicada: ${key}`)
       compositeKeys.add(key)
-      if (!compatibilityIds.has(entry.feature_id)) {
+      if (!periodIds.has(entry.period_id) || !geometryKeys.has(key)) {
         errors.push(`  - La revisión ${key} no tiene geometría en su periodo.`)
       }
     }
 
     if (auditResult.success) {
       for (const legacyEntry of auditResult.data) {
-        const periodEntry = periodAuditByFeatureId.get(legacyEntry.feature_id)
+        const periodEntry = auditByPeriodAndFeature.get(`c1492:${legacyEntry.feature_id}`)
         if (!periodEntry) {
           errors.push(`  - Falta la revisión geométrica c1492 de ${legacyEntry.feature_id}`)
           continue
@@ -1260,6 +1257,10 @@ async function validate() {
   const verifiedCount = auditResult.success
     ? auditResult.data.filter((entry) => entry.status === 'verified').length
     : 0
+  const associations = Object.values(indexes.catalog).flat()
+  const dated = associations.filter(entry => entry.stop_ids.length > 0).length
+  const referencePoints = periods.reduce((total, period) => total + (period.located_sites?.length ?? 0), 0)
+  console.log(`Cobertura validada: ${associations.length} asociaciones auditadas, ${dated} con parada histórica, ${associations.length - dated} sin parada y ${referencePoints} puntos de referencia por periodo.`)
   console.log(
     `Datos válidos: ${features.length} entidades (${publishableCount} publicables, ${verifiedCount} con geometría verificada), ${compatibilityFeatures.length} geometrías c1492 compatibles, ${entityCatalogResult.success ? entityCatalogResult.data.entities.length : 0} entidades estables, ${gazetteerResult.success ? gazetteerResult.data.length : 0} entradas de nomenclátor, ${sources.length} fuentes, ${periods.length} periodos, ${c1550Result.success ? c1550Result.data.candidate_entities.length : 0} candidatos, ${c1550ResearchFeatures.length} geometrías privadas c. 1550, ${sourceReviewTranches.reduce((count, tranche) => count + tranche.items.length, 0)} fichas de tramos de fuentes, ${c1550M10_5EvidencePreparationResult.success ? c1550M10_5EvidencePreparationResult.data.workstreams.length : 0} frentes de preparación de evidencia y ${c1550M10_5Result.success ? c1550M10_5Result.data.inventory_decisions.length : 0} decisiones M10.5.`,
   )
