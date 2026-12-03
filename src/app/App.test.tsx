@@ -42,7 +42,7 @@ describe('App', () => {
     render(<App />)
     const slider = screen.getByRole('slider', { name: 'Periodo histórico' })
     const map = await screen.findByLabelText('Mapa moderno interactivo del centro de Granada')
-    for (const [index, year, count] of [[0, 1100, 2], [2, 1550, 2], [3, 1800, 0], [4, 1850, 4], [1, 1492, 59]]) {
+    for (const [index, year, count] of [[0, 1100, 21], [2, 1550, 56], [3, 1800, 19], [4, 1850, 29], [1, 1492, 60]]) {
       fireEvent.change(slider, { target: { value: String(index) } })
       expect(slider.getAttribute('aria-valuetext')).toContain(`Hacia ${year}. `)
       expect(map).toHaveAttribute('data-feature-count', String(count))
@@ -256,11 +256,11 @@ describe('App', () => {
     window.history.replaceState(
       {},
       '',
-      '/granada-historica/?period=c1550&feature=gate.elvira&lang=es',
+      '/granada-historica/?period=c1550&feature=bridge.cadi&lang=es',
     )
     render(<App />)
 
-    expect(screen.getByRole('heading', { name: 'Puerta de Elvira' })).toBeVisible()
+    expect(screen.getByRole('heading', { name: /Puerta de los Tableros/ })).toBeVisible()
     expect(screen.getByRole('slider', { name: 'Periodo histórico' })).toHaveValue('2')
     expect(screen.getByText('El atlas aún no documenta este lugar hacia 1550.')).toBeVisible()
     expect(screen.getByRole('button', { name: 'Ver en c. 1100' })).toBeVisible()

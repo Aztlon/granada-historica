@@ -424,6 +424,10 @@ a:focus-visible,
   backdrop-filter: blur(8px);
 }
 
+.period-selector__toggle {
+  display: none;
+}
+
 .period-selector__status {
   display: flex;
   gap: 6px;
@@ -1859,8 +1863,54 @@ a:focus-visible,
   }
 
   .period-selector {
-    width: min(300px, calc(100vw - 126px));
-    padding: 9px 10px;
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    max-width: calc(100vw - 126px);
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .period-selector__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex: none;
+    min-height: 44px;
+    padding: 0 12px;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .period-selector__toggle:focus-visible {
+    outline-offset: -4px;
+  }
+
+  .period-selector__toggle span {
+    width: 8px;
+    height: 8px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+
+  .period-selector__toggle[aria-expanded="true"] span {
+    transform: translateY(2px) rotate(225deg);
+  }
+
+  .period-selector__toggle[aria-expanded="false"] + .period-selector__details {
+    display: none;
+  }
+
+  .period-selector__details {
+    width: min(300px, calc(100vw - 132px));
+    padding: 0 10px 10px;
     overflow-y: auto;
     overscroll-behavior: contain;
   }

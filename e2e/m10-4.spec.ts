@@ -1,3 +1,4 @@
+import { openPeriodSelector } from './open-period-selector'
 import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 
@@ -7,6 +8,7 @@ test.setTimeout(45_000)
 test('offers an accessible discrete period selector with durable URLs', async ({ page, browserName }) => {
   await page.goto('?period=c1492&lang=en')
 
+  await openPeriodSelector(page)
   const slider = page.getByRole('slider', { name: 'Historical period' })
   await expect(slider).toBeVisible()
   await expect(page.getByText('Internal review · not for publication')).toBeVisible()

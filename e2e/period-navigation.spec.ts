@@ -1,3 +1,4 @@
+import { openPeriodSelector } from './open-period-selector'
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 import { useLocalBasemap } from './local-basemap'
@@ -24,20 +25,20 @@ for (const layer of ['points', 'lines', 'areas']) {
 }
 
 test('restores a place, its sources and its coverage gaps across reload and history', async ({ page }) => {
-  await page.goto('?feature=gate.elvira&lang=es&ref=pilot#atlas')
+  await page.goto('?feature=bridge.cadi&lang=es&ref=pilot#atlas')
   const chooser = page.getByRole('combobox', { name: 'Periodo de este lugar' })
-  const gate = page.getByRole('heading', { name: 'Puerta de Elvira' })
+  const gate = page.getByRole('heading', { name: /Puerta de los Tableros/ })
   await expect(chooser).toHaveValue('c1492')
   await chooser.selectOption('c1100')
   const shared = new URL(page.url())
-  expect(shared.searchParams.get('feature')).toBe('gate.elvira')
+  expect(shared.searchParams.get('feature')).toBe('bridge.cadi')
   expect(shared.searchParams.get('period')).toBe('c1100')
   expect(shared.searchParams.get('ref')).toBe('pilot')
   expect(shared.hash).toBe('#atlas')
   await page.reload()
   await expect(gate).toBeVisible()
   await expect(chooser).toHaveValue('c1100')
-  await expect(page.getByRole('link', { name: 'Castillo de la Puerta de Elvira' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Puerta de los Tableros.*Puente del Cad/i })).toBeVisible()
   await chooser.selectOption('c1800')
   const gap = page.getByText('El atlas aún no documenta este lugar hacia 1800.')
   await expect(gap).toBeVisible()
@@ -52,25 +53,29 @@ test('restores a place, its sources and its coverage gaps across reload and hist
   await page.getByRole('button', { name: 'Cerrar el panel informativo' }).click()
   expect(new URL(page.url()).searchParams.has('feature')).toBe(false)
   await page.reload()
+  await openPeriodSelector(page)
   await expect(page.getByRole('slider', { name: 'Periodo histórico' })).toHaveValue('3')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 })
 
-test('opens public sources for a place with private geometry and handles unknown links', async ({ page }) => {
-  await page.goto('?period=c1550&feature=royal.palace-charles-v&lang=en')
-  await expect(page.getByRole('heading', { name: 'Sources for c. 1550' })).toBeVisible()
+test('opens public sources for a place with an unmapped extent and handles unknown links', async ({ page }) => {
+  await page.goto('?period=c1100&feature=royal.alhambra&lang=en')
+  await expect(page.getByRole('heading', { name: 'Sources for c. 1100' })).toBeVisible()
   await expect(page.locator('.sources-section a').first()).toBeVisible()
   await expect(page.getByText('Research state — not approved for publication')).toHaveCount(0)
   await page.goto('?period=c9999&feature=unknown.place&lang=en')
+  await openPeriodSelector(page)
   await expect(page.getByRole('slider', { name: 'Historical period' })).toHaveValue('1')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 })
 
 test('resolves a dated pilot place link and returns to it from the map', async ({ page }) => {
   await page.goto('place/mezquita-mayor/?period=c1550&lang=en')
-  await expect(page.getByRole('heading', { name: 'Sources for c. 1550' })).toBeVisible()
+  const church = page.getByRole('heading', { name: 'Cathedral church' })
+  await expect(church).toBeVisible()
+  await expect(page.getByText(/A plan from 1507/)).toBeVisible()
   await page.getByRole('button', { name: 'Close information panel' }).click()
   await expect(page).toHaveURL(/\/granada-historica\/\?period=c1550&lang=en$/)
   await page.goBack()
-  await expect(page.getByRole('heading', { name: 'Sources for c. 1550' })).toBeVisible()
+  await expect(church).toBeVisible()
 })

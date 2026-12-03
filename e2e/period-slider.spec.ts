@@ -1,3 +1,4 @@
+import { openPeriodSelector } from './open-period-selector'
 import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { useLocalBasemap } from './local-basemap'
@@ -7,6 +8,7 @@ for (const locale of ['es', 'en'] as const) {
   test(`snaps by keyboard and announces the year and coverage in ${locale}`, async ({ page }) => {
     await useLocalBasemap(page)
     await page.goto(`?lang=${locale}`)
+    await openPeriodSelector(page)
     const slider = page.getByRole('slider', { name: locale === 'en' ? 'Historical period' : 'Periodo histórico' })
     await expect(slider).toHaveValue('1')
     const canvas = page.locator('.maplibregl-canvas')
@@ -35,8 +37,17 @@ test.describe('touch selection', () => {
 
   test('selects by year label and track and snaps the thumb after dragging', async ({ page, browserName }) => {
     await page.goto('?lang=en')
+    const toggle = page.getByRole('button', { name: /^Historical period,/ })
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+    await expect(page.getByRole('slider')).toHaveCount(0)
+    await openPeriodSelector(page)
     const slider = page.getByRole('slider', { name: 'Historical period' })
     await page.getByRole('button', { name: 'c. 1800', exact: true }).tap()
+    await expect(slider).toHaveValue('3')
+    await toggle.tap()
+    await expect(toggle).toHaveAccessibleName('Historical period, c. 1800')
+    await expect(slider).toHaveCount(0)
+    await toggle.tap()
     await expect(slider).toHaveValue('3')
     const rect = await slider.boundingBox()
     if (!rect) throw new Error('The year slider has no touch target.')

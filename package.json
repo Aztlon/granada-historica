@@ -16,6 +16,7 @@
     "gis:period:bootstrap": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/gis-period-bootstrap.ps1 -Force",
     "gis:period:export": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/gis-period-export.ps1",
     "lint": "eslint .",
+    "continuity:check": "tsx scripts/check-continuity.ts",
     "m10:3:assemble": "tsx scripts/assemble-m10-3-slice.ts",
     "m10:5:assemble": "npm run m10:5:sources && npm run m10:5:evidence && npm run m10:5:geometry:1 && npm run m10:5:geometry:2 && tsx scripts/assemble-m10-5-candidate.ts",
     "m10:5:geometry:1": "tsx scripts/assemble-m10-5-geometry-wave-1.ts",

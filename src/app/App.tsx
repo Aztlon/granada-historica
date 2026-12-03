@@ -36,7 +36,9 @@ import {
 import type { Locale, PlaceStop } from '../data/pilotSchema'
 import { defaultPeriodId, excavationNamesById, getPeriodDefinition, locatedSiteCollection, publicPeriods } from '../data/periods'
 import { placePeriodSources, readMapNavigation, writeMapNavigation } from '../data/mapNavigation'
-import type { AtlasMapCollection, FeatureCategory } from '../data/schema'
+import type { AtlasMapCollection, AtlasMapFeature, FeatureCategory } from '../data/schema'
+import { publicPeriodData } from '../data/publicPeriodsData'
+import type { SearchPlace } from '../data/search'
 import { messages } from '../i18n/messages'
 import { useMapLocation } from '../location/useMapLocation'
 
@@ -113,17 +115,39 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
   )
   const siteCollection = useMemo(() => locatedSiteCollection(period, localizedFeaturesById, locale),
     [period, localizedFeaturesById, locale])
+  const datedFeatures = useMemo(() => publicPeriodData.features(comparisonPeriod, locale), [comparisonPeriod, locale])
+  const periodStates = publicPeriodData.states.get(comparisonPeriod)
+  const selectedState = selectedFeatureId ? periodStates?.get(selectedFeatureId) : undefined
   const activeCollection = useMemo<AtlasMapCollection>(() => {
-    const reconstruction = comparisonPeriod === defaultPeriodId ? localizedFeatures
-      : privateReview ? internalView?.collection.features : undefined
-    if (!reconstruction) return siteCollection
-    const mappedIds = new Set(reconstruction.map(feature => feature.id))
-    return {
-      type: 'FeatureCollection',
-      features: [...reconstruction, ...siteCollection.features.filter(feature => !mappedIds.has(feature.id))],
-    }
-  }, [comparisonPeriod, localizedFeatures, privateReview, internalView, siteCollection])
+    const baseline = comparisonPeriod === defaultPeriodId ? localizedFeatures : []
+    const features = new Map<string, AtlasMapFeature>(baseline.map(feature => [feature.id, feature]))
+    for (const feature of datedFeatures) features.set(feature.id, feature)
+    if (privateReview) for (const feature of internalView?.collection.features ?? []) features.set(feature.id, feature)
+    for (const site of siteCollection.features) if (!features.has(site.id)) features.set(site.id, site)
+    return { type: 'FeatureCollection', features: [...features.values()] }
+  }, [comparisonPeriod, localizedFeatures, datedFeatures, privateReview, internalView, siteCollection])
   const activeFeatures = activeCollection.features
+  const searchPlaces = useMemo(() => {
+    const results = new Map<string, SearchPlace>(activeFeatures.map(f => [f.id, f]))
+    for (const site of siteCollection.features) {
+      const place = results.get(site.id)
+      if (place && place !== site) {
+        results.set(site.id, { ...place, properties: { ...place.properties,
+          modern_search_terms: [...place.properties.modern_search_terms, ...site.properties.modern_search_terms],
+        } })
+      }
+    }
+    function add(id: string, name: string, aliases: string[]) {
+      if (!results.has(id)) results.set(id, { id, properties: {
+        name, aliases, historical_name: null, modern_name: null, modern_search_terms: [],
+      } })
+    }
+    for (const state of periodStates?.values() ?? []) add(state.place_id, state.name[locale], [...state.aliases, state.name.es, state.name.en])
+    for (const [id, record] of placePeriodSources) {
+      if (record.periods[comparisonPeriod]?.length) add(id, record.name, [])
+    }
+    return [...results.values()]
+  }, [activeFeatures, comparisonPeriod, locale, periodStates, siteCollection])
   const selectedOriginalFeature = useMemo(
     () => comparisonPeriod === 'c1492'
       ? historicalFeatureCollection.features.find((feature) => feature.id === selectedFeatureId) ?? null
@@ -142,12 +166,14 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
   const selectedFeature = activeFeatures.find((feature) => feature.id === selectedFeatureId) ?? null
   const coverage = selectedFeatureId ? placePeriodSources.get(selectedFeatureId) : undefined
   const placeName = selectedFeatureId && (
-    selectedPresentation?.canonicalName ?? excavationNamesById.get(selectedFeatureId)?.[locale]
+    selectedState?.name[locale] ?? selectedPresentation?.canonicalName ?? excavationNamesById.get(selectedFeatureId)?.[locale]
     ?? coverage?.name ?? localizedFeaturesById.get(selectedFeatureId)?.properties.name
     ?? internalView?.detailsById.get(selectedFeatureId)?.localizedFeature.properties.name
+    ?? publicPeriodData.names.get(selectedFeatureId)?.[locale]
   )
   const documentedStops = publicPeriods.filter(stop => {
     if (!selectedFeatureId) return false
+    if (publicPeriodData.states.get(stop.id)?.has(selectedFeatureId)) return true
     if (coverage?.periods[stop.id]?.length) return true
     if (stop.id === defaultPeriodId) return localizedFeaturesById.has(selectedFeatureId)
     return stop.id === internalDataset?.period.id && internalView?.detailsById.has(selectedFeatureId)
@@ -194,9 +220,10 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
     const site = target.located_sites?.find(candidate => candidate.place_id === featureId)
     const reviewCategory = targetPeriod === 'c1550'
       ? internalView?.detailsById.get(featureId)?.localizedFeature.properties.category : undefined
-    const category = reviewCategory ?? site?.point_use?.category ?? site?.excavation?.category
+    const record = publicPeriodData.states.get(targetPeriod)?.get(featureId)
+    const category = reviewCategory ?? (record?.state === 'mapped' ? record.category : undefined) ?? site?.point_use?.category ?? site?.excavation?.category
       ?? (targetPeriod === defaultPeriodId || site ? localizedFeaturesById.get(featureId)?.properties.category : undefined)
-    if (!category && !placePeriodSources.get(featureId)?.periods[targetPeriod]?.length) return
+    if (!category && !record && !placePeriodSources.get(featureId)?.periods[targetPeriod]?.length) return
     setComparisonPeriod(targetPeriod)
     setSelectedFeatureId(featureId)
     setIsDrawerOpen(true)
@@ -219,7 +246,9 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
   const selectPeriod = useCallback((period: string, replace = false) => {
     if (period === comparisonPeriod) return
     const site = getPeriodDefinition(period).located_sites?.find(candidate => candidate.place_id === selectedFeatureId)
-    const category = site?.point_use?.category ?? site?.excavation?.category
+    const record = selectedFeatureId ? publicPeriodData.states.get(period)?.get(selectedFeatureId) : undefined
+    const category = (record?.state === 'mapped' ? record.category : undefined) ?? site?.point_use?.category ?? site?.excavation?.category
+      ?? (selectedFeatureId && period === defaultPeriodId ? localizedFeaturesById.get(selectedFeatureId)?.properties.category : undefined)
     if (category) {
       setVisibleCategories(current => current.has(category) ? current : new Set(current).add(category))
     }
@@ -229,7 +258,7 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
     const route = writeMapNavigation(selectedFeatureId, period, replace)
     setAppRoute(route)
     setIsPlacePanelOpen(!selectedFeatureId && period === defaultPeriodId && Boolean(route.place || route.kind === 'route'))
-  }, [comparisonPeriod, selectedFeatureId])
+  }, [comparisonPeriod, selectedFeatureId, localizedFeaturesById])
 
   const selectPlace = useCallback((placeId: string) => {
     const place = placeById.get(placeId)
@@ -357,7 +386,7 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
       <a className="skip-link" href="#map-canvas">{text.skipMap}</a>
 
       <Header
-        features={activeFeatures}
+        features={searchPlaces}
         onSelectFeature={selectFeature}
         onOpenInfo={() => {
           setSelectedFeatureId(null)
@@ -373,11 +402,12 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
         <Suspense fallback={<div className="map-status" role="status">{text.loadingMap}</div>}>
           <MapView
             featureCollection={activeCollection}
+            periodId={comparisonPeriod}
             historicalVisible={isHistoricalVisible}
             historicalOpacity={historicalOpacity}
             modernVisible={isModernVisible}
             modernStrength={modernStrength}
-            selectedFeatureId={selectedFeature?.id ?? null}
+            selectedFeatureId={selectedFeatureId}
             visibleCategories={[...visibleCategories]}
             pilotPlaces={showPilot ? pilotRoute.stops : NO_PILOT_PLACES}
             activePlaceId={appRoute.place?.id ?? null}
@@ -469,9 +499,9 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
                 ? `M10.5 candidate · ${internalDataset?.records.length ?? 0} research features · specialist approval pending`
                 : `Candidato M10.5 · ${internalDataset?.records.length ?? 0} entidades en investigación · aprobación especialista pendiente`)
             : comparisonPeriod === defaultPeriodId
-              ? text.auditNote(geometryAuditSummary.verified, geometryAuditSummary.total)
-              : siteCollection.features.length
-                ? (locale === 'en' ? 'Documented sites · select a point to see its evidence' : 'Lugares documentados · selecciona un punto para consultar sus fuentes')
+              ? text.auditNote(geometryAuditSummary.verified + datedFeatures.length, geometryAuditSummary.total + datedFeatures.length)
+              : activeFeatures.length
+                ? (locale === 'en' ? 'Select a mapped place to see its evidence' : 'Selecciona un lugar del mapa para consultar sus fuentes')
                 : (locale === 'en' ? 'Base map · historical geometry unavailable for this period' : 'Mapa base · sin geometría histórica publicada para este periodo')}</span>
         </div>
       </section>
@@ -498,7 +528,8 @@ export function App({ internalComparisonLoader = DEFAULT_INTERNAL_COMPARISON_LOA
         isLanguageFallback={comparisonPeriod === 'c1492' ? selectedLocalization?.isFallback ?? false : false}
         presentation={selectedPresentation}
         periodDetail={selectedPeriodDetail}
-        unavailableSelection={periodSources.length ? null : unavailableSelection}
+        publicState={selectedState}
+        unavailableSelection={periodSources.length || selectedState ? null : unavailableSelection}
         placeName={selectedFeature?.properties.name ?? placeName ?? undefined}
         documentedStops={documentedStops}
         periodSources={periodSources}

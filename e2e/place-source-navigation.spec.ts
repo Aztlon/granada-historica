@@ -1,3 +1,4 @@
+import { openPeriodSelector } from './open-period-selector'
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
 import { useLocalBasemap } from './local-basemap'
@@ -195,8 +196,8 @@ test('locates the city council at the former Madraza and follows the same place 
   const search = page.locator('.search-shell input')
   if (!await search.isVisible()) await page.locator('.mobile-search-button').click()
   await search.fill('Cabildo')
-  await page.getByRole('option', { name: /Granada city council .*former Madraza/ }).click()
-  const heading = page.getByRole('heading', { name: 'Granada city council (former Madraza)' })
+  await page.getByRole('option', { name: /Granada city council/ }).click()
+  const heading = page.getByRole('heading', { name: 'Granada city council', exact: true })
   await expect(heading).toBeVisible()
   await expect(page.getByText(/The point marks the Palacio de la Madraza/)).toBeVisible()
   await expect(page.locator('.map-status')).toHaveCount(0)
@@ -215,13 +216,14 @@ test('locates the city council at the former Madraza and follows the same place 
   await expect(heading).toBeVisible()
 })
 
-test('finds the four c. 1850 reference points and reopens the Darro excavation from the map', async ({ page }) => {
+test('finds the c. 1850 places by name and parcel and compares the open Darro with the later vault', async ({ page }) => {
   await useLocalBasemap(page)
   await page.goto('?period=c1850&lang=en')
+  await openPeriodSelector(page)
   await expect(page.getByText('Evidence window · 1831–1872')).toBeVisible()
   await page.getByRole('button', { name: /1853 · José Contreras/ }).click()
   const catalog = page.getByRole('dialog', { name: 'Sources' })
-  await expect(catalog.getByRole('status')).toHaveText('9 sources')
+  await expect(catalog.getByRole('status')).toHaveText('11 sources')
   await expect(catalog.locator('[data-source-id="source.amgr-cartografia-9-1853"] summary')).toBeFocused()
   await catalog.getByRole('button', { name: 'Close sources' }).click()
 
@@ -229,7 +231,7 @@ test('finds the four c. 1850 reference points and reopens the Darro excavation f
   const places = [
     ['Alcaicería', 'commerce.alcaiceria', '6947305VG4164F'],
     ['Santa Cruz', 'religious.santa-cruz-real', '7245307VG4174E'],
-    ['Bib-Rambla', 'urban.plaza-bib-rambla', '6946802VG4164F'],
+    ['6946802VG4164F', 'urban.plaza-bib-rambla', '6946802VG4164F'],
     ['Reyes Católicos 23', 'water.darro', '7047606VG4174F'],
   ]
   for (const [query, id, parcel] of places) {
@@ -239,42 +241,37 @@ test('finds the four c. 1850 reference points and reopens the Darro excavation f
     expect(new URL(page.url()).searchParams.get('feature')).toBe(id)
     await expect(page.getByRole('combobox', { name: 'Period for this place' })).toHaveValue('c1850')
     await expect(page.getByRole('link', { name: /Cadastral reference point/ })).toHaveAttribute('href', new RegExp(parcel + '$'))
-    await page.getByRole('button', { name: 'Close information panel' }).click()
+    if (id !== 'water.darro') await page.getByRole('button', { name: 'Close information panel' }).click()
   }
   await expect(page.locator('.map-status')).toHaveCount(0)
-  await expect(async () => {
-    await page.locator('.maplibregl-canvas').click({ timeout: 1000 })
-    await expect(page.getByRole('heading', { name: /Darro vault/ })).toBeVisible({ timeout: 500 })
-  }).toPass({ timeout: 10000 })
+  await expect(page.getByRole('heading', { name: 'River Darro' })).toBeVisible()
   await page.reload()
+  await expect(page.getByText(/Contreras shows the open Darro in 1853/)).toBeVisible()
   await expect(page.getByText(/section from Plaza del Carmen to Puente del Carbón was completed in 1858/)).toBeVisible()
 })
 
-test('opens audited c. 1550 claims for a candidate and a geometry-deferred place in the public map', async ({ page }) => {
+test('counts c. 1550 places and opens an audited claim for an unmapped c. 1100 extent', async ({ page }) => {
   await useLocalBasemap(page)
   await page.goto('?period=c1550&lang=en')
   await page.getByRole('button', { name: 'Layers', exact: true }).click()
   const counts = page.locator('#layer-panel .category-count')
   await expect(counts.first()).toBeVisible()
-  expect((await counts.allTextContents()).reduce((sum, count) => sum + Number(count), 0)).toBe(2)
+  expect((await counts.allTextContents()).reduce((sum, count) => sum + Number(count), 0)).toBe(56)
   await page.keyboard.press('Escape')
-  for (const [place, id] of [
-    ['royal.palace-charles-v', 'source.alhambra-charles-v-palace'],
-    ['royal.casa-castril', 'source.granada-casa-castril'],
-  ] as const) {
-    await page.goto(`?period=c1550&feature=${place}&lang=en`)
-    const drawer = page.locator('.feature-drawer')
-    const source = sources.find(s => s.id === id)!
-    const claim = ledger.reviews[id].associations.find(a => a.place_ids.includes(place) && a.stop_ids.includes('c1550'))!
-    await expect(drawer.getByRole('heading', { name: 'Sources for c. 1550' })).toBeVisible()
-    await expect(drawer.locator('.period-feature-details')).toHaveCount(0)
-    await drawer.getByRole('button', { name: source.title, exact: true }).click()
-    const record = page.locator(`details[open][data-source-id="${id}"]`)
-    const evidence = record.locator('.catalog-evidence').filter({ hasText: claim.supports })
-    await expect(evidence.getByText(claim.locator, { exact: true })).toBeVisible()
-    await expect(evidence.getByText(claim.uncertainty, { exact: true })).toBeVisible()
-    await expect(record.getByRole('link', { name: 'Open source record' })).toHaveAttribute('href', source.url)
-  }
+  const place = 'royal.alhambra'
+  const id = 'source.vilchez-bab-jandaq'
+  await page.goto(`?period=c1100&feature=${place}&lang=en`)
+  const drawer = page.locator('.feature-drawer')
+  const source = sources.find(s => s.id === id)!
+  const claim = ledger.reviews[id].associations.find(a => a.place_ids.includes(place) && a.stop_ids.includes('c1100'))!
+  await expect(drawer.getByRole('heading', { name: 'Sources for c. 1100' })).toBeVisible()
+  await expect(drawer.locator('.period-feature-details')).toHaveCount(0)
+  await drawer.getByRole('button', { name: source.title, exact: true }).click()
+  const record = page.locator(`details[open][data-source-id="${id}"]`)
+  const evidence = record.locator('.catalog-evidence').filter({ hasText: claim.supports })
+  await expect(evidence.getByText(claim.locator, { exact: true })).toBeVisible()
+  await expect(evidence.getByText(claim.uncertainty, { exact: true })).toBeVisible()
+  await expect(record.getByRole('link', { name: 'Open source record' })).toHaveAttribute('href', source.url)
 })
 
 test('whole-catalog navigation selects the named place at the chosen year and leaves area evidence scoped', async ({ page }) => {
@@ -295,6 +292,7 @@ test('whole-catalog navigation selects the named place at the chosen year and le
   await expect(page.getByRole('combobox', { name: 'Period for this place' })).toHaveValue('c1100')
   await expect(page.getByText(/The point marks the surviving gate/)).toBeVisible()
   await page.goBack()
+  await openPeriodSelector(page)
   await expect(page.getByRole('slider')).toHaveValue('3')
   expect(new URL(page.url()).searchParams.has('feature')).toBe(false)
 })

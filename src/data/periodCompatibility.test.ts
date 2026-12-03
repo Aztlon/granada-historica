@@ -1,3 +1,4 @@
+import publicStates from '../../data/periods/public-states.json'
 import entitiesJson from '../../data/entities.json'
 import legacyAuditJson from '../../data/geometry-audit.json'
 import periodAuditJson from '../../data/geometry-audit-periods.json'
@@ -99,10 +100,10 @@ describe('compatibilidad del periodo c. 1492', () => {
 
   it('deriva un catálogo estable completo y enlaza cada geometría vigente', () => {
     const catalog = stableEntityCatalogSchema.parse(entitiesJson)
-    const featureIds = new Set(periodFeatures.map((feature) => feature.id))
+    const featureIds = new Set([...periodFeatures.map(feature => feature.id), ...publicStates.filter(state => state.state === 'mapped').map(state => state.place_id)])
 
-    expect(catalog.entities).toHaveLength(70)
-    expect(catalog.entities.filter((entity) => entity.feature_id !== null)).toHaveLength(58)
+    expect(catalog.entities).toHaveLength(71)
+    expect(catalog.entities.filter((entity) => entity.feature_id !== null)).toHaveLength(59)
     expect(catalog.entities.every((entity) => !entity.id.startsWith('gaz.'))).toBe(true)
     expect(catalog.entities.find((entity) => entity.gazetteer_id === 'gaz.gate.pesas')?.id)
       .toBe('gate.pesas')

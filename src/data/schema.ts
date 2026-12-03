@@ -304,7 +304,7 @@ export type GeometryMethod = (typeof GEOMETRY_METHOD_VALUES)[number]
 export type HistoricalFeature = z.infer<typeof historicalFeatureSchema>
 export type AtlasMapFeature = Pick<HistoricalFeature, 'type' | 'id' | 'geometry'> & {
   properties: Pick<HistoricalFeature['properties'], 'name' | 'historical_name' | 'modern_name' | 'aliases'
-    | 'modern_search_terms' | 'category' | 'subtype'> & { confidence: { location: Confidence } }
+    | 'modern_search_terms' | 'category' | 'subtype'> & { confidence: { location: Confidence }; covered_parts?: number[] }
 }
 export type AtlasMapCollection = { type: 'FeatureCollection'; features: AtlasMapFeature[] }
 export type HistoricalFeatureCollection = z.infer<typeof featureCollectionSchema>

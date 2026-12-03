@@ -3,6 +3,37 @@
   "generated_from": "data/gazetteer.json",
   "entities": [
     {
+      "id": "land.huertas-san-anton",
+      "gazetteer_id": "gaz.land.huertas-san-anton",
+      "feature_id": "land.huertas-san-anton",
+      "canonical_name": "Huertas de San Antón",
+      "entity_type": "sector",
+      "inventory_status": "mapped",
+      "name_attestation": {
+        "status": "modern_conventional",
+        "attested_name": null,
+        "date_note": "Etiqueta descriptiva para el paisaje de 1853.",
+        "note": "Jaragüí Alto está documentado en el reglamento de 1835.",
+        "source_refs": [
+          "source.amgr-cartografia-9-1853",
+          "source.garcia-pulido-catastros-2016"
+        ]
+      },
+      "survival": {
+        "status": "lost",
+        "note": "La urbanización posterior sustituyó las huertas."
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "source_refs": [
+        "source.amgr-cartografia-9-1853",
+        "source.garcia-pulido-catastros-2016",
+        "source.granada-pgom-urban-history",
+        "source.hidalgo-elites-2019"
+      ],
+      "notes": "Sector agrícola cartografiado hacia 1850."
+    },
+    {
       "id": "bridge.cadi",
       "gazetteer_id": "gaz.bridge.cadi",
       "feature_id": "bridge.cadi",

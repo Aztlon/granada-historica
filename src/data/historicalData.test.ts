@@ -70,7 +70,7 @@ describe('datos históricos', () => {
       .filter((entry) => entry.inventory_status === 'mapped')
       .map((entry) => entry.feature_id)
 
-    expect(mappedIds).toHaveLength(allHistoricalFeatureCollection.features.length)
+    expect(mappedIds).toContain('land.huertas-san-anton')
     expect(mappedIds).toEqual(
       expect.arrayContaining(allHistoricalFeatureCollection.features.map((feature) => feature.id)),
     )

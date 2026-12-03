@@ -1,10 +1,10 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { searchHistoricalFeatures } from '../data/search'
-import type { AtlasMapFeature } from '../data/schema'
+import type { SearchPlace } from '../data/search'
 import type { Messages } from '../i18n/messages'
 
 interface SearchBoxProps {
-  features: readonly AtlasMapFeature[]
+  features: readonly SearchPlace[]
   onSelectFeature: (featureId: string) => void
   text: Messages
 }
@@ -127,7 +127,8 @@ export function SearchBox({ features, onSelectFeature, text }: SearchBoxProps) {
                 >
                   <span className="search-result__main">
                     <strong>{feature.properties.name}</strong>
-                    <small>{text.categoryLabels[feature.properties.category]}</small>
+                    <small>{feature.properties.category ? text.categoryLabels[feature.properties.category]
+                      : text.locale === 'en' ? 'Period record' : 'Ficha de periodo'}</small>
                   </span>
                   {matchedOn && <span className="search-result__match">{text.match}: {matchedOn}</span>}
                 </button>

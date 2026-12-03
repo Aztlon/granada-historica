@@ -1,6 +1,7 @@
 import areasRaw from '../../data/geo/areas.geojson?raw'
-import geometryAuditJson from '../../data/geometry-audit.json'
-import gazetteerJson from '../../data/gazetteer.json'
+import publicCitations from 'virtual:source-citations'
+import geometryAuditRaw from '../../data/geometry-audit.json?raw'
+import gazetteerRaw from '../../data/gazetteer.json?raw'
 import linesRaw from '../../data/geo/lines.geojson?raw'
 import pointsRaw from '../../data/geo/points.geojson?raw'
 import {
@@ -14,13 +15,13 @@ const collections = [pointsRaw, linesRaw, areasRaw].map((raw) =>
   featureCollectionSchema.parse(JSON.parse(raw)),
 )
 
-export const sources = __SOURCE_CITATIONS__
+export const sources = publicCitations
 export const sourcesById = new Map(sources.map((source) => [source.id, source]))
-export const geometryAudit = geometryAuditSchema.parse(geometryAuditJson)
+export const geometryAudit = geometryAuditSchema.parse(JSON.parse(geometryAuditRaw))
 export const geometryAuditByFeatureId = new Map(
   geometryAudit.map((entry) => [entry.feature_id, entry]),
 )
-export const gazetteer = gazetteerSchema.parse(gazetteerJson)
+export const gazetteer = gazetteerSchema.parse(JSON.parse(gazetteerRaw))
 export const gazetteerByFeatureId = new Map(
   gazetteer
     .filter((entry) => entry.feature_id !== null)

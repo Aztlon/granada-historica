@@ -27,8 +27,8 @@
           "parcel_record": "https://www.granada.org/inet/regiourb.nsf/fae0305c435d5f7ac12589b400238263/b04cb57e2f663ba9c1258b78002f2c14/%24FILE/Certificado%20Pleno%2026-7-24.pdf",
           "coordinates": [-3.5921649, 37.1798290],
           "extent": {
-            "es": "El punto localiza la parcela excavada. El tramo medido pertenece a la primera cerca de la Alcazaba Qadima. Prolongar el trazado fuera del solar requiere relacionar este hallazgo con otras excavaciones. La posición exacta de los extremos del tramo queda abierta en el mapa.",
-            "en": "The point locates the excavation parcel. The measured section belongs to the first enclosure of the Alcazaba Qadima. Its course beyond the plot is inferred by comparing finds from other excavations. The exact endpoints of this section remain unmapped."
+            "es": "El punto localiza la parcela excavada. El informe de 2011 señala el solar en un plano y mide el tramo en alzado. Para situar sus dos extremos hace falta una planta que los relacione con las lindes. Prolongar el trazado fuera del solar requiere comparar otras excavaciones.",
+            "en": "The point locates the excavation parcel. The 2011 report identifies the plot on a plan and measures the wall in elevation. Placing both ends requires a plan tying them to the parcel boundaries. Its course beyond the plot is inferred by comparing other excavations."
           }
         }
       }],
@@ -49,8 +49,8 @@
         "en": "The defenses and water supply of the Zirid city over the eleventh century."
       },
       "coverage": {
-        "es": "Los sondeos de la Placeta de las Escuelas documentan un tramo de la cerca. La atribución al siglo XI de la torre más antigua de Laurel Alta es provisional.",
-        "en": "Excavations at Placeta de las Escuelas document a section of the enclosure. The earlier tower at Laurel Alta is provisionally dated to the eleventh century."
+        "es": "La ciudadela, Axares y la medina se distinguen en la reconstrucción zirí. El Darro, el Genil y las acequias sitúan la ciudad en su cuenca. Los restos de Monaita y los Tableros ayudan a localizar sus defensas.",
+        "en": "The Zirid reconstruction distinguishes the citadel, Axares and the lower town. The Darro, Genil and irrigation canals place the city in its river basin. Remains at Monaita and the Tableros water gate help locate its defences."
       }
     },
     {
@@ -146,8 +146,8 @@
       "status": "research",
       "source_access": "public",
       "coverage": {
-        "es": "Las fuentes documentan obras imperiales, antiguas mezquitas y los hornos de vidrio de Monte de Piedad. La reconstrucción urbana sigue en revisión.",
-        "en": "Sources document imperial building works, former mosques and the glass furnaces at Monte de Piedad. The city reconstruction is under review."
+        "es": "El antiguo funduq albergaba un corral de comedias y la Madraza era sede del Cabildo. En la Alhambra se levantaba el palacio de Carlos V, mientras la Acequia Real seguía abasteciendo el recinto.",
+        "en": "The former funduq housed a playhouse and the Madraza served as the city council. The palace of Charles V was under construction inside the Alhambra, which the Royal Canal continued to supply."
       },
       "label": {
         "es": "Granada, c. 1550 — La ciudad morisca y renacentista",
@@ -195,8 +195,8 @@
         "en": "The city and its municipal territory in the late eighteenth and early nineteenth centuries."
       },
       "coverage": {
-        "es": "El levantamiento de Dalmau de 1796 representa la ciudad. El de 1819 abarca también el término municipal y los pagos de la Vega.",
-        "en": "Dalmau’s 1796 survey depicts the city. His 1819 survey also covers the municipal territory and the agricultural districts of the Vega."
+        "es": "El plano de Dalmau de 1796 permite comparar la Alhambra, la plaza de Bib-Rambla y el mercado anterior al incendio. En el Darro se distingue el paso del puente del Carbón.",
+        "en": "Dalmau’s 1796 plan shows the Alhambra, Bib-Rambla Square and the market before the fire. The Carbón Bridge crossing can be located along the open Darro."
       }
     },
     {
@@ -212,8 +212,8 @@
         "en": "City plans and excavations document changes in central Granada in the mid-nineteenth century."
       },
       "coverage": {
-        "es": "El incendio de 1843 transformó la Alcaicería y Bib-Rambla. El plano de 1853 y el sondeo de Reyes Católicos 23 permiten seguir las obras del Darro.",
-        "en": "The 1843 fire reshaped the Alcaicería and Bib-Rambla. The 1853 city plan and the excavation at 23 Reyes Católicos document work along the Darro."
+        "es": "El plano de Contreras de 1853 sitúa la Alhambra, el Hospital Real y el mercado reconstruido tras el incendio de 1843. El Darro aún discurría a cielo abierto junto al Carmen.",
+        "en": "Contreras’s 1853 plan locates the Alhambra, the Royal Hospital and the market rebuilt after the 1843 fire. The Darro still ran in the open near Plaza del Carmen."
       },
       "featured_sources": [{
         "source_id": "source.amgr-cartografia-9-1853",
@@ -229,8 +229,8 @@
           "parcel": { "reference": "6947305VG4164F", "coordinates": [-3.5988403, 37.1754397] }
         },
         "note": {
-          "es": "La Alcaicería se reconstruyó tras el incendio de 1843. El punto sitúa el mercado en la actual calle Alcaicería, 1. La extensión exacta de las tiendas reconstruidas queda abierta.",
-          "en": "The market was rebuilt after the 1843 fire. The point locates it at present-day 1 Calle Alcaicería. The extent of the rebuilt shops remains uncertain."
+          "es": "La referencia catastral corresponde a la actual calle Alcaicería, 1.",
+          "en": "The cadastral reference identifies present-day 1 Calle Alcaicería."
         }
       }, {
         "publication_status": "publishable",
@@ -242,8 +242,8 @@
           "parcel": { "reference": "7047606VG4174F", "coordinates": [-3.5988884, 37.1748089] }
         },
         "note": {
-          "es": "El tramo entre la plaza del Carmen y el puente del Carbón se terminó en 1858. En Reyes Católicos 23, la excavación relacionó la cimentación de la fachada con el muro lateral de la bóveda. El punto corresponde a la dirección actual del sondeo.",
-          "en": "The section from Plaza del Carmen to Puente del Carbón was completed in 1858. At 23 Reyes Católicos, excavators linked the façade foundation to the side wall of the vault. The point marks the present-day address of the excavation."
+          "es": "El embovedado entre la plaza del Carmen y el puente del Carbón se terminó en 1858. La referencia catastral sitúa el sondeo de Reyes Católicos 23. Allí, la cimentación de la fachada coincide con la alineación lateral de la bóveda.",
+          "en": "The vaulted section from Plaza del Carmen to Puente del Carbón was completed in 1858. The cadastral reference locates the excavation at 23 Reyes Católicos, where the façade foundation aligns with the side wall of the vault."
         }
       }, {
         "publication_status": "publishable",
@@ -255,8 +255,8 @@
           "parcel": { "reference": "6946802VG4164F", "coordinates": [-3.5999109, 37.1748076] }
         },
         "note": {
-          "es": "El incendio de la Alcaicería de 1843 afectó a la plaza. El punto señala su borde actual a la altura del número 3. La ficha municipal deja abierta la extensión de los daños.",
-          "en": "The Alcaicería fire of 1843 affected the square. The point marks its present-day edge at No. 3. The municipal account leaves the extent of the damage open."
+          "es": "La referencia catastral sitúa el número 3 en el borde actual de la plaza.",
+          "en": "The cadastral reference locates No. 3 on the present-day edge of the square."
         }
       }, {
         "publication_status": "publishable",

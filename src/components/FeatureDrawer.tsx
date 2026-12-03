@@ -13,6 +13,7 @@ import type {
 import type { LocalizedEntityPresentation } from '../data/entityPresentation'
 import type { GazetteerEntry, HistoricalFeature, SourceCitation } from '../data/schema'
 import type { Messages } from '../i18n/messages'
+import type { PublicPeriodState } from '../data/publicPeriodSchema'
 
 function cadastralPointUrl(reference: string) {
   return `https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_CPMRC?Provincia=Granada&Municipio=Granada&SRS=EPSG:4326&RC=${encodeURIComponent(reference)}`
@@ -27,6 +28,7 @@ interface FeatureDrawerProps {
   isLanguageFallback: boolean
   presentation?: LocalizedEntityPresentation | null
   periodDetail?: InternalPeriodDetail | null
+  publicState?: PublicPeriodState
   unavailableSelection?: PeriodUnavailableSelection | null
   placeName?: string
   documentedStops: PeriodDefinition[]
@@ -47,6 +49,7 @@ export function FeatureDrawer({
   isLanguageFallback,
   presentation = null,
   periodDetail = null,
+  publicState,
   unavailableSelection = null,
   placeName,
   documentedStops,
@@ -64,6 +67,11 @@ export function FeatureDrawer({
   const closeFromKeyboard = useEffectEvent(onClose)
   const en = text.locale === 'en'
   const period = getPeriodDefinition(currentPeriod)
+  const linkedSources = new Map(periodSources.map(source => [source.id, source]))
+  for (const citation of publicState?.citations ?? []) {
+    const source = sourcesById.get(citation.source_id)
+    if (source) linkedSources.set(source.id, source)
+  }
 
   useEffect(() => {
     if (!isOpen) return
@@ -157,6 +165,9 @@ export function FeatureDrawer({
           </label>
         )}
 
+        {publicState?.state === 'mapped' && publicState.mapped_detail && (
+          <p className="drawer-content">{en ? 'Mapped detail' : 'Detalle cartografiado'} · {publicState.mapped_detail[text.locale]}</p>
+        )}
         {periodDetail ? (
           <PeriodFeatureDetails detail={periodDetail} sourcesById={sourcesById} text={text} />
         ) : unavailableSelection ? (
@@ -176,8 +187,17 @@ export function FeatureDrawer({
           />
         ) : placeName ? (
           <div className="drawer-content">
+            {publicState && <>
+              <h3>{publicState.state === 'mapped' ? publicState.use[text.locale]
+                : publicState.state === 'absent' ? (en ? 'Documented absence' : 'Ausencia documentada')
+                  : (en ? 'Documented place · extent unmapped' : 'Lugar documentado · límites sin cartografiar')}</h3>
+              <p className="drawer-lede">{publicState.evidence[text.locale]}</p>
+            </>}
+            {!publicState && !site && periodSources.length > 0 &&
+              <p className="drawer-lede">{en ? 'The sources describe this place or its surroundings. Its extent for this period is still unmapped.'
+                : 'Las fuentes describen este lugar o su entorno. Sus límites en este periodo aún están sin cartografiar.'}</p>}
             {site?.phase && <h3>{site.phase[text.locale]}</h3>}
-            {site && <p className="drawer-lede">{site.note[text.locale]}</p>}
+            {site && (!publicState || site.excavation || site.point_use) && <p className="drawer-lede">{site.note[text.locale]}</p>}
             {site?.point_use?.parcel && <a target="_blank" rel="noreferrer"
               href={cadastralPointUrl(site.point_use.parcel.reference)}>
               {en ? 'Cadastral reference point' : 'Punto de referencia catastral'} · {site.point_use.parcel.reference}
@@ -192,7 +212,7 @@ export function FeatureDrawer({
                 </a></p>
               </DetailSection>
             )}
-            {!periodSources.length && (
+            {!publicState && !site && !periodSources.length && (
               <>
                 <p className="drawer-lede" role="status">{en
                   ? `The atlas has no documented evidence for this place around ${period.representative_year}.`
@@ -214,17 +234,19 @@ export function FeatureDrawer({
         ) : (
           <ProjectIntroduction text={text} />
         )}
-        {periodSources.length > 0 && (
+        {linkedSources.size > 0 && (
           <section className="drawer-content sources-section">
             <h3>{feature && !site
               ? (en ? 'Catalog records for' : 'Fichas del catálogo para')
               : (en ? 'Sources for' : 'Fuentes para')} {period.short_label[text.locale]}</h3>
             <p>{en ? 'The catalog links these sources to this place or its surroundings.' : 'El catálogo vincula estas fuentes con este lugar o su entorno.'}</p>
             <ul className="drawer-catalog-links">
-              {periodSources.map(source => (
+              {[...linkedSources.values()].map(source => (
                 <li key={source.id}>
                   <button type="button" className="catalog-place-link" aria-haspopup="dialog"
                     onClick={event => onOpenSource(source.id, event.currentTarget)}>{source.title}</button>
+                  {publicState?.citations.filter(c => c.source_id === source.id).map(c =>
+                    <small key={c.locator.es}>{c.locator[text.locale]}</small>)}
                   {source.url && (!feature || site) && <a href={source.url} target="_blank" rel="noreferrer"
                     aria-label={source.title}>{en ? 'Original record' : 'Registro original'} ↗</a>}
                   {!source.url && source.identifier && <small>{source.identifier}</small>}
@@ -633,6 +655,7 @@ function DetailSection({ title, children }: { title: string; children: ReactNode
 const ENGLISH_SUBTYPE_LABELS: Record<string, string> = {
   madrasa: 'Madrasa', river: 'River', irrigation_channel: 'Historic irrigation channel',
   lost_bridge: 'Lost bridge', palatine_city: 'Palatine city', palatine_estate: 'Palatine estate',
+  cultivated_land: 'Cultivated land',
   urban_sector: 'Urban sector', late_nasrid_extent: 'Approximate urban extent', defensive_wall: 'Wall or enclosure',
   historical_route: 'Historic route', city_gate: 'City gate', lost_city_gate: 'Lost city gate',
   palatine_gate: 'Palatine gate', congregational_mosque: 'Congregational mosque', river_gate_bridge: 'River gate-bridge',

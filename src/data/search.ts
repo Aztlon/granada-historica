@@ -1,7 +1,13 @@
 import type { AtlasMapFeature } from './schema'
 
+export interface SearchPlace {
+  id: string
+  properties: Pick<AtlasMapFeature['properties'], 'name' | 'aliases' | 'historical_name' | 'modern_name' | 'modern_search_terms'> &
+    Partial<Pick<AtlasMapFeature['properties'], 'category'>>
+}
+
 export interface HistoricalSearchResult {
-  feature: AtlasMapFeature
+  feature: SearchPlace
   matchedOn: string | null
   score: number
 }
@@ -16,7 +22,7 @@ export function normalizeSearchText(value: string) {
 }
 
 export function searchHistoricalFeatures(
-  features: readonly AtlasMapFeature[],
+  features: readonly SearchPlace[],
   query: string,
   limit = 8,
 ): HistoricalSearchResult[] {
@@ -33,7 +39,7 @@ export function searchHistoricalFeatures(
 }
 
 function rankFeature(
-  feature: AtlasMapFeature,
+  feature: SearchPlace,
   normalizedQuery: string,
   tokens: readonly string[],
 ): HistoricalSearchResult | null {

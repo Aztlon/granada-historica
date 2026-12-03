@@ -1,8 +1,10 @@
+import { openPeriodSelector } from './open-period-selector'
 import { expect, test } from '@playwright/test'
 import { useLocalBasemap } from './local-basemap'
 import AxeBuilder from '@axe-core/playwright'
 import { readFileSync } from 'node:fs'
 import geometryAudit from '../data/geometry-audit-periods.json' with { type: 'json' }
+import publicStates from '../data/periods/public-states.json' with { type: 'json' }
 import ledger from '../data/research/source-coverage.json' with { type: 'json' }
 import sources from '../data/sources.json' with { type: 'json' }
 import registry from '../data/periods.json' with { type: 'json' }
@@ -13,6 +15,7 @@ for (const locale of ['es', 'en'] as const) {
   test(`opens the dated Dalmau surveys and council index from the map in ${locale}`, { tag: '@release' }, async ({ page, hasTouch }) => {
     test.slow()
     await page.goto(`?lang=${locale}`)
+    await openPeriodSelector(page)
     await page.getByRole('button', { name: 'c. 1800', exact: true }).click()
     const records = page.getByRole('list', { name: locale === 'es' ? 'Fichas de archivo' : 'Archive records' })
     const panel = page.getByRole('dialog', { name: locale === 'es' ? 'Fuentes' : 'Sources' })
@@ -72,6 +75,7 @@ test('lists each audited work once across the whole catalog and each map stop', 
   const expectedContents = (stop?: string) => audited.map(([id, review]) => ({
     id, claims: review.associations.filter(a => !stop || a.stop_ids.includes(stop)).map(a => a.supports).sort(),
   })).filter(row => row.claims.length).sort((a, b) => a.id.localeCompare(b.id))
+  await openPeriodSelector(page)
   for (const stop of registry.periods.filter(p => p.source_access === 'public')) {
     await page.getByRole('button', { name: stop.short_label.en, exact: true }).click()
     await trigger.click()
@@ -95,6 +99,7 @@ test('reconciles mapped places and reports dated associations awaiting a slider 
   const publicStops = registry.periods.filter(p => p.source_access === 'public')
   const stopIds = new Set([...entries.flatMap(a => a.stop_ids), ...publicStops.map(p => p.id)])
   await page.goto('?lang=en')
+  await openPeriodSelector(page)
   for (const id of [...stopIds].sort()) {
     const associations = entries.filter(a => a.stop_ids.includes(id))
     const works = new Set(associations.map(a => a.source))
@@ -124,6 +129,7 @@ test('reconciles mapped places and reports dated associations awaiting a slider 
         }
       }
     }
+    for (const state of publicStates) if (state.period_id === id && state.state === 'mapped') reviewed.add(state.place_id)
     const mapped = new Set([...reviewed, ...(stop.located_sites ?? []).map(site => site.place_id)])
     await page.getByRole('button', { name: stop.short_label.en, exact: true }).click()
     await page.getByRole('button', { name: 'Layers', exact: true }).click()
@@ -164,6 +170,7 @@ test('finds a city survey and an unlocated study by their citations and represen
   expect(audit.violations).toEqual([])
   await page.keyboard.press('Escape')
   await expect(panel).not.toBeVisible()
+  await openPeriodSelector(page)
   await expect(page.getByRole('slider', { name: 'Periodo histórico' })).toHaveValue('3')
 })
 

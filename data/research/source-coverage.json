@@ -157,6 +157,1181 @@
     "source.amgr-cartografia-28-1898"
   ],
   "reviews": {
+    "source.hidalgo-elites-2019": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "context",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1929
+          ],
+          "represented_dates": "1929",
+          "place_ids": [
+            "land.huertas-san-anton"
+          ],
+          "geographic_scope": "Huertas al oeste de San Antón",
+          "supports": "Fecha el acuerdo que nombra el barrio y su calle central.",
+          "locator": "Acuerdo municipal de 1929, nota 585",
+          "uncertainty": "La envolvente representa una parte del espacio agrícola.",
+          "context_for": {
+            "c1850": "Fecha la urbanización posterior para distinguirla de las huertas representadas en 1853."
+          }
+        }
+      ]
+    },
+    "source.garcia-pulido-catastros-2016": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1835
+          ],
+          "represented_dates": "1835",
+          "place_ids": [
+            "land.huertas-san-anton"
+          ],
+          "geographic_scope": "Huertas al oeste de San Antón",
+          "supports": "Sitúa el comienzo del pago de Jaragüí Alto en San Antón.",
+          "locator": "Tabla 10, p. 53, pago 11",
+          "uncertainty": "La envolvente representa una parte del espacio agrícola."
+        }
+      ]
+    },
+    "source.amgr-antequeruela-1849": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1849
+          ],
+          "represented_dates": "1849",
+          "place_ids": [
+            "quarter.antequeruela"
+          ],
+          "geographic_scope": "Antequeruela",
+          "supports": "En 1849 se denunciaron casas ruinosas en los callejones de la Antequeruela y la caída de una tapia en la calle de Montero y el carril de San Cecilio.",
+          "locator": "C.00006.00102, Montero y San Cecilio",
+          "uncertainty": "El perímetro del barrio es aproximado."
+        }
+      ]
+    },
+    "source.amgr-realejo-molinos": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            [
+              1830,
+              1846
+            ]
+          ],
+          "represented_dates": "1830–1846",
+          "place_ids": [
+            "quarter.alfajjarin"
+          ],
+          "geographic_scope": "Realejo",
+          "supports": "Un censo de 1830–1846 sitúa una casa del Realejo Alto en la esquina de Molinos, en la parroquia de San Cecilio.",
+          "locator": "C.03656.00015, Realejo Alto y Molinos",
+          "uncertainty": "El perímetro del barrio es aproximado."
+        }
+      ]
+    },
+    "source.junta-paz-10": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            [
+              1801,
+              1900
+            ]
+          ],
+          "represented_dates": "Mediados del siglo XIX",
+          "place_ids": [
+            "quarter.ramla"
+          ],
+          "geographic_scope": "Mesones, La Magdalena y la ciudad baja",
+          "supports": "Identifica los ejes de crecimiento del barrio.",
+          "locator": "Introducción histórica, pp. 1–4, calles Paz, Mesones y Gracia",
+          "uncertainty": "Los límites exteriores del barrio son aproximados."
+        }
+      ]
+    },
+    "source.junta-rosal-san-pedro": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1842
+          ],
+          "represented_dates": "1842",
+          "place_ids": [
+            "quarter.axares"
+          ],
+          "geographic_scope": "Ladera del Albaicín y ribera de San Pedro",
+          "supports": "Acredita la adscripción de Rosal de San Pedro.",
+          "locator": "Contexto histórico, pp. 1–3, Carvajales y adscripción de 1842",
+          "uncertainty": "Los límites del barrio son aproximados."
+        }
+      ]
+    },
+    "source.garcia-perez-darro-2013": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1836,
+            1850,
+            1854,
+            1858,
+            1868
+          ],
+          "represented_dates": "Embovedados anteriores y posteriores al plano de 1853",
+          "place_ids": [
+            "water.darro"
+          ],
+          "geographic_scope": "Plaza Nueva, Puerta Real y curso bajo",
+          "supports": "Separa los tramos cubiertos en 1853 de las ampliaciones posteriores.",
+          "locator": "Pp. 243–246, fig. 59",
+          "uncertainty": "Los extremos de las bóvedas son aproximados."
+        }
+      ]
+    },
+    "source.mattei-huertas-generalife": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1571
+          ],
+          "represented_dates": "1571",
+          "place_ids": [
+            "royal.generalife"
+          ],
+          "geographic_scope": "Palacio y huertas del Generalife",
+          "supports": "Acredita la organización agrícola del conjunto.",
+          "locator": "Pp. 25–26, testimonio sobre las huertas antes del levantamiento",
+          "uncertainty": "Los límites históricos de cada parcela son aproximados.",
+          "context_for": {
+            "c1550": "El testimonio retrospectivo describe las huertas anteriores al levantamiento."
+          }
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1804
+          ],
+          "represented_dates": "1804",
+          "place_ids": [
+            "royal.generalife"
+          ],
+          "geographic_scope": "Palacio y huertas del Generalife",
+          "supports": "Acredita la organización agrícola del conjunto.",
+          "locator": "Il. 3A, bancales de la Huerta Grande",
+          "uncertainty": "Los límites históricos de cada parcela son aproximados."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1847
+          ],
+          "represented_dates": "1847",
+          "place_ids": [
+            "royal.generalife"
+          ],
+          "geographic_scope": "Palacio y huertas del Generalife",
+          "supports": "Acredita la organización agrícola del conjunto.",
+          "locator": "Il. 3B, plano de Salvador Amador",
+          "uncertainty": "Los límites históricos de cada parcela son aproximados."
+        }
+      ]
+    },
+    "source.porras-protocolos-1544-1551": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1544,
+              1551
+            ]
+          ],
+          "represented_dates": "Protocolos de 1544–1551",
+          "place_ids": [
+            "commerce.alcaiceria"
+          ],
+          "geographic_scope": "Alcaicería · tiendas de la seda",
+          "supports": "Los protocolos de 1544–1551 sitúan una tienda de seda junto a la Aduana y otras en las puertas del mercado.",
+          "locator": "§ 3.2, p. 253; apéndice I, 37, 54, 374 y 437",
+          "uncertainty": "Los documentos identifican vecindades, sin coordenadas de las puertas."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1544,
+              1551
+            ]
+          ],
+          "represented_dates": "Protocolos de 1544–1551",
+          "place_ids": [
+            "route.zacatin-axis"
+          ],
+          "geographic_scope": "Zacatín · acceso de los plateros",
+          "supports": "Los protocolos sitúan un platero en el Zacatín junto a la puerta de la Alcaicería.",
+          "locator": "§ 3.2, p. 253; apéndice I, 37, 54 y 77",
+          "uncertainty": "Los documentos identifican vecindades, sin coordenadas de las puertas."
+        }
+      ]
+    },
+    "source.morales-santa-ana-2011": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Reinado de Badis, siglo XI",
+          "place_ids": [
+            "route.darro-axis"
+          ],
+          "geographic_scope": "Acceso del Darro · paso de Ibn Tawba",
+          "supports": "Morales Reyes sitúa el puente de Ibn Tawba, de época de Badis, en el entorno de la actual plaza de Santa Ana.",
+          "locator": "P. 2, contexto histórico del puente de Santa Ana",
+          "uncertainty": "La posición de la cabecera del puente es aproximada."
+        }
+      ]
+    },
+    "source.tapia-san-juan-24": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Propuesta de época zirí",
+          "place_ids": [
+            "water.acequia-axares"
+          ],
+          "geographic_scope": "Acequia de Axares · ladera del Darro",
+          "supports": "Propone un origen zirí para la acequia de la margen derecha.",
+          "locator": "Pp. 3–4, acequia en la ladera y atribución zirí",
+          "uncertainty": "El sondeo del número 24 no fecha un tramo de canal ni de calzada del siglo XI."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Propuesta de época zirí",
+          "place_ids": [
+            "route.darro-axis"
+          ],
+          "geographic_scope": "Acceso del Darro · paso de Ibn Tawba",
+          "supports": "Describe la circulación en la ribera zirí y la posterior modificación de la Carrera.",
+          "locator": "Pp. 3 y 6, acceso medieval y reformas de 1600–1611",
+          "uncertainty": "El sondeo del número 24 no fecha un tramo de canal ni de calzada del siglo XI."
+        }
+      ]
+    },
+    "source.junta-santo-domingo-1992": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1512,
+            1532
+          ],
+          "context_for": {
+            "c1550": "El cuerpo gótico precede a la reanudación de obras en 1532."
+          },
+          "represented_dates": "Inicio en 1512 y reanudación en 1532",
+          "place_ids": [
+            "religious.santa-cruz-real"
+          ],
+          "geographic_scope": "Santa Cruz la Real · nave de Santo Domingo",
+          "supports": "Las obras de Santo Domingo comenzaron en 1512. El cuerpo de la iglesia ya estaba construido cuando se reanudaron en 1532.",
+          "locator": "Anexo, descripción de la iglesia, obras de 1512 y 1532",
+          "uncertainty": "La delimitación moderna del monumento incluye ampliaciones posteriores."
+        }
+      ]
+    },
+    "source.rodriguez-san-luis-2025": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1526
+          ],
+          "context_for": {
+            "c1550": "La fábrica documentada en el primer tercio del XVI seguía en uso parroquial a mediados de siglo."
+          },
+          "represented_dates": "Primer tercio del siglo XVI",
+          "place_ids": [
+            "religious.san-luis"
+          ],
+          "geographic_scope": "San Luis · nave y capilla mayor",
+          "supports": "La excavación distingue el rectángulo primitivo de la nave y el altar de las capillas añadidas.",
+          "locator": "P. 119, il. 5, nave central y anexos",
+          "uncertainty": "El contorno interior simplifica los encuentros con los pilares."
+        }
+      ]
+    },
+    "source.agencia-san-jose": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1525
+          ],
+          "context_for": {
+            "c1550": "La fábrica documentada en el primer tercio del XVI seguía en uso parroquial a mediados de siglo."
+          },
+          "represented_dates": "Primer tercio del siglo XVI",
+          "place_ids": [
+            "religious.san-jose"
+          ],
+          "geographic_scope": "San José · alminar y campanario",
+          "supports": "El alminar exento de la mezquita de los Morabitos recibió un cuerpo de campanas hacia 1525.",
+          "locator": "Alminar y cuerpo de campanas hacia 1525",
+          "uncertainty": "El levantamiento sitúa la base de la torre."
+        }
+      ]
+    },
+    "source.ugr-patio-capilla-2023": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1536
+          ],
+          "represented_dates": "Terminación del patio en 1536",
+          "place_ids": [
+            "civic.hospital-real"
+          ],
+          "geographic_scope": "Hospital Real · Patio de la Capilla",
+          "supports": "El friso fecha en 1536 la terminación del Patio de la Capilla.",
+          "locator": "Friso del claustro, 1536",
+          "uncertainty": "La extensión de las obras en los otros patios hacia 1550 sigue abierta.",
+          "context_for": {
+            "c1550": "La inscripción fecha el claustro conservado antes del corte."
+          }
+        }
+      ]
+    },
+    "source.salmeron-maristan-2023": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1497,
+              1685
+            ]
+          ],
+          "represented_dates": "Ceca, 1497–1685",
+          "place_ids": [
+            "civic.maristan"
+          ],
+          "geographic_scope": "Maristán · patio de la Casa de la Moneda",
+          "supports": "El contorno probable sigue el patio heredado de 26,16 × 15 m.",
+          "locator": "Il. 17 y medidas del patio",
+          "uncertainty": "La distribución de los talleres hacia 1550 sigue abierta."
+        }
+      ]
+    },
+    "source.patronato-siete-suelos": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "nasrid"
+          ],
+          "context_for": {
+            "c1550": "La puerta medieval se conservó en época cristiana. La reconstrucción del tramo se contrasta con Vílchez."
+          },
+          "represented_dates": "Puerta medieval heredada en época cristiana",
+          "place_ids": [
+            "gate.alhambra-seven-floors"
+          ],
+          "geographic_scope": "Puerta de Siete Suelos · acceso desde la medina",
+          "supports": "Bab al-Gudur comunicaba la medina alta con el exterior.",
+          "locator": "Puerta del siglo XIV, voladura de 1812 y reconstrucción",
+          "uncertainty": "La explosión de 1812 y la reconstrucción del siglo XX limitan la precisión del trazado interior."
+        }
+      ]
+    },
+    "source.vilchez-foso-alhambra-2011": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1532
+          ],
+          "context_for": {
+            "c1550": "La transformación de los accesos por las obras imperiales sitúa el tramo en la red defensiva de mediados del XVI."
+          },
+          "represented_dates": "Transformación de los accesos en el siglo XVI",
+          "place_ids": [
+            "gate.alhambra-arms"
+          ],
+          "geographic_scope": "Puerta de las Armas · paso de la torre",
+          "supports": "La apertura de la Puerta de los Carros hacia 1532 restó importancia al acceso de las Armas.",
+          "locator": "Pp. 7–8 y plano 2, acceso de carros hacia 1532",
+          "uncertainty": "El itinerario de subida desde Granada hacia 1550 sigue abierto."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1532
+          ],
+          "context_for": {
+            "c1550": "La transformación de los accesos por las obras imperiales sitúa el tramo en la red defensiva de mediados del XVI."
+          },
+          "represented_dates": "Transformación de los accesos en el siglo XVI",
+          "place_ids": [
+            "gate.alhambra-seven-floors"
+          ],
+          "geographic_scope": "Puerta de Siete Suelos · acceso desde la medina",
+          "supports": "Sitúa la puerta meridional y el cubo cristiano que la precede.",
+          "locator": "P. 7 y planos 5 y 8, puerta y cubo de artillería",
+          "uncertainty": "La explosión de 1812 y la reconstrucción del siglo XX limitan la precisión del trazado interior."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1532
+          ],
+          "context_for": {
+            "c1550": "La transformación de los accesos por las obras imperiales sitúa el tramo en la red defensiva de mediados del XVI."
+          },
+          "represented_dates": "Transformación de los accesos en el siglo XVI",
+          "place_ids": [
+            "walls.alhambra-perimeter"
+          ],
+          "geographic_scope": "Muralla de la Alhambra · lienzos meridionales",
+          "supports": "Identifica las torres y la abertura de los Carros en la muralla meridional.",
+          "locator": "Planos 1–2 y 5–6, lienzos, torres y abertura hacia 1532",
+          "uncertainty": "La altura y las reparaciones de cada lienzo en 1550 requieren más documentación."
+        }
+      ]
+    },
+    "source.aguila-fuentes-2003": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1545
+          ],
+          "represented_dates": "Pilar de mediados del siglo XVI",
+          "place_ids": [
+            "water.pilar-carlos-v"
+          ],
+          "geographic_scope": "Pilar de Carlos V · pila de la Explanada",
+          "supports": "Mide la pila conservada en 11,20 × 1,70 m.",
+          "locator": "P. 64, dimensiones de la pila rectangular",
+          "uncertainty": "Los límites exactos en 1550 requieren una planta de época."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1519,
+            1520
+          ],
+          "context_for": {
+            "c1550": "El patio mayor estaba construido antes del corte."
+          },
+          "represented_dates": "Claustro mayor en 1519 y segundo patio en 1520",
+          "place_ids": [
+            "religious.san-jeronimo"
+          ],
+          "geographic_scope": "San Jerónimo · patio del claustro mayor",
+          "supports": "El claustro mayor se terminó en 1519.",
+          "locator": "P. 113, claustro grande y segundo patio",
+          "uncertainty": "La fuente fecha los patios, pero no mide sus galerías."
+        }
+      ]
+    },
+    "source.jimenez-tienza-pilar-2004": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1545
+          ],
+          "represented_dates": "Pilar de mediados del siglo XVI",
+          "place_ids": [
+            "gate.alhambra-justice"
+          ],
+          "geographic_scope": "Puerta de la Justicia · torre de entrada",
+          "supports": "Localiza el encargo de 1545 bajo la Puerta de la Justicia y distingue la restauración posterior.",
+          "locator": "P. 222, emplazamiento del pilar bajo la puerta",
+          "uncertainty": "Los límites exactos en 1550 requieren una planta de época."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1545
+          ],
+          "represented_dates": "Pilar de mediados del siglo XVI",
+          "place_ids": [
+            "water.pilar-carlos-v"
+          ],
+          "geographic_scope": "Pilar de Carlos V · pila de la Explanada",
+          "supports": "Localiza el encargo de 1545 bajo la Puerta de la Justicia y distingue la restauración posterior.",
+          "locator": "P. 222, contrato de 1545 y restauración de 1624",
+          "uncertainty": "Los límites exactos en 1550 requieren una planta de época."
+        }
+      ]
+    },
+    "source.patronato-justice-gate": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1348,
+            1588
+          ],
+          "represented_dates": "Puerta medieval entre la conquista y el retablo de 1588",
+          "place_ids": [
+            "gate.alhambra-justice"
+          ],
+          "geographic_scope": "Puerta de la Justicia · torre de entrada",
+          "supports": "Sitúa el acceso nazarí conservado y distingue sus adiciones cristianas.",
+          "locator": "Torre de 1348, portón y retablo de 1588",
+          "uncertainty": "Los límites exactos en 1550 requieren una planta de época.",
+          "context_for": {
+            "c1550": "La fábrica medieval conservada incorpora la imagen encargada por los Reyes Católicos antes de la instalación del retablo de 1588."
+          }
+        }
+      ]
+    },
+    "source.cenes-pgou-presa-real": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1530
+            ]
+          ],
+          "represented_dates": "Construcción a comienzos del siglo XVI",
+          "place_ids": [
+            "water.acequia-gorda"
+          ],
+          "geographic_scope": "Acequia Gorda · toma de la Presa Real",
+          "supports": "El inventario de Cenes fecha la Presa Real a comienzos del siglo XVI y sitúa el canal en la margen derecha del Genil.",
+          "locator": "§ 2.1, p. 8, Presa Real y primeros 300 m",
+          "uncertainty": "Quedan por precisar la fábrica de las compuertas hacia 1550 y la posición de los repartidores urbanos.",
+          "context_for": {
+            "c1550": "La presa documentada a comienzos del XVI alimentaba el canal regulado a mediados de siglo."
+          }
+        }
+      ]
+    },
+    "source.orihuela-garcia-water-2008": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1600
+            ]
+          ],
+          "represented_dates": "Testimonios del siglo XVI",
+          "place_ids": [
+            "water.acequia-cadi"
+          ],
+          "geographic_scope": "Acequia del Cadí · llegada a San Cecilio",
+          "supports": "Distingue la toma histórica del Genil de la moderna en Aguas Blancas y sitúa el extremo urbano junto a San Cecilio.",
+          "locator": "Pp. 144–145, Genil, Vargas y notas 2–3",
+          "uncertainty": "La posición exacta de la presa y los enlaces aguas abajo siguen abiertos."
+        }
+      ]
+    },
+    "source.agencia-aljibes-2022": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "nasrid",
+            1529
+          ],
+          "represented_dates": "Aljibes medievales, parroquia fundada en 1529",
+          "place_ids": [
+            "water.acequia-aynadamar"
+          ],
+          "geographic_scope": "Acequia de Aynadamar · ramal de San Luis",
+          "supports": "Identifica los dos depósitos de la calle San Luis y el abastecimiento desde Fajalauza.",
+          "locator": "Fichas 20 y 23, aljibes de San Luis y Santa Isabel",
+          "uncertainty": "El eje de la conducción en 1550 es aproximado.",
+          "context_for": {
+            "c1550": "Los depósitos medievales conservados sitúan el ramal de la red regulada en las ordenanzas impresas en 1552."
+          }
+        }
+      ]
+    },
+    "source.agencia-fajalauza": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1517,
+              1568
+            ]
+          ],
+          "represented_dates": "Alfares desde 1517 y puerta documentada en 1568",
+          "place_ids": [
+            "gate.fajalauza"
+          ],
+          "geographic_scope": "Puerta de Fajalauza · acceso de los alfareros",
+          "supports": "Relaciona los talleres extramuros con la puerta y distingue la reforma del siglo XVII.",
+          "locator": "Alfares desde 1517, guerra de 1568–1570 y reformas",
+          "uncertainty": "El giro interior en 1550 queda sin trazar."
+        }
+      ]
+    },
+    "source.irmeis-monaita-2001": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "medieval_granada",
+            [
+              1501,
+              1600
+            ]
+          ],
+          "represented_dates": "Fábrica medieval conservada y testimonio de finales del XVI",
+          "place_ids": [
+            "gate.monaita"
+          ],
+          "geographic_scope": "Puerta Monaita · umbral exterior",
+          "supports": "Describe el arco exterior conservado, mide su luz y recoge el testimonio de Mármol.",
+          "locator": "Pp. 189–190, Mármol, arco exterior y fig. 1",
+          "uncertainty": "El trazado de la subida y la posición de la salida interior hacia 1550 siguen abiertos."
+        }
+      ]
+    },
+    "source.junta-puente-genil-2006": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "medieval_granada",
+            "post_conquest"
+          ],
+          "represented_dates": "Puente medieval conservado durante la Edad Moderna",
+          "place_ids": [
+            "water.genil"
+          ],
+          "geographic_scope": "Río Genil · puente de piedra y confluencia",
+          "supports": "Sitúa el puente medieval de fábrica en la zona de confluencia del Darro y el Genil.",
+          "locator": "Anexo, 2. Puente del Genil, descripción",
+          "uncertainty": "El eje es una reconstrucción. Las márgenes y estribos necesitarían un plano de época."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            [
+              1810,
+              1811
+            ]
+          ],
+          "represented_dates": "Obras fluviales de 1810–1811 y puentes conservados",
+          "place_ids": [
+            "water.genil"
+          ],
+          "geographic_scope": "Tramo urbano entre los puentes Verde y del Genil",
+          "supports": "Identifica los dos pasos históricos y las obras de encauzamiento.",
+          "locator": "Anexo §§ 1–3",
+          "uncertainty": "Los puentes fijan pasos del río y no el detalle de las orillas.",
+          "context_for": {
+            "c1850": "Ambas estructuras anteriores a 1853 se reconocen en el plano de Contreras."
+          }
+        }
+      ]
+    },
+    "source.galera-zacatin-1999": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1549,
+              1550
+            ]
+          ],
+          "represented_dates": "Zacatín del siglo XVI",
+          "place_ids": [
+            "water.darro"
+          ],
+          "geographic_scope": "Río Darro · ribera del Zacatín",
+          "supports": "En 1549 Siloé examinó la margen derecha entre el arco de Plaza Nueva y el puente de la Gallinería.",
+          "locator": "Pp. 68–72, peritaje de 1549 y puentes del Zacatín",
+          "uncertainty": "El eje es una reconstrucción. Las márgenes y estribos necesitarían un plano de época."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1549,
+              1550
+            ]
+          ],
+          "represented_dates": "Zacatín del siglo XVI",
+          "place_ids": [
+            "bridge.carbon"
+          ],
+          "geographic_scope": "Puente del Carbón · paso a la alhóndiga",
+          "supports": "El Puente Nuevo, conocido tras la conquista como puente del Carbón, comunicaba el Zacatín con la alhóndiga de la otra orilla.",
+          "locator": "Pp. 69–70, pasos del Darro junto al Zacatín",
+          "uncertainty": "El eje es una reconstrucción. Las márgenes y estribos necesitarían un plano de época."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1549,
+              1550
+            ]
+          ],
+          "represented_dates": "Ordenanzas y red urbana de mediados del siglo XVI",
+          "place_ids": [
+            "water.acequia-romayla"
+          ],
+          "geographic_scope": "Acequia de Romayla · ramal del Zacatín",
+          "supports": "Sitúa el Zacatín en la margen comercial del Darro a mediados del siglo XVI.",
+          "locator": "Pp. 68–72, tiendas y puentes del Zacatín",
+          "uncertainty": "El eje de la conducción en 1550 es aproximado."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1549,
+              1550
+            ]
+          ],
+          "represented_dates": "1549–1550",
+          "place_ids": [
+            "route.zacatin-axis"
+          ],
+          "geographic_scope": "Zacatín · acceso de los plateros",
+          "supports": "Documenta las tiendas del Zacatín en la margen del Darro.",
+          "locator": "Pp. 68–72, peritaje de 1549 y pleito de 1550",
+          "uncertainty": "El peritaje no mide todo el eje de la calle."
+        }
+      ]
+    },
+    "source.museo-tiros-folleto": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1530,
+              1550
+            ]
+          ],
+          "represented_dates": "Casa de 1530–1535",
+          "place_ids": [
+            "royal.casa-tiros"
+          ],
+          "geographic_scope": "Torre residencial en Pavaneras",
+          "supports": "El museo fecha la casa entre 1530 y 1535.",
+          "locator": "P. 1, cronología y plano del zaguán",
+          "uncertainty": "Queda abierta la extensión de las dependencias interiores en 1550."
+        }
+      ]
+    },
+    "source.museo-castril-folleto": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1530,
+              1550
+            ]
+          ],
+          "represented_dates": "Fachada fechada en 1539",
+          "place_ids": [
+            "royal.casa-castril"
+          ],
+          "geographic_scope": "Frente residencial en la Carrera del Darro",
+          "supports": "La fachada renacentista de 1539 da a la Carrera del Darro.",
+          "locator": "P. 1, introducción, fachada de 1539",
+          "uncertainty": "Queda abierta la extensión de las dependencias interiores en 1550."
+        }
+      ]
+    },
+    "source.agencia-salvador": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1527,
+              1560
+            ]
+          ],
+          "represented_dates": "Uso colegial anterior a la nueva obra de 1565",
+          "place_ids": [
+            "religious.albaicin-great-mosque",
+            "religious.salvador-collegiate"
+          ],
+          "geographic_scope": "Atrio y oratorio del Salvador, Albaicín",
+          "supports": "Fecha la consagración, la fundación colegial y el inicio de la nueva cabecera.",
+          "locator": "Consagración de 1499, bula de 1527 y cabecera de 1565",
+          "uncertainty": "El trazado de las dependencias añadidas antes de 1565 sigue abierto."
+        }
+      ]
+    },
+    "source.lindez-albaicin-plan": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1527,
+              1560
+            ]
+          ],
+          "represented_dates": "Uso colegial anterior a la nueva obra de 1565",
+          "place_ids": [
+            "religious.albaicin-great-mosque",
+            "religious.salvador-collegiate"
+          ],
+          "geographic_scope": "Atrio y oratorio del Salvador, Albaicín",
+          "supports": "La superposición localiza el patio y las naves centrales del oratorio.",
+          "locator": "Pp. 51–53, figs. 4–5",
+          "uncertainty": "El trazado de las dependencias añadidas antes de 1565 sigue abierto."
+        }
+      ]
+    },
+    "source.ugr-palacio-mendoza": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1540,
+              1560
+            ]
+          ],
+          "represented_dates": "Adquisición en 1540",
+          "place_ids": [
+            "quarter.loma"
+          ],
+          "geographic_scope": "Casa de los Mendoza, borde del Campo del Príncipe",
+          "supports": "La compra de una casa preexistente por Juan Hurtado de Mendoza sitúa el frente residencial en este lado del campo.",
+          "locator": "Historia del inmueble, adquisición en 1540 y reformas de 1776–1780.",
+          "uncertainty": "El alzado actual incluye obras posteriores. Los extremos del tramo son orientativos."
+        }
+      ]
+    },
+    "source.lara-axares-2017": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1550
+            ]
+          ],
+          "represented_dates": "Primera mitad del siglo XVI",
+          "place_ids": [
+            "quarter.axares"
+          ],
+          "geographic_scope": "Manzana de Zafra y Gloria junto al Darro",
+          "supports": "La casa de Castril (1539) y la primera fase de Gloria 5 documentan ocupación a distintas cotas de la manzana.",
+          "locator": "P. 11, pp. 56–59, figs. 39–42 y 46, y p. 115.",
+          "uncertainty": "Las calles interiores y las parcelas cambiaron. El límite superior de la zona cartografiada es aproximado."
+        }
+      ]
+    },
+    "source.vilchez-elvira": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Granada en el siglo XI",
+          "place_ids": [
+            "route.elvira-axis"
+          ],
+          "geographic_scope": "Acceso interior de la puerta de Elvira",
+          "supports": "La puerta interior daba a la zanaqat Ilbīra.",
+          "locator": "P. 3, fig. 3.",
+          "uncertainty": "La alineación en el tramo inmediato es inferida."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Granada en el siglo XI",
+          "place_ids": [
+            "quarter.garnata-al-yahud"
+          ],
+          "geographic_scope": "Margen izquierda del Darro y pie del Mauror",
+          "supports": "El autor delimita la Judería en su restitución de la Granada zirí.",
+          "locator": "Fig. 1, plano de 2010.",
+          "uncertainty": "Las excavaciones del Realejo dejan abierta la delimitación del barrio."
+        }
+      ]
+    },
+    "source.bibarrambla-12-excavation": {
+      "status": "audited", "associations": [{
+        "role": "place", "stop_ids": ["c1492"], "historical_basis": ["nasrid"], "represented_dates": "Muralla medieval anterior a los derribos de 1518",
+        "place_ids": ["urban.plaza-bib-rambla"], "geographic_scope": "Flanco occidental entre la puerta y la Pescadería",
+        "supports": "Las excavaciones en la puerta y los números 11 y 12 anclan la alineación del muro.", "locator": "Pp. 1–5, fig. 2, y pp. 30–31, fig. 18.",
+        "uncertainty": "Entre las excavaciones el trazado es una hipótesis. No se conoce toda la linde del espacio abierto."
+      }, {
+        "role": "place", "stop_ids": ["c1550"], "historical_basis": [1518], "context_for": {"c1550":"El acuerdo de 1518 explica el nuevo frente de tiendas que antecede al corte."},
+        "represented_dates": "Derribos y parcelación a partir de 1518", "place_ids": ["urban.plaza-bib-rambla"], "geographic_scope": "Acera de los Miradores y acceso a las carnicerías",
+        "supports": "Documenta la ocupación del adarve y la apertura de un segundo paso.", "locator": "Pp. 16–18, figs. 14–15, y p. 21, acuerdo de 11 de septiembre de 1518.",
+        "uncertainty": "La traza reproducida es posterior a las obras."
+      }]
+    },
+    "source.barrios-bibarrambla-2017": {
+      "status": "audited", "associations": [{
+        "role": "place", "stop_ids": ["c1492"], "historical_basis": ["nasrid"], "represented_dates": "Granada nazarí",
+        "place_ids": ["urban.plaza-bib-rambla"], "geographic_scope": "Explanada entre la muralla y la Alcaicería",
+        "supports": "Identifica los límites occidental y oriental de la plaza medieval.", "locator": "P. 305, creación de la plaza.",
+        "uncertainty": "El texto no mide los lados ni precisa dónde cerraban al norte o al sur."
+      }, {
+        "role": "place", "stop_ids": ["c1550"], "historical_basis": [[1516,1556]], "represented_dates": "Ensanche de 1516–1519, visita de 1526 y Casa de los Miradores de 1556",
+        "place_ids": ["urban.plaza-bib-rambla"], "geographic_scope": "Plaza mayor del siglo XVI",
+        "supports": "Fecha la formación de los frentes comerciales y describe los accesos por las esquinas.", "locator": "Pp. 304–306 y fig. 1.",
+        "uncertainty": "La fig. 1 identifica emplazamientos sobre la cartografía posterior de Dalmau."
+      }]
+    },
+    "source.bibarrambla-osuna-plan": {
+      "status": "audited", "associations": [{
+        "role": "place", "stop_ids": ["c1550"], "historical_basis": [1616], "context_for": {"c1550":"Las obras de 1516–1519 ya habían formado la plaza en 1526. La traza posterior permite aproximar los frentes entre los accesos documentados."},
+        "represented_dates": "Hoja sin fecha, atribuida a 1616", "place_ids": ["urban.plaza-bib-rambla"], "geographic_scope": "Plaza porticada y bocacalles",
+        "supports": "La planta distingue la alineación de las tiendas, el quiebro hacia Pescadería y la entrada del Zacatín.", "locator": "OSUNA,CP.13,D.3, planta central bajo los alzados.",
+        "uncertainty": "El dibujo carece de escala. No fecha la fachada de cada tienda en 1550."
+      }]
+    },
+    "source.patronato-maristan-recorrido-2022": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1843
+          ],
+          "represented_dates": "Derribo parcial de 1843 y posterior casa de vecinos",
+          "place_ids": [
+            "civic.maristan"
+          ],
+          "geographic_scope": "Maristán entre la Portería de la Concepción, el Bañuelo y la Carrera del Darro",
+          "supports": "Distingue las alas norte y oeste derribadas de la fábrica sur ligada a las casas vecinas y describe la reutilización residencial.",
+          "locator": "Historia del derribo de julio–agosto de 1843 y dibujo de Francisco Enríquez y Ferrer.",
+          "uncertainty": "Las obras reutilizaron materiales y alteraron los espacios interiores."
+        }
+      ]
+    },
+    "source.rull-victoria-axares-2006": {
+      "status": "audited",
+      "associations": [{
+        "role": "place", "stop_ids": ["c1100"], "historical_basis": [[1075, 1125]],
+        "represented_dates": "Finales del siglo XI o comienzos del XII, datación propuesta",
+        "place_ids": ["walls.axares-inner"], "geographic_scope": "Extremo sur del sondeo de la Cuesta de la Victoria, junto al Paseo de los Tristes",
+        "supports": "E-007 cruza el sondeo de unos 2,5 m de este a oeste. Su anchura de fábrica es de 1,35 m.",
+        "locator": "Pp. 1686–1687, fig. 1, y 1691–1692, figs. 2–3",
+        "uncertainty": "La planta sitúa el tramo junto a la tapia. Su encaje en la calle es aproximado y su construcción pudo ser posterior a 1100."
+      }]
+    },
     "source.alhambra-history": {
       "status": "audited",
       "associations": [
@@ -326,7 +1501,9 @@
           "stop_ids": [
             "c1850"
           ],
-          "historical_basis": [1858],
+          "historical_basis": [
+            1858
+          ],
           "represented_dates": "1858 y obras posteriores",
           "place_ids": [
             "water.darro"
@@ -335,6 +1512,23 @@
           "supports": "Documenta el embovedado de 1858, la alineación de Reyes Católicos y estructuras apoyadas sobre los muros laterales de la bóveda.",
           "locator": "Resumen y contextualización de la bóveda de 1858",
           "uncertainty": "El sondeo permite localizar la bóveda en esta parcela."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1858
+          ],
+          "represented_dates": "Embovedado de 1858",
+          "place_ids": [
+            "route.zacatin-axis"
+          ],
+          "geographic_scope": "Zacatín · acceso al puente del Carbón",
+          "supports": "La excavación fecha la bóveda en la parcela y permite separar esta reforma de la calle representada en 1853.",
+          "locator": "Reyes Católicos 23, cimentación y bóveda de 1858",
+          "uncertainty": "El sondeo solo fecha la bóveda de esta parcela."
         }
       ]
     },
@@ -405,7 +1599,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["medieval_granada"],
+          "historical_basis": [
+            "medieval_granada"
+          ],
           "represented_dates": "Recinto medieval occidental",
           "place_ids": [
             "walls.medina-lower",
@@ -415,6 +1611,23 @@
           "supports": "Documenta el recorrido general de la cerca de Poniente desde Puerta Elvira por Loarte, Tinajilla, Navarrete, Corazones, Boquerón, San Justo y Pastor, Universidad, Salamanca, Campillo, Santo Domingo y Realejo hasta Torres Bermejas.",
           "locator": "pp. 1830-1831, descripción de la cerca de Poniente",
           "uncertainty": "El recorrido propuesto enlaza observaciones discontinuas."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1548
+          ],
+          "represented_dates": "Ensanche municipal de 1548",
+          "place_ids": [
+            "route.elvira-axis"
+          ],
+          "geographic_scope": "Calle Elvira · eje del ensanche",
+          "supports": "Documenta el ensanche del eje norte-sur y las posteriores alteraciones de alineación.",
+          "locator": "PDF p. 5, reforma de Elvira en noviembre de 1548",
+          "uncertainty": "La anchura y el avance de las obras por manzana en 1550 quedan abiertos."
         }
       ]
     },
@@ -491,7 +1704,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["nasrid"],
+          "historical_basis": [
+            "nasrid"
+          ],
           "represented_dates": "Época nazarí",
           "place_ids": [
             "gate.alhambra-arms",
@@ -501,6 +1716,26 @@
           "supports": "Explica la función de la Puerta de las Armas como conexión principal entre la ciudad y la corte nazarí.",
           "locator": "Camino histórico entre la Alhambra y Granada",
           "uncertainty": "La función histórica está documentada; el itinerario entre puntos admite reconstrucción."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "nasrid"
+          ],
+          "context_for": {
+            "c1550": "La puerta medieval se conservó en época cristiana. La reconstrucción del tramo se contrasta con Vílchez."
+          },
+          "represented_dates": "Puerta medieval heredada en época cristiana",
+          "place_ids": [
+            "gate.alhambra-arms"
+          ],
+          "geographic_scope": "Puerta de las Armas · paso de la torre",
+          "supports": "Describe el paso conservado y su acceso desde Granada.",
+          "locator": "Paso en recodo y accesos de la Alcazaba",
+          "uncertainty": "El itinerario de subida desde Granada hacia 1550 sigue abierto."
         }
       ]
     },
@@ -532,7 +1767,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["medieval_granada"],
+          "historical_basis": [
+            "medieval_granada"
+          ],
           "represented_dates": "Fases medievales islámicas",
           "place_ids": [
             "royal.generalife"
@@ -541,6 +1778,30 @@
           "supports": "El plano de la página 357 clasifica por épocas históricas el palacio, los jardines y las huertas del Generalife, e identifica los ámbitos medievales islámicos.",
           "locator": "p. 357, «Clasificación por épocas históricas. Detalle del Generalife»",
           "uncertainty": "La clasificación del plan director distingue grandes ámbitos, con fases internas pendientes de detalle."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550",
+            "c1800",
+            "c1850"
+          ],
+          "historical_basis": [
+            1492
+          ],
+          "represented_dates": "Ámbitos de origen medieval",
+          "place_ids": [
+            "royal.generalife"
+          ],
+          "geographic_scope": "Núcleo y huertas del Generalife",
+          "supports": "Identifica los sectores históricos utilizados para el contorno común.",
+          "locator": "P. 357, detalle del Generalife",
+          "uncertainty": "Los bordes de las parcelas son aproximados.",
+          "context_for": {
+            "c1550": "Base espacial de comparación con las huertas documentadas en este periodo.",
+            "c1800": "Base espacial de comparación con las huertas documentadas en este periodo.",
+            "c1850": "Base espacial de comparación con las huertas documentadas en este periodo."
+          }
         }
       ]
     },
@@ -615,21 +1876,36 @@
       "associations": [
         {
           "role": "area",
-          "stop_ids": [
-            "c1100",
-            "c1492"
-          ],
+          "stop_ids": ["c1100", "c1492"],
           "historical_basis": ["medieval_granada"],
           "represented_dates": "Cercas medievales de Elvira",
-          "place_ids": [
-            "gate.elvira",
-            "gate.monaita",
-            "route.elvira-axis"
-          ],
+          "place_ids": ["gate.elvira", "gate.monaita", "route.elvira-axis"],
           "geographic_scope": "Extremo occidental del Albaicín y acceso desde la calle Elvira",
           "supports": "Documenta la puerta, su integración en la muralla zirí y sus conexiones con Monaita y la calle Elvira.",
           "locator": "Ficha 22, emplazamiento y relación con el sistema defensivo",
           "uncertainty": "Separar la secuencia del recinto zirí de la fábrica monumental conservada."
+        },
+        {
+          "role": "place",
+          "stop_ids": ["c1550"],
+          "historical_basis": [[1354, 1612]],
+          "represented_dates": "Fases de la puerta entre los siglos XIV y XIX",
+          "place_ids": ["gate.elvira"],
+          "geographic_scope": "Extremo de la calle Elvira",
+          "supports": "Secuencia de las barbacanas, su demolición y el arco exterior conservado.",
+          "locator": "Ficha 22, p. 127.",
+          "uncertainty": "El arco localiza un acceso. No se restituyen las torres ni el patio."
+        },
+        {
+          "role": "place",
+          "stop_ids": ["c1800"],
+          "historical_basis": [[1612, 1808]],
+          "represented_dates": "Fases de la puerta entre los siglos XIV y XIX",
+          "place_ids": ["gate.elvira"],
+          "geographic_scope": "Extremo de la calle Elvira",
+          "supports": "Secuencia de las barbacanas, su demolición y el arco exterior conservado.",
+          "locator": "Ficha 22, p. 127.",
+          "uncertainty": "El arco localiza un acceso. No se restituyen las torres ni el patio."
         }
       ]
     },
@@ -660,15 +1936,10 @@
       "associations": [
         {
           "role": "area",
-          "stop_ids": [
-            "c1492"
-          ],
+          "stop_ids": ["c1492"],
           "historical_basis": ["medieval_granada"],
           "represented_dates": "Puerta medieval de la medina",
-          "place_ids": [
-            "gate.bib-rambla",
-            "walls.medina-lower"
-          ],
+          "place_ids": ["gate.bib-rambla", "walls.medina-lower"],
           "geographic_scope": "Cruce de Arco de las Orejas con Salamanca",
           "supports": "La puerta marcaba el acceso por el flanco de Bibarrambla.",
           "locator": "Descripción histórica y emplazamiento",
@@ -676,14 +1947,21 @@
         },
         {
           "role": "place",
-          "stop_ids": [
-            "c1900"
-          ],
+          "stop_ids": ["c1550", "c1800", "c1850"],
+          "historical_basis": [[1492, 1873]],
+          "represented_dates": "Desde la puerta medieval hasta el inicio del derribo en 1873",
+          "place_ids": ["gate.bib-rambla"],
+          "geographic_scope": "Emplazamiento original en Arco de las Orejas y Salamanca",
+          "supports": "El emplazamiento y la secuencia del derribo documentan la puerta en su solar original hacia 1550, 1800 y 1850.",
+          "locator": "Apartado «La Puerta de Bibarrambla», emplazamiento, excavación y derribo",
+          "uncertainty": "El punto representa el cruce. Las dimensiones del paso y sus transformaciones requieren evidencia de cada corte."
+        },
+        {
+          "role": "place",
+          "stop_ids": ["c1900"],
           "historical_basis": [[1801, 1900]],
           "represented_dates": "Demolición decimonónica y posterior traslado",
-          "place_ids": [
-            "gate.bib-rambla"
-          ],
+          "place_ids": ["gate.bib-rambla"],
           "geographic_scope": "Emplazamiento original y bosque de la Alhambra",
           "supports": "La puerta desapareció de su calle y fue reconstruida en el bosque.",
           "locator": "Descripción de la demolición y reconstrucción",
@@ -869,7 +2147,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["nasrid"],
+          "historical_basis": [
+            "nasrid"
+          ],
           "represented_dates": "Etapa nazarí",
           "place_ids": [
             "commerce.corral-carbon"
@@ -884,8 +2164,12 @@
           "stop_ids": [
             "c1550"
           ],
-          "historical_basis": [1531],
-          "context_for": {"c1550": "La venta de 1531 documenta el cambio de uso previo del antiguo funduq."},
+          "historical_basis": [
+            1531
+          ],
+          "context_for": {
+            "c1550": "La venta de 1531 documenta el cambio de uso previo del antiguo funduq."
+          },
           "represented_dates": "Tras la conquista; venta en 1531",
           "place_ids": [
             "commerce.corral-carbon"
@@ -894,6 +2178,26 @@
           "supports": "La venta y la posterior adaptación como corral de comedias documentan el cambio de función.",
           "locator": "Transformaciones tras la conquista y subasta de 1531",
           "uncertainty": "La secuencia de usos posteriores precisa fechas propias por estancia."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1560
+            ]
+          ],
+          "represented_dates": "Primera mitad del siglo XVI y obras de mediados de siglo",
+          "place_ids": [
+            "urban.lower-medina"
+          ],
+          "geographic_scope": "Ciudad baja · catedral y San Matías",
+          "supports": "La venta de 1531 documenta la alhóndiga junto al Darro.",
+          "locator": "Venta de 1531 y patio de la alhóndiga",
+          "uncertainty": "Los edificios sitúan el sector. Su perímetro es aproximado."
         }
       ]
     },
@@ -940,6 +2244,20 @@
         }
       ]
     },
+    "source.granada-pgom-muralla-ziri": {
+      "status": "audited",
+      "associations": [{
+        "role": "area",
+        "stop_ids": ["c1100"],
+        "historical_basis": ["zirid"],
+        "represented_dates": "Fortificación zirí, reinado de Abd Allah (siglo XI)",
+        "place_ids": ["walls.alcazaba-qadima-inner", "gate.monaita"],
+        "geographic_scope": "Lienzo de Monaita a Las Pesas en el Albaicín",
+        "supports": "Identifica los extremos del lienzo y atribuye torres del recorrido al último rey zirí.",
+        "locator": "Memoria de ordenación, ficha 53, p. 149",
+        "uncertainty": "La ficha distingue fases constructivas. La fábrica conservada incorpora reformas posteriores."
+      }]
+    },
     "source.granada-pgom-urban-history": {
       "status": "audited",
       "associations": [
@@ -949,7 +2267,9 @@
             "c1100",
             "c1492"
           ],
-          "historical_basis": ["medieval_granada"],
+          "historical_basis": [
+            "medieval_granada"
+          ],
           "represented_dates": "Formación medieval de Granada",
           "place_ids": [
             "quarter.alcazaba-qadima",
@@ -960,6 +2280,27 @@
           "supports": "Sintetiza la formación de Granada desde los núcleos de Iliberri y Garnata al-Yahud, las alcazabas Qadima y Yadida, la medina y los arrabales, e incluye cartografía histórica de referencia.",
           "locator": "Memoria de información, pp. 126-127 y plano de crecimiento urbano",
           "uncertainty": "Los esquemas de crecimiento urbano expresan fases amplias, con bordes aproximados."
+        },
+        {
+          "role": "context",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1925,
+            1928
+          ],
+          "represented_dates": "1925 y 1928",
+          "place_ids": [
+            "land.huertas-san-anton"
+          ],
+          "geographic_scope": "Huertas al oeste de San Antón",
+          "supports": "Fecha el proyecto, la ocupación y el eje principal del futuro barrio.",
+          "locator": "Memoria, lámina «Barrio de Fígares», San Antón–Alhamar",
+          "uncertainty": "La envolvente representa una parte del espacio agrícola.",
+          "context_for": {
+            "c1850": "Fecha la urbanización posterior para distinguirla de las huertas representadas en 1853."
+          }
         }
       ]
     },
@@ -992,7 +2333,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["medieval_granada"],
+          "historical_basis": [
+            "medieval_granada"
+          ],
           "represented_dates": "Memoria del poblamiento medieval del Realejo",
           "place_ids": [
             "quarter.garnata-al-yahud",
@@ -1002,6 +2345,23 @@
           "supports": "Relaciona el Realejo con la antigua Garnata al-Yahud y describe el Mauror, la Antequeruela y Campo del Príncipe como ámbitos históricos del sector.",
           "locator": "Plano del Realejo, itinerario de Garnata al-Yahud",
           "uncertainty": "La identificación tradicional cubre un sector amplio. La extensión de la judería es discutida."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Granada en el siglo XI",
+          "place_ids": [
+            "quarter.garnata-al-yahud"
+          ],
+          "geographic_scope": "Realejo",
+          "supports": "La guía propone una zona entre Puerta Real, Torres Bermejas y Fortuny con centro en Padre Suárez.",
+          "locator": "La antigua judería, la primera época.",
+          "uncertainty": "La propuesta difiere del recinto dibujado por Vílchez."
         }
       ]
     },
@@ -1033,7 +2393,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["medieval_granada"],
+          "historical_basis": [
+            "medieval_granada"
+          ],
           "represented_dates": "Granada medieval, necrópolis de los Alfareros",
           "place_ids": [
             "burial.fajjarin-assal",
@@ -1043,6 +2405,26 @@
           "supports": "Documenta la maqbara de Bab al-Fajjarin y reúne referencias espaciales para los Alfareros, la Loma, la Antequeruela, Campo del Príncipe, San Cecilio y la cerca meridional.",
           "locator": "Descripción del sector y excavación de la maqbara de Bab al-Fajjarin",
           "uncertainty": "La superficie excavada proporciona un control local del área funeraria."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1500
+          ],
+          "represented_dates": "Clausura hacia 1500",
+          "place_ids": [
+            "burial.fajjarin-assal"
+          ],
+          "geographic_scope": "Cementerio de al-Assal en el Realejo",
+          "supports": "El informe recoge la clausura del cementerio y la conversión del osario en ejido. En Belén 3 se excavaron trece sepulturas.",
+          "locator": "PDF pp. 5–6, Campo del Príncipe y trece sepulturas excavadas en la UE 48",
+          "uncertainty": "La secuencia del solar no fecha el perímetro de la ocupación hacia 1550.",
+          "context_for": {
+            "c1550": "La clausura anterior a 1540 explica el cese del uso funerario en la ventana 1540–1560."
+          }
         }
       ]
     },
@@ -1053,7 +2435,9 @@
           "role": "place",
           "stop_ids": [],
           "represented_dates": "Antequeruela histórica, sin fecha precisa para el callejero descrito",
-          "follow_up": {"date": "Fechar las calles Alta y Baja descritas en la memoria."},
+          "follow_up": {
+            "date": "Fechar las calles Alta y Baja descritas en la memoria."
+          },
           "place_ids": [
             "quarter.antequeruela"
           ],
@@ -1061,6 +2445,23 @@
           "supports": "Distingue Antequeruela Alta y Baja y localiza la Baja desde el Carril de San Cecilio hasta Los Mártires; indica que la Alta se accede desde la Baja y carece de salida.",
           "locator": "Contextualización histórica, descripción de Antequeruela Alta y Baja",
           "uncertainty": "La descripción de Alta y Baja orienta el emplazamiento; la antigüedad de cada calle queda abierta."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Granada en el siglo XI",
+          "place_ids": [
+            "quarter.garnata-al-yahud"
+          ],
+          "geographic_scope": "Honda del Realejo, junto a Fortuny",
+          "supports": "Tapia sitúa el debate sobre Garnata al-Yahud en el Realejo y señala que se desconoce su localización exacta.",
+          "locator": "Contextualización histórica, PDF p. 3.",
+          "uncertainty": "La contextualización del sondeo no identifica un límite ni la filiación de los residentes."
         }
       ]
     },
@@ -1111,7 +2512,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["medieval_granada"],
+          "historical_basis": [
+            "medieval_granada"
+          ],
           "represented_dates": "Arrabales medievales y su incorporación a la ciudad",
           "place_ids": [
             "burial.fajjarin-assal",
@@ -1122,6 +2525,27 @@
           "supports": "Explica la formación contigua de al-Fajjarin y al-Nayd, su incorporación a la ciudad, las puertas de Alfareros, Pescado, Molinos y Mawrur, las huertas meridionales y las maqbaras al-Assal y Bab al-Fajjarin.",
           "locator": "Contexto histórico, pp. 4–6, áreas cementeriales del Realejo",
           "uncertainty": "Fronteras barriales y extensión funeraria sólo son aproximables."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1501,
+            1513
+          ],
+          "represented_dates": "Prohibición de 1501 y acuerdo concejil de 1513",
+          "place_ids": [
+            "burial.fajjarin-assal"
+          ],
+          "geographic_scope": "Cementerio de al-Assal en el Realejo",
+          "supports": "El informe recoge el acuerdo de poblar el antiguo cementerio.",
+          "locator": "PDF p. 7, contexto histórico del cementerio de al-Assal y acuerdo de 1513",
+          "uncertainty": "El acuerdo se refiere al cementerio en conjunto y no delimita parcelas.",
+          "context_for": {
+            "c1550": "La clausura anterior a 1540 explica el cese del uso funerario en la ventana 1540–1560."
+          }
         }
       ]
     },
@@ -1187,6 +2611,26 @@
           "supports": "Sitúa el borde meridional de La Loma y resume la cerca desde Cuarto Real y el Convento de los Ángeles hasta Vistillas y la Puerta de los Molinos.",
           "locator": "Resumen y contexto histórico-arqueológico",
           "uncertainty": "La relación topográfica entre hitos admite variantes de trazado."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1833
+          ],
+          "represented_dates": "Restos de la puerta hasta el derribo definitivo en 1833",
+          "place_ids": [
+            "gate.molinos"
+          ],
+          "geographic_scope": "Cruce de las Vistillas y la Cuesta Escoriaza",
+          "supports": "Localiza la puerta entre ambas cuestas y distingue la pérdida anterior de parte de su fábrica del derribo definitivo.",
+          "locator": "P. 4, contexto histórico-arqueológico general, notas 1–2.",
+          "uncertainty": "Es un antecedente histórico del informe. El solar excavado en Hoteles de Belén no es el vano.",
+          "context_for": {
+            "c1800": "El derribo posterior y la pervivencia descrita hasta el siglo XIX identifican el acceso al término de las Vistillas en el plano de 1796."
+          }
         }
       ]
     },
@@ -1241,24 +2685,29 @@
           "stop_ids": [
             "c1100"
           ],
-          "historical_basis": ["zirid"],
+          "historical_basis": [
+            "zirid"
+          ],
           "represented_dates": "Ciudad zirí y primeras redes de agua",
           "place_ids": [
             "water.darro",
             "water.acequia-aynadamar",
-            "bridge.cadi"
+            "bridge.cadi",
+            "walls.alcazaba-qadima-inner"
           ],
-          "geographic_scope": "Corachas del Darro y abastecimiento temprano de la ciudad",
-          "supports": "La secuencia cartográfica relaciona defensas fluviales y abastecimiento de la medina.",
-          "locator": "Mapa 4, etapa zirí; mapa 5, p. 138, síntesis de los siglos XI–XIII",
-          "uncertainty": "Las corachas y los itinerarios se representan a escala esquemática."
+          "geographic_scope": "Alcazaba Qadima, corachas del Darro y llegada del agua de Alfacar",
+          "supports": "El mapa zirí dibuja el canal hasta su primera bifurcación, las defensas fluviales y la cerca de la alcazaba. El mapa 5 permite situar el lienzo norte entre las puertas.",
+          "locator": "Mapa 4, p. 135, y pp. 136–137 para la etapa zirí. Mapa 5, p. 138, para el ajuste espacial.",
+          "uncertainty": "Son reconstrucciones a escala urbana. El mapa 5 abarca los siglos XI–XIII. La fecha del lienzo publicado procede de la ficha municipal 53."
         },
         {
           "role": "area",
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["nasrid"],
+          "historical_basis": [
+            "nasrid"
+          ],
           "represented_dates": "Período nazarí; redes anteriores heredadas",
           "place_ids": [
             "water.acequia-axares",
@@ -1271,6 +2720,66 @@
           "supports": "El artículo relaciona derivaciones del Darro y Genil con la formación de barrios y el sistema palatino.",
           "locator": "Mapas 4–6, figuras de captación y distribución, discusión de ramales",
           "uncertainty": "Las rutas sintetizadas necesitan controles locales para fijar geometrías; el mapa 5 representa siglos anteriores."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Granada en el siglo XI",
+          "place_ids": [
+            "quarter.alcazaba-qadima",
+            "quarter.axares",
+            "urban.lower-medina",
+            "water.darro",
+            "water.genil",
+            "water.acequia-gorda",
+            "water.acequia-arabuleila"
+          ],
+          "geographic_scope": "Alcazaba, Axares, medina y cuenca del Genil",
+          "supports": "El mapa 4 distingue los recintos, los dos ríos y los ramales de riego representados.",
+          "locator": "Mapa 4, p. 135, cuadrícula y leyenda de la etapa zirí.",
+          "uncertainty": "Restitución a escala de ciudad. El ajuste no acredita límites parcelarios ni la anchura de las conducciones."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            "zirid"
+          ],
+          "represented_dates": "Granada en el siglo XI",
+          "place_ids": [
+            "quarter.garnata-al-yahud"
+          ],
+          "geographic_scope": "Vertiente meridional del Mauror",
+          "supports": "Los autores sitúan el asentamiento al pie de la ladera.",
+          "locator": "Pp. 130–131, mapa 2.",
+          "uncertainty": "El mapa topográfico sitúa el relieve y los ríos a escala de ciudad."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            [
+              1075,
+              1100
+            ]
+          ],
+          "represented_dates": "Finales del siglo XI",
+          "place_ids": [
+            "water.acequia-axares"
+          ],
+          "geographic_scope": "Acequia de Axares · ladera del Darro",
+          "supports": "Martín Martín y su equipo sitúan la construcción de la acequia a finales del siglo XI.",
+          "locator": "Mapa 4, p. 135; cronología y mapa 5, p. 137",
+          "uncertainty": "El plano reconstruye el recorrido a escala urbana."
         }
       ]
     },
@@ -1398,8 +2907,8 @@
           ],
           "geographic_scope": "Carmen del Negro y recinto oriental",
           "supports": "Discute el recinto de Axares, sus accesos y los arrabales orientales cuya identificación o delimitación sigue abierta.",
-          "locator": "Contexto urbano medieval",
-          "uncertainty": "La identificación de varios accesos y la extensión exacta del recinto siguen abiertas."
+          "locator": "P. 1472, contexto urbano del recinto y restos de las Chirimías y la calle Candil",
+          "uncertainty": "El Carmen del Negro queda a extramuros. Los restos citados en otros solares no fijan por sí solos el recorrido intermedio ni su fecha."
         }
       ]
     },
@@ -1412,7 +2921,12 @@
             "c1492",
             "c1550"
           ],
-          "historical_basis": [[1101, 1600]],
+          "historical_basis": [
+            [
+              1101,
+              1600
+            ]
+          ],
           "represented_dates": "Siglos XII–XVI",
           "place_ids": [
             "quarter.alfajjarin",
@@ -1422,6 +2936,26 @@
           "supports": "Localiza la producción alfarera, estudia sus fases y revisa la situación del arrabal y su cerca occidental.",
           "locator": "pp. 663–679, figuras 1, 5 y 6",
           "uncertainty": "El contacto con al-Nayd carece de un límite arqueológico continuo."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1600
+            ]
+          ],
+          "represented_dates": "Actividad alfarera durante el siglo XVI",
+          "place_ids": [
+            "quarter.alfajjarin"
+          ],
+          "geographic_scope": "Jarrería 5–9 y Salvador 6, Realejo",
+          "supports": "Se documentan dos hornos en Jarrería y uno en Salvador. Sus fases de producción alcanzan el siglo XVI.",
+          "locator": "Pp. 676–677, 680–681 y 684, inventario de solares y síntesis.",
+          "uncertainty": "Los solares actuales aproximan la localización. Se desconoce la extensión industrial entre ellos."
         }
       ]
     },
@@ -1474,7 +3008,10 @@
             "c1492",
             "c1550"
           ],
-          "historical_basis": ["medieval_granada", "post_conquest"],
+          "historical_basis": [
+            "medieval_granada",
+            "post_conquest"
+          ],
           "represented_dates": "Transición del Medievo a la Edad Moderna",
           "place_ids": [
             "urban.lower-medina",
@@ -1484,6 +3021,73 @@
           "supports": "Síntesis de la transformación urbana, religiosa y social entre la medina islámica y la ciudad cristiana, con atención al ciclo 1492–1550.",
           "locator": "Arqueología y Territorio 14, artículo «La transformación urbana en Granada del Medievo a la Modernidad»",
           "uncertainty": "Síntesis urbana; una transformación parcelaria exige un documento local."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1560
+            ]
+          ],
+          "represented_dates": "Primera mitad del siglo XVI y obras de mediados de siglo",
+          "place_ids": [
+            "urban.albaicin"
+          ],
+          "geographic_scope": "Albaicín · ladera de las parroquias",
+          "supports": "Localiza San Miguel Bajo y San Juan de los Reyes y distingue las fases de San Miguel.",
+          "locator": "Figs. 8–12, San Miguel Bajo y San Juan de los Reyes",
+          "uncertainty": "Los edificios sitúan el sector. Su perímetro es aproximado."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1560
+            ]
+          ],
+          "represented_dates": "Primera mitad del siglo XVI y obras de mediados de siglo",
+          "place_ids": [
+            "urban.lower-medina"
+          ],
+          "geographic_scope": "Ciudad baja · catedral y San Matías",
+          "supports": "Relaciona la catedral con el antiguo centro de la medina y describe el núcleo San Matías–Pavaneras.",
+          "locator": "Fig. 6 y fig. 17, San Matías, Pavaneras y conclusiones",
+          "uncertainty": "Los edificios sitúan el sector. Su perímetro es aproximado."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1528,
+              1539
+            ],
+            [
+              1551,
+              1556
+            ]
+          ],
+          "context_for": {
+            "c1550": "Las campañas delimitan la parte ya construida en 1550."
+          },
+          "represented_dates": "Campañas de 1528–1539 y 1551–1556",
+          "place_ids": [
+            "religious.san-miguel-bajo"
+          ],
+          "geographic_scope": "San Miguel Bajo · cabecera y primeros tramos",
+          "supports": "La primera campaña levantó la capilla mayor y los dos tramos contiguos entre 1528 y 1539.",
+          "locator": "San Miguel Bajo, figs. 8–9, dos campañas",
+          "uncertainty": "Falta precisar la línea de separación de las campañas."
         }
       ]
     },
@@ -1781,7 +3385,10 @@
             "c1492",
             "c1550"
           ],
-          "historical_basis": ["medieval_granada", "post_conquest"],
+          "historical_basis": [
+            "medieval_granada",
+            "post_conquest"
+          ],
           "represented_dates": "Mezquita precedente; iglesia desde 1525",
           "place_ids": [
             "religious.san-jose"
@@ -1790,6 +3397,26 @@
           "supports": "Fecha en 1525 la iglesia construida sobre la mezquita al-Murabitin.",
           "locator": "Cronología y solar",
           "uncertainty": "La fachada neoclásica visible es posterior a la primera iglesia."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1501,
+              1560
+            ]
+          ],
+          "represented_dates": "Primera mitad del siglo XVI y obras de mediados de siglo",
+          "place_ids": [
+            "urban.albaicin"
+          ],
+          "geographic_scope": "Albaicín · ladera de las parroquias",
+          "supports": "Localiza la iglesia de 1525.",
+          "locator": "Ficha de San José, obra de 1525",
+          "uncertainty": "Los edificios sitúan el sector. Su perímetro es aproximado."
         }
       ]
     },
@@ -1844,8 +3471,8 @@
             "c1550"
           ],
           "historical_basis": [1501],
-          "context_for": {"c1550": "La ampliación desde 1501 antecede al uso ceremonial documentado de la plaza."},
-          "represented_dates": "Ampliación y festividad del Corpus desde 1501",
+          "context_for": {"c1550": "El Corpus se celebraba desde 1501. Las obras de 1516–1519 se documentan en el estudio de Barrios Rozúa."},
+          "represented_dates": "Corpus desde 1501 y ampliación castellana",
           "place_ids": [
             "urban.plaza-bib-rambla"
           ],
@@ -2004,7 +3631,10 @@
             "c1550",
             "c1600"
           ],
-          "historical_basis": ["medieval_granada", "post_conquest"],
+          "historical_basis": [
+            "medieval_granada",
+            "post_conquest"
+          ],
           "represented_dates": "Mezquita mayor y edificio convertido hasta comienzos del XVIII",
           "place_ids": [
             "religious.medina-great-mosque"
@@ -2013,6 +3643,23 @@
           "supports": "Reconstruye la planta de la mezquita mediante textos y representaciones hasta el plano de 1705, confirmando la pervivencia del edificio convertido hasta su derribo para el Sagrario barroco.",
           "locator": "Resumen y plano de 1705",
           "uncertainty": "El plano de 1705 es una fuente tardía para reconstruir el edificio precedente."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1100"
+          ],
+          "historical_basis": [
+            1055
+          ],
+          "represented_dates": "Minbar terminado en junio de 1055",
+          "place_ids": [
+            "religious.medina-great-mosque"
+          ],
+          "geographic_scope": "Solar del Sagrario, medina de Granada",
+          "supports": "Ibn al-Zubayr fecha en junio de 1055 la terminación del minbar bajo la dirección del cadí Ibn Tawba.",
+          "locator": "Pp. 40–41, minbar y ampliación; pp. 60–61, figs. 1–2, emplazamiento",
+          "uncertainty": "La ampliación de 1122–1123 y las plantas posteriores impiden trasladar al siglo XI el perímetro tardío."
         }
       ]
     },
@@ -2031,7 +3678,7 @@
           ],
           "geographic_scope": "Universidad y Colegio Real de Santa Cruz de la Fe (actual Curia)",
           "supports": "Estudia el emplazamiento, la construcción y las intervenciones de Diego de Siloé en la primera sede universitaria, actual Curia eclesiástica.",
-          "locator": "Fundación, emplazamiento y fábrica",
+          "locator": "Pp. 118–120, trazas, pavimento y corredores del patio",
           "uncertainty": "La atribución arquitectónica a Siloé se trata como cuestión de investigación."
         }
       ]
@@ -2075,6 +3722,23 @@
           "supports": "Estudia arqueológicamente la conversión del Maristán en ceca desde 1497 y su uso fabril hasta 1685.",
           "locator": "Resumen y estudio de la adaptación fabril, pp. 139–155",
           "uncertainty": "El uso industrial evoluciona dentro de la fábrica heredada del hospital."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1843
+          ],
+          "represented_dates": "Reforma posterior al derribo de 1843",
+          "place_ids": [
+            "civic.maristan"
+          ],
+          "geographic_scope": "Linde con la calle Bañuelo y pórticos del antiguo hospital",
+          "supports": "Documenta el retranqueo de la fachada oeste, la división del solar y los nuevos cuerpos en las esquinas meridionales del patio.",
+          "locator": "P. 153, párrafo sobre las huellas arqueológicas de la demolición y reconstrucción.",
+          "uncertainty": "Los añadidos impiden trasladar al siglo XIX la planta completa de la ceca."
         }
       ]
     },
@@ -2185,7 +3849,14 @@
           "stop_ids": [
             "c1550"
           ],
-          "historical_basis": [[1501, 1550], 1538, 1552],
+          "historical_basis": [
+            [
+              1501,
+              1550
+            ],
+            1538,
+            1552
+          ],
           "represented_dates": "Primera mitad del XVI, ordenanzas confirmadas en 1538 y publicadas en 1552",
           "place_ids": [
             "water.darro",
@@ -2197,6 +3868,42 @@
           "supports": "Analiza las Ordenanzas de las Aguas confirmadas en 1538 y publicadas en 1552, documentando el funcionamiento, reparto, mantenimiento y administración de Aynadamar, las acequias del Darro y el sistema del Genil/Gorda en la primera mitad del siglo XVI.",
           "locator": "Apartados 2.1 y 3, acequias del Darro y desagüe",
           "uncertainty": "La regulación prueba usos y reparto. Cada segmento espacial requiere cotejo cartográfico."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1538,
+            1552
+          ],
+          "represented_dates": "Ordenanzas y red urbana de mediados del siglo XVI",
+          "place_ids": [
+            "water.acequia-aynadamar"
+          ],
+          "geographic_scope": "Acequia de Aynadamar · ramal de San Luis",
+          "supports": "Las ordenanzas regulaban el suministro de Aynadamar al Albaicín.",
+          "locator": "§ 2.2, reparto de Aynadamar, fol. 270v",
+          "uncertainty": "El eje de la conducción en 1550 es aproximado."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1538,
+            1552
+          ],
+          "represented_dates": "Ordenanzas y red urbana de mediados del siglo XVI",
+          "place_ids": [
+            "water.acequia-romayla"
+          ],
+          "geographic_scope": "Acequia de Romayla · ramal del Zacatín",
+          "supports": "Las ordenanzas sitúan en el Zacatín el ramal que abastecía las Casas del Arzobispo y el aljibe de Bib-Rambla.",
+          "locator": "§ 2.1, ramales de Romayla, notas 29–30",
+          "uncertainty": "El eje de la conducción en 1550 es aproximado."
         }
       ]
     },
@@ -2229,7 +3936,9 @@
           "stop_ids": [
             "c1492"
           ],
-          "historical_basis": ["nasrid"],
+          "historical_basis": [
+            "nasrid"
+          ],
           "represented_dates": "Puerta de la cerca nazarí",
           "place_ids": [
             "gate.fajalauza"
@@ -2238,6 +3947,24 @@
           "supports": "Localiza la puerta conservada entre Albaicín y Haza Grande, describe su pasadizo y la relaciona con el antiguo barrio extramuros de los alfareros y el camino de Guadix.",
           "locator": "Descripción institucional de la puerta",
           "uncertainty": "La localización actual y la fábrica conservada precisan una secuencia por fases para 1550."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "medieval_granada",
+            "post_conquest"
+          ],
+          "represented_dates": "Puerta medieval conservada en época cristiana",
+          "place_ids": [
+            "gate.fajalauza"
+          ],
+          "geographic_scope": "Puerta de Fajalauza · acceso de los alfareros",
+          "supports": "Describe la hipótesis del acceso en recodo y el pasadizo actual.",
+          "locator": "Descripción del posible recodo",
+          "uncertainty": "El giro interior en 1550 queda sin trazar."
         }
       ]
     },
@@ -2368,8 +4095,13 @@
             "c1492",
             "c1550"
           ],
-          "historical_basis": ["nasrid", 1526],
-          "context_for": {"c1550": "El testimonio de 1526 sitúa la transformación del acceso antes del corte."},
+          "historical_basis": [
+            "nasrid",
+            1526
+          ],
+          "context_for": {
+            "c1550": "El testimonio de 1526 sitúa la transformación del acceso antes del corte."
+          },
           "represented_dates": "Finales del XV y comienzos del XVI, testimonio de 1526",
           "place_ids": [
             "gate.alhambra-arrabal"
@@ -2378,6 +4110,46 @@
           "supports": "Analiza la puerta y su recinto, documentación de finales del XV y comienzos del XVI y el testimonio de Navagero de 1526, permitiendo separar la puerta nazarí del baluarte y Puerta de Hierro cristianos.",
           "locator": "pp. 139-158, documentación moderna temprana",
           "uncertainty": "El recinto cristiano y el acceso nazarí presentan configuraciones diferentes."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            [
+              1492,
+              1495
+            ]
+          ],
+          "context_for": {
+            "c1550": "El baluarte levantado tras la conquista ya formaba parte de la defensa exterior del recinto."
+          },
+          "represented_dates": "1492–1495, obras del baluarte de la puerta Falsa",
+          "place_ids": [
+            "royal.alhambra"
+          ],
+          "geographic_scope": "Borde del recinto de la Alhambra en la Torre de los Picos",
+          "supports": "Las cuentas de obras fechan el baluarte de artillería y las caballerizas exteriores junto a la puerta.",
+          "locator": "Pp. 151–152, il. 12 y cuentas de las obras",
+          "uncertainty": "Este estudio de un acceso sólo fija una parte de la defensa exterior."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "post_conquest"
+          ],
+          "represented_dates": "Primer periodo cristiano, hasta mediados del siglo XVI",
+          "place_ids": [
+            "gate.alhambra-arrabal"
+          ],
+          "geographic_scope": "Puerta del Arrabal · umbral interior",
+          "supports": "Hacia 1550 el paso daba a un recinto protegido por el baluarte construido en 1492–1495.",
+          "locator": "Pp. 144–147 y 151–154, fig. 12, puerta y baluarte",
+          "uncertainty": "El registro del umbral depende del ajuste del plano."
         }
       ]
     },
@@ -2471,10 +4243,10 @@
           "place_ids": [
             "walls.medina-lower"
           ],
-          "geographic_scope": "Torre excavada en Laurel Alta del Boquerón 8",
-          "supports": "Identificación de una torre anterior reaprovechada en una defensa posterior.",
-          "locator": "TÁBULA 36835, resumen de la excavación",
-          "uncertainty": "La cronología del cuerpo de mampostería depende de los rellenos cerámicos."
+          "geographic_scope": "Muro y torreón en Laurel Alta del Boquerón 8, solar 01 de la manzana 68521",
+          "supports": "La planta final y la fase I identifican el muro de cantos E-76 con orientación norte-sur y el torreón E-38 anterior a la reforma de tapial.",
+          "locator": "P. 2, fig. 1, p. 21, fig. 23, y pp. 25–27, fase I y grupo G-1",
+          "uncertainty": "La atribución al siglo XI se apoya en los rellenos cerámicos. El tramo representable queda dentro del solar."
         },
         {
           "role": "place",
@@ -3247,13 +5019,292 @@
           "stop_ids": [
             "c1850"
           ],
-          "historical_basis": [1853],
+          "historical_basis": [
+            1853
+          ],
           "represented_dates": "1853",
           "place_ids": [],
           "geographic_scope": "Ciudad de Granada",
           "supports": "Manzanas y calles en el plano topográfico de la ciudad.",
           "locator": "AMGR, Cartografía, registro 9, signatura 00.000.03, plano de José Contreras",
           "uncertainty": "La identificación de un edificio individual requiere localizarlo en la lámina."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Levantamiento de 1853",
+          "place_ids": [
+            "urban.plaza-bib-rambla",
+            "commerce.alcaiceria",
+            "water.darro"
+          ],
+          "geographic_scope": "Bib-Rambla, Alcaicería y Darro hasta el Carmen",
+          "supports": "Se distinguen los frentes de la plaza, las manzanas del mercado y el cauce abierto entre los cruces.",
+          "locator": "AMGR 00.000.03. Reproducción del IGN, Planimetría urbana de Granada, fig. 12.",
+          "uncertainty": "La escala de la reproducción permite generalizar manzanas y tramos de agua. Quedan abiertos los límites de tiendas y las anchuras de los pasos."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "royal.alhambra",
+            "royal.palace-charles-v"
+          ],
+          "geographic_scope": "La Sabika",
+          "supports": "El plano distingue el perímetro real y el bloque del palacio imperial.",
+          "locator": "Sector de la Alhambra, bloque del palacio de Carlos V y recinto.",
+          "uncertainty": "Ajuste local en el patio. Torres, brechas y frentes quedan generalizados."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "bridge.carbon"
+          ],
+          "geographic_scope": "Darro junto al Zacatín",
+          "supports": "Se identifica el cruce en la interrupción del cauce abierto.",
+          "locator": "Sector del puente del Carbón junto al Zacatín.",
+          "uncertainty": "El punto indica el centro aproximado del paso."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "religious.cathedral-granada"
+          ],
+          "geographic_scope": "Cabecera catedralicia",
+          "supports": "El centro de la planta radial identifica un punto reproducible de la catedral.",
+          "locator": "Cabecera contigua a la Capilla Real.",
+          "uncertainty": "El punto corresponde a la cabecera, no a la planta del conjunto."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "water.genil"
+          ],
+          "geographic_scope": "Cauce del Genil junto a la confluencia con el Darro",
+          "supports": "En el plano se distinguen ambas orillas alrededor de la confluencia.",
+          "locator": "Plano de 1853, cauce del Genil junto a la confluencia con el Darro",
+          "uncertainty": "El eje generaliza la posición del agua. El ajuste urbano pierde precisión en la periferia."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Manzana del Maristán en 1853",
+          "place_ids": [
+            "civic.maristan"
+          ],
+          "geographic_scope": "Manzanas de la margen derecha del Darro junto a la Concepción",
+          "supports": "Permite situar el entorno urbano del inmueble reformado.",
+          "locator": "AMGR 00.000.03, sector de la Concepción junto al Darro, reproducción del IGN, fig. 12.",
+          "uncertainty": "El plano de ciudad no delimita las crujías. El ala conservada se identifica mediante la documentación del derribo y la fábrica del solar."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "route.darro-axis"
+          ],
+          "geographic_scope": "Carrera del Darro · acceso desde Plaza Nueva",
+          "supports": "Contreras dibuja la salida de Plaza Nueva aguas arriba por la margen derecha del Darro.",
+          "locator": "Plano de 1853, salida de Plaza Nueva hacia Santa Ana",
+          "uncertainty": "La escala de la hoja no permite medir la anchura de la calle."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "route.zacatin-axis"
+          ],
+          "geographic_scope": "Zacatín · acceso al puente del Carbón",
+          "supports": "En el plano de 1853, el Zacatín recorre el frente del mercado reconstruido y enlaza con la calle que baja al puente del Carbón.",
+          "locator": "Plano de 1853, manzanas del Zacatín y acceso al puente del Carbón",
+          "uncertainty": "La escala de la hoja no permite medir la anchura de la calle."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "urban.lower-medina"
+          ],
+          "geographic_scope": "Ciudad baja · catedral y mercado reconstruido",
+          "supports": "Contreras dibuja la catedral, Bib-Rambla y la Alcaicería reconstruida tras el incendio de 1843.",
+          "locator": "Plano de 1853, Ciudad baja · catedral y mercado reconstruido",
+          "uncertainty": "Los límites hacia el oeste y el norte siguen abiertos."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "gate.alhambra-justice"
+          ],
+          "geographic_scope": "Puerta de la Justicia · entrada de 1853",
+          "supports": "La clave 89 identifica la torre de la Puerta Judiciaria en el acceso meridional.",
+          "locator": "Plano de 1853, Puerta de la Justicia · entrada de 1853",
+          "uncertainty": "El plano no resuelve los giros interiores."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "walls.alhambra-perimeter"
+          ],
+          "geographic_scope": "Muralla de la Alhambra · cortina de la Justicia",
+          "supports": "Desde la torre de la Justicia, Contreras permite seguir un lienzo hasta el cambio de dirección de la cerca.",
+          "locator": "Plano de 1853, Muralla de la Alhambra · cortina de la Justicia",
+          "uncertainty": "La escala no permite medir el grosor ni distinguir reparaciones."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "urban.albaicin",
+            "quarter.axares"
+          ],
+          "geographic_scope": "Ladera del Albaicín y ribera de San Pedro",
+          "supports": "Sitúa los núcleos edificados y las iglesias sobre el Darro.",
+          "locator": "Ladera sobre el Darro, trama edificada y huertas",
+          "uncertainty": "Los límites del barrio son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.ramla",
+            "urban.lower-medina"
+          ],
+          "geographic_scope": "Mesones, La Magdalena y la ciudad baja",
+          "supports": "Localiza la trama, los conventos y el frente occidental del centro.",
+          "locator": "Contreras, 1853, trama al oeste de Bib-Rambla",
+          "uncertainty": "Los límites exteriores del barrio son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.alfajjarin"
+          ],
+          "geographic_scope": "Realejo",
+          "supports": "Sitúa la trama edificada respecto a las iglesias y al Campo del Príncipe.",
+          "locator": "Contreras, 1853, sector de San Cecilio",
+          "uncertainty": "El perímetro del barrio es aproximado."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.antequeruela"
+          ],
+          "geographic_scope": "Antequeruela",
+          "supports": "Sitúa la trama edificada respecto a las iglesias y al Campo del Príncipe.",
+          "locator": "Contreras, 1853, sector de San Cecilio",
+          "uncertainty": "El perímetro del barrio es aproximado."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "land.huertas-san-anton"
+          ],
+          "geographic_scope": "Huertas al oeste de San Antón",
+          "supports": "Distingue parcelas cultivadas y manzanas edificadas.",
+          "locator": "Plano de 1853, parcelas al oeste de San Antón",
+          "uncertainty": "La envolvente representa una parte del espacio agrícola."
         }
       ]
     },
@@ -3470,6 +5521,537 @@
           "supports": "Toponimia y paisaje del sector representado en 1898.",
           "locator": "Inventario de Cartografía del AMGR, registro 28, signatura 11.004.02, Dehesa del Calvario",
           "uncertainty": "La pieza se limita a este sector del término. La equivalencia de los topónimos actuales requiere contraste."
+        }
+      ]
+    },
+    "source.alhambra-bibarrambla-monumento": {
+      "status": "audited",
+      "associations": [{
+        "role": "place",
+        "stop_ids": ["c1492"],
+        "historical_basis": ["nasrid"],
+        "represented_dates": "Granada nazarí",
+        "place_ids": ["urban.plaza-bib-rambla", "gate.bib-rambla"],
+        "geographic_scope": "Plaza de Bib-Rambla y su acceso desde la puerta",
+        "supports": "La ficha monumental identifica la plaza y la puerta que daba acceso a ella en la ciudad nazarí.",
+        "locator": "Párrafo sobre el lienzo de la medina y el acceso a la plaza",
+        "uncertainty": "La relación espacial identifica ambos lugares. La descripción no dibuja los límites de la plaza."
+      }]
+    },
+    "source.patronato-patio-acequia": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "post_conquest"
+          ],
+          "represented_dates": "Jardín medieval y adaptación cristiana",
+          "place_ids": [
+            "water.acequia-real-alhambra"
+          ],
+          "geographic_scope": "Canal central del Patio de la Acequia, Generalife",
+          "supports": "La excavación permitió recuperar el eje longitudinal de la acequia. El patio recibió una galería en la primera época cristiana.",
+          "locator": "Párrafos sobre la acequia central, la excavación y el corredor occidental",
+          "uncertainty": "Los 49 m descritos corresponden al patio. Los surtidores y revestimientos actuales tienen su propia cronología."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            "post_conquest"
+          ],
+          "represented_dates": "Primer periodo cristiano, hasta mediados del siglo XVI",
+          "place_ids": [
+            "royal.generalife"
+          ],
+          "geographic_scope": "Generalife · Patio de la Acequia",
+          "supports": "Los arcos con emblemas de los Reyes Católicos abrieron vistas desde la galería.",
+          "locator": "Patio de 49 × 13 m, galería y excavación de 1959",
+          "uncertainty": "La forma de los parterres en 1550 sigue abierta."
+        }
+      ]
+    },
+    "source.vilchez-acueducto-2022": {
+      "status": "audited", "associations": [{
+        "role": "place", "stop_ids": ["c1550"], "historical_basis": ["post_conquest"],
+        "represented_dates": "Paso medieval en servicio tras la conquista, con reparaciones posteriores",
+        "place_ids": ["water.acequia-real-alhambra"], "geographic_scope": "Foso de la Cuesta de los Chinos junto a la Torre del Agua",
+        "supports": "Distingue el cruce del foso del acueducto interior. Reconstruye las reparaciones del arco en 1701.",
+        "locator": "Fig. 8, p. 35, y figs. 14–15 sobre la intervención de 1701",
+        "uncertainty": "La luz visible del paso sirve de referencia espacial. Las fábricas y cotas actuales incorporan reconstrucciones."
+      }]
+    },
+    "source.espinar-plano-aljama-1507": {
+      "status": "audited", "associations": [{
+        "role": "place", "stop_ids": ["c1550"], "historical_basis": [1507],
+        "context_for": {"c1550": "El plano identifica el templo cristiano todavía en uso a mediados de siglo."},
+        "represented_dates": "Plano de 1507 del templo convertido",
+        "place_ids": ["religious.medina-great-mosque"], "geographic_scope": "Antigua aljama, Capilla Real y plaza de la medina",
+        "supports": "El plano sitúa los altares, el patio y la Capilla Real con relación al templo convertido.",
+        "locator": "Plano de situación y planta, p. 255. Comentario, pp. 260–261.",
+        "uncertainty": "El dibujo incluye obras previstas. La correspondencia de sus esquinas con las de 1550 requiere controles independientes."
+      }]
+    },
+    "source.del-cid-cartografia": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Granada en el plano de 1853",
+          "place_ids": [
+            "urban.plaza-bib-rambla",
+            "water.darro"
+          ],
+          "geographic_scope": "Plaza de Bib-Rambla y Darro en el centro de Granada",
+          "supports": "Distingue la vegetación proyectada en Bib-Rambla y el cauce todavía abierto en la antigua medina.",
+          "locator": "Figs. 1.100–1.101 y discusión, p. 230.",
+          "uncertainty": "La figura 1.101 es una reinterpretación del manuscrito deteriorado."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "civic.hospital-real",
+            "gate.elvira",
+            "religious.san-cristobal",
+            "religious.royal-chapel",
+            "religious.san-matias",
+            "civic.lonja-mercaderes"
+          ],
+          "geographic_scope": "Edificios del centro, Albaicín y Hospital Real",
+          "supports": "La leyenda identifica el hospital, la puerta, las dos iglesias, la lonja y la capilla.",
+          "locator": "Figura 1.101, entradas 08, 13, 15, 44, 45 y 74.",
+          "uncertainty": "Se emplean puntos de sitio. La autora diferencia su interpretación de los rótulos del original."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "route.darro-axis"
+          ],
+          "geographic_scope": "Carrera del Darro · acceso desde Plaza Nueva",
+          "supports": "La reinterpretación permite identificar los cruces junto a los edificios de referencia.",
+          "locator": "Fig. 1.101, núms. 55 y 70, Audiencia y Santa Ana",
+          "uncertainty": "La escala de la hoja no permite medir la anchura de la calle."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "route.zacatin-axis"
+          ],
+          "geographic_scope": "Zacatín · acceso al puente del Carbón",
+          "supports": "La reinterpretación permite identificar los cruces junto a los edificios de referencia.",
+          "locator": "Fig. 1.101, calles entre Bib-Rambla, el Sagrario (43) y el Darro",
+          "uncertainty": "La escala de la hoja no permite medir la anchura de la calle."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "urban.lower-medina"
+          ],
+          "geographic_scope": "Ciudad baja · catedral y mercado reconstruido",
+          "supports": "Identifica la catedral y los hitos junto a Bib-Rambla.",
+          "locator": "Fig. 1.101, 41–48",
+          "uncertainty": "Los límites hacia el oeste y el norte siguen abiertos."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "gate.alhambra-justice"
+          ],
+          "geographic_scope": "Puerta de la Justicia · entrada de 1853",
+          "supports": "Sitúa la torre de la Puerta Judiciaria en el frente sur.",
+          "locator": "Fig. 1.101, 89",
+          "uncertainty": "El plano no resuelve los giros interiores."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "Plano de 1853",
+          "place_ids": [
+            "walls.alhambra-perimeter"
+          ],
+          "geographic_scope": "Muralla de la Alhambra · cortina de la Justicia",
+          "supports": "Sitúa la torre de la Puerta Judiciaria en el frente sur.",
+          "locator": "Fig. 1.101, 89",
+          "uncertainty": "La escala no permite medir el grosor ni distinguir reparaciones."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "urban.albaicin",
+            "quarter.axares"
+          ],
+          "geographic_scope": "Ladera del Albaicín y ribera de San Pedro",
+          "supports": "Sitúa los núcleos edificados y las iglesias sobre el Darro.",
+          "locator": "Fig. 1.101, claves 13–18, 57 y 61",
+          "uncertainty": "Los límites del barrio son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.ramla",
+            "urban.lower-medina"
+          ],
+          "geographic_scope": "Mesones, La Magdalena y la ciudad baja",
+          "supports": "Localiza la trama, los conventos y el frente occidental del centro.",
+          "locator": "Fig. 1.101, claves 39–48 y 62–63",
+          "uncertainty": "Los límites exteriores del barrio son aproximados."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.alfajjarin"
+          ],
+          "geographic_scope": "Realejo",
+          "supports": "Sitúa la trama edificada respecto a las iglesias y al Campo del Príncipe.",
+          "locator": "Fig. 1.101, claves 77 y 79",
+          "uncertainty": "El perímetro del barrio es aproximado."
+        },
+        {
+          "role": "area",
+          "stop_ids": [
+            "c1850"
+          ],
+          "historical_basis": [
+            1853
+          ],
+          "represented_dates": "1853",
+          "place_ids": [
+            "quarter.antequeruela"
+          ],
+          "geographic_scope": "Antequeruela",
+          "supports": "Sitúa la trama edificada respecto a las iglesias y al Campo del Príncipe.",
+          "locator": "Fig. 1.101, claves 77 y 79",
+          "uncertainty": "El perímetro del barrio es aproximado."
+        }
+      ]
+    },
+    "source.dalmau-ribera-1796": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Levantamiento de 1796",
+          "place_ids": [
+            "urban.plaza-bib-rambla",
+            "gate.bib-rambla",
+            "commerce.alcaiceria"
+          ],
+          "geographic_scope": "Bib-Rambla y manzanas entre la plaza y el Sagrario",
+          "supports": "Se distinguen los frentes de la plaza, sus accesos y la trama contigua anterior al incendio de 1843.",
+          "locator": "BNE MR/45/1, hoja principal, rótulo BIBARRAMBLA y calles contiguas al Sagrario.",
+          "uncertainty": "El grabado permite situar manzanas. La identificación del mercado requiere un plano específico y la anchura del arco queda abierta."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Cauce urbano en 1796",
+          "place_ids": [
+            "water.darro"
+          ],
+          "geographic_scope": "Darro junto al Zacatín, aguas arriba del puente del Carbón",
+          "supports": "El sombreado del cauce y las interrupciones en los cruces distinguen dos tramos a cielo abierto.",
+          "locator": "BNE MR/45/1, hoja principal, cauce al este del Sagrario.",
+          "uncertainty": "Los ejes generalizan la posición del agua entre las orillas. La anchura y el trazado fuera del sector quedan abiertos."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "1796",
+          "place_ids": [
+            "royal.alhambra",
+            "royal.palace-charles-v"
+          ],
+          "geographic_scope": "La Sabika",
+          "supports": "El plano distingue el perímetro real y el bloque del palacio imperial.",
+          "locator": "Sector de la Alhambra, bloque del palacio de Carlos V y recinto.",
+          "uncertainty": "Ajuste local en el patio. Torres, brechas y frentes quedan generalizados."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "1796",
+          "place_ids": [
+            "bridge.carbon"
+          ],
+          "geographic_scope": "Darro junto al Zacatín",
+          "supports": "Se identifica el cruce en la interrupción del cauce abierto.",
+          "locator": "Sector del puente del Carbón junto al Zacatín.",
+          "uncertainty": "El punto indica el centro aproximado del paso."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "1796",
+          "place_ids": [
+            "religious.cathedral-granada"
+          ],
+          "geographic_scope": "Cabecera catedralicia",
+          "supports": "El centro de la planta radial identifica un punto reproducible de la catedral.",
+          "locator": "Cabecera contigua a la Capilla Real.",
+          "uncertainty": "El punto corresponde a la cabecera, no a la planta del conjunto."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "1796",
+          "place_ids": [
+            "water.genil"
+          ],
+          "geographic_scope": "Cauce del Genil junto a la confluencia con el Darro",
+          "supports": "En el plano se distinguen ambas orillas alrededor de la confluencia.",
+          "locator": "Plano de 1796, cauce del Genil junto a la confluencia con el Darro",
+          "uncertainty": "El eje generaliza la posición del agua. El ajuste urbano pierde precisión en la periferia."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Camino en el levantamiento de 1796",
+          "place_ids": [
+            "gate.molinos"
+          ],
+          "geographic_scope": "Tramo final de las Vistillas desde el Realejo",
+          "supports": "Se puede seguir el eje del camino hasta el cruce al pie de las Vistillas.",
+          "locator": "BNE MR/45/1, sector entre el Caidero y el cruce sobre el paseo del Genil.",
+          "uncertainty": "El ajuste es local. El grabado no distingue las jambas ni la anchura del vano."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Levantamiento de 1796",
+          "place_ids": [
+            "route.elvira-axis"
+          ],
+          "geographic_scope": "Calle de Elvira · de la puerta a Plaza Nueva",
+          "supports": "En el plano de 1796, la calle entra por la puerta de Elvira, gira al pie de la ladera y llega a la entrada de Plaza Nueva.",
+          "locator": "MR/45/1, puerta de Elvira, pie de la ladera y entrada a Plaza Nueva",
+          "uncertainty": "La distancia a los puntos de ajuste deja mayor incertidumbre en las curvas intermedias."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Levantamiento de 1796",
+          "place_ids": [
+            "route.zacatin-axis"
+          ],
+          "geographic_scope": "Zacatín · calle de la Alcaicería",
+          "supports": "El plano de 1796 muestra la calle entre las tiendas y el Darro.",
+          "locator": "MR/45/1, margen del Darro, acceso al paso del Carbón y frente de la Alcaicería",
+          "uncertainty": "La anchura de las tiendas queda sin precisar."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Levantamiento de 1796",
+          "place_ids": [
+            "urban.lower-medina"
+          ],
+          "geographic_scope": "Ciudad baja · catedral, Bib-Rambla y Darro",
+          "supports": "Dalmau sitúa la catedral, Bib-Rambla y las manzanas del mercado junto a los pasos del Darro.",
+          "locator": "MR/45/1, Ciudad baja · catedral, Bib-Rambla y Darro",
+          "uncertainty": "Los lados hacia Elvira y las calles al oeste de la plaza quedan abiertos."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Levantamiento de 1796",
+          "place_ids": [
+            "gate.fajalauza"
+          ],
+          "geographic_scope": "Puerta de Fajalauza · paso en la cerca",
+          "supports": "En el grabado de 1796 el camino cruza la cerca junto a las huertas.",
+          "locator": "MR/45/1, Puerta de Fajalauza · paso en la cerca",
+          "uncertainty": "La luz del arco queda sin medir."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1796
+          ],
+          "represented_dates": "Levantamiento de 1796",
+          "place_ids": [
+            "walls.albaicin-north"
+          ],
+          "geographic_scope": "Cerca del Albaicín · tramo de Fajalauza",
+          "supports": "Dalmau dibuja una cortina desde el entorno de Fajalauza hasta un quiebro entre las huertas.",
+          "locator": "MR/45/1, Cerca del Albaicín · tramo de Fajalauza",
+          "uncertainty": "La puerta sirve de anclaje local."
+        }
+      ]
+    },
+    "source.tabula-alcaiceria-2008": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1800"
+          ],
+          "historical_basis": [
+            1843
+          ],
+          "context_for": {
+            "c1800": "El plano retrospectivo identifica el sector del mercado que se aprecia en el grabado de 1796."
+          },
+          "represented_dates": "Alcaicería anterior al incendio de 1843",
+          "place_ids": [
+            "commerce.alcaiceria"
+          ],
+          "geographic_scope": "Calles de la Alcaicería contiguas a Bib-Rambla",
+          "supports": "La reconstrucción de Ventura Sabatel relaciona las manzanas del mercado con la plaza y el solar de la antigua mezquita.",
+          "locator": "P. 2784, primera figura, plano de la Alcaicería antes del incendio.",
+          "uncertainty": "Es una reconstrucción posterior. La geometría pública procede de la lectura del grabado fechado en 1796."
+        },
+        {
+          "role": "place",
+          "stop_ids": [
+            "c1550"
+          ],
+          "historical_basis": [
+            1843
+          ],
+          "represented_dates": "Mercado anterior al incendio de 1843",
+          "place_ids": [
+            "commerce.alcaiceria"
+          ],
+          "geographic_scope": "Alcaicería · tiendas de la seda",
+          "supports": "Localiza el sector entre la plaza, el solar de la mezquita y el Zacatín.",
+          "locator": "P. 2784, plano de Ventura Sabatel anterior al incendio",
+          "uncertainty": "La reconstrucción retrospectiva solo orienta el sector.",
+          "context_for": {
+            "c1550": "El plano anterior al incendio orienta las referencias espaciales documentadas en los protocolos de 1544–1551."
+          }
         }
       ]
     },

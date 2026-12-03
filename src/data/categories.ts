@@ -89,6 +89,7 @@ export const SUBTYPE_LABELS: Record<string, string> = {
   lost_bridge: 'Puente desaparecido',
   palatine_city: 'Ciudad palatina',
   palatine_estate: 'Finca palatina',
+  cultivated_land: 'Terreno de cultivo',
   urban_sector: 'Sector urbano',
   late_nasrid_extent: 'Extensión urbana aproximada',
   defensive_wall: 'Muralla o cerca',

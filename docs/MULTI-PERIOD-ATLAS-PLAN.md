@@ -1,5 +1,11 @@
 # Multi-period atlas delivery plan
 
+## Current implementation queue
+
+[Phase 8 · City-scale coverage and period names](PHASE-8-CITY-COVERAGE.md) starts with short period names and the shared Alhambra precinct, then repairs the rivers and fills in the districts of c. 1850. Its city-scale reviews carry forward the Phase 7 comparison.
+
+**Job 7c2 brought c. 1800 to 15 places. Job 7c3 brought c. 1850 to 19 places. Job 7c4 brought c. 1550 to 56 places, completing the first C round. Job 7q2 verified all five stops. Job 7c6 mapped the lower town, Fajalauza Gate and an adjoining curtain at c. 1800. Job 7c7 mapped the rebuilt lower-town core, Justice Gate and its adjoining curtain at c. 1850. Job 7c5 added the lower-town congregational mosque at c. 1100. Job 7c8 documented the closure of the Realejo cemetery by c. 1550. Phase 8 carries the five-stop comparison forward. [Comparison and second C round](PHASE-7-PERIOD-GEOMETRY.md#job-7q2-five-stop-comparison)** All 20 A assignments and all 27 original B assignments now have public geometry. Job 7c1 brought the c. 1100 map to 20 places with a canal reach and a river crossing approach. Phase 7 uses the breadth and confidence scale of c. 1492 as its reference across all four non-1492 stops. [Phase 7 job list and evidence](PHASE-7-PERIOD-GEOMETRY.md)
+
 **Decision recorded 3 December 2026.** Deliver one map with a slider that snaps to documented circa years. Make every credible source in the project discoverable from that map. Build coverage across periods in the same release. A visitor should be able to move from the early city's defenses to Morisco workshops to Granada's nineteenth-century street plan and see exactly what supports each view.
 
 The starting point is 150 sources in the working catalog, 58 published c. 1492 features, and 39 c. 1550 geometries under internal review. M10.5 continues to govern review of the c. 1550 reconstruction. The new public experience can show evidence for an individual place or city plan as soon as its citation, date and geographic scope are established. Completing a citywide reconstruction is independent of opening a period for exploration.
@@ -288,6 +294,206 @@ To repeat the reconciliation, run `npm run build` followed by `npm run sources:r
 
 `npm run build` verifies the public output even when the internal flag is set in the environment. `npm run build:internal` verifies the separate candidate chunk and its size budget. Desktop and mobile-emulated Chrome passed six public checks and ten internal review checks. The public build also rejected a direct client import, a renamed copy of the geometry audit, and a deferred Spanish review summary embedded in a test asset. [Internal review guide](M10-4-INTERNAL-COMPARISON.md)
 
+## Phase 6 — Map the same city across the five slider years
+
+**Phase 6 is implemented locally as of 3 December 2026.** Job 6d added 38 dated geometries and reviewed all 272 entries in the continuity register. The five stops now have 13, 59, 15, 12 and 16 mapped places. [Job 6d results and outstanding questions](#job-6d-comparison-and-expansion)
+
+| Stop | Public mapped places at 5c | Existing c. 1492 features named in audited sources for this stop | First spatial review |
+| --- | ---: | ---: | --- |
+| c. 1100 | 2 | 15 | Start at Monaita and the Alcazaba Qadima. Establish which defensive stretches can be located and how far evidence supports the early enclosure. Check the Aynadamar watercourse separately by reach. |
+| c. 1550 | 2 | 22 | Inspect the 39 internal candidate shapes alongside the published evidence. Prioritize a surviving water route and a building or precinct whose use or outline changed. Record the applicable M10.5 review decision for each candidate. |
+| c. 1800 | 0 | 0 | Use Dalmau’s 1796 city survey to identify the Darro corridor, Bib-Rambla and adjacent blocks. Record the sheet, map alignment and identifiable bounds. The 1819 territorial survey is a separate witness. |
+| c. 1850 | 4 | 3 | Use the 1853 Contreras plan around the same corridor. Check the Alcaicería and square after the 1843 fire, and distinguish completed Darro works from planned or later works. |
+
+The third column counts distinct IDs in the three c. 1492 GeoJSON files that also occur in a reviewed source association naming the target stop and place. It measures where the catalog already gives us a research lead. Citywide sources can support many further places after examination. A mention alone establishes neither survival nor the location of an edge. [Coverage ledger](../data/research/source-coverage.json) · [Published geometry](../data/periods/c1492)
+
+| Job | Deliverable | Acceptance |
+| --- | --- | --- |
+| 6a · Inventory continuity ✓ | Seed a place-by-year register from the 58 c. 1492 features × four other stops (232 decisions to track). Match by stable ID, link existing c. 1550 candidates, and include missing places such as the square at Bib-Rambla. Record evidence of existence separately from evidence of extent. Queue unknowns alongside the source to examine next. | [Register and first batches](#job-6a-continuity-register). All 58 IDs have four entries. |
+| 6b · Load approved shapes for every stop ✓ | Extend the public map, layer counts, search and drawer to read period geometry by stable ID. A dated record may reference an approved identical shape with a cited continuity decision, or supply revised coordinates and dated names and uses. Merge reference markers by ID. | [Public period states and verification](#job-6b-public-period-states). |
+| 6c1–6c4 · First spatial batch at each stop ✓ | Four places reviewed at each of c. 1100, 1550, 1800 and 1850. | The job records below give source locators, date, geometry, confidence, registration checks and outstanding limits for each batch. |
+| 6d · Compare and expand ✓ | Compared five stops at fixed city and neighborhood views and reviewed water, defenses, urban districts, buildings and markets. | [Shape counts, screenshots, place comparisons and outstanding decisions](#job-6d-comparison-and-expansion). |
+
+**Bib-Rambla walkthrough.** Track the square (`urban.plaza-bib-rambla`), gate (`gate.bib-rambla`) and neighborhood (`quarter.ramla`) separately. The municipal account describes an enlargement of the square in 1501 and a change after the Alcaicería fire in 1843. Seek dated evidence for its pre-enlargement bounds, then compare the square on the 1796 and 1853 surveys. Where only its existence and general location are supported, the drawer can say “La plaza está documentada en este periodo. Sus límites aún no se han reconstruido.” [Municipal history of the square](https://turismo.granada.org/es/monumento/calle-emblematica/plaza-bib-rambla)
+
+### Job 6a continuity register
+
+The [research register](../data/research/continuity-register.json) contains 232 comparisons for the published c. 1492 reconstruction and 31 entries for 24 additional places. The latter include dated places from the source catalog, all remaining c. 1550 candidate geometries and the square at Bib-Rambla. The square has a record at all five stops. Look up a stable place ID under `places`, then a stop under `periods`.
+
+- **Existence.** A finding records its source, or links to a published site reference or an internal c. 1550 assessment. A dated association points to the exact place and stop in the [source ledger](../data/research/source-coverage.json), where the locator, supported claim and uncertainty can be read together. An open entry has a next source and a question. Findings about replacement, demolition and later foundation apply to the particular entity or phase named in the row.
+- **Extent.** The register distinguishes an unreviewed extent, a dated partial observation, a public reference point, a candidate shape and a shape specific to another phase. At Placeta de las Escuelas the parcel has a public marker, while the related wall entry records the 8.5 m observation. For c. 1550, match the variant ID to the research GeoJSON and use the place ID to retrieve its [geometry audit](../data/research/c1550/geometry-audit.json) and [M10.5 review decision](../data/research/c1550/m10.5-candidate.json). A place can have both a public marker and a candidate outline.
+
+| First spatial job | Places in the register | First question |
+| --- | --- | --- |
+| 6c1 · c. 1100 | Inner Alcazaba Qadima wall, Monaita, Aynadamar, Placeta de las Escuelas | Can the excavation drawing place both ends of the measured wall? Record which other stretches have independent dating. |
+| 6c2 · c. 1550 | Acequia Real, converted Great Mosque of the medina, Alhambra, Madraza | Which canal reaches and building edges do the dated sources support? Check the existing candidate for each. |
+| 6c3 · c. 1800 | Darro, Bib-Rambla square, Bib-Rambla gate, Alcaicería | Which reaches, openings and block edges can be identified on Dalmau’s 1796 sheet? |
+| 6c4 · c. 1850 | The same four places as 6c3 | Which edges appear on Contreras’s 1853 sheet after the 1843 fire? Check the Darro against the later 1858 vault works. |
+
+Run `npm run continuity:check` to reconcile baseline coverage, source links, public markers, internal candidate variants and the batch IDs. When the scheduled search adds a dated place association, review its claim and update the corresponding register entry before rerunning this check. Job 6b can use the Madraza to test a shared place with both a public marker and an internal candidate, and Bib-Rambla to test separate entries for square and gate.
+
+### Job 6b public period states
+
+The [public period records](../data/periods/public-states.json) supply the map, layer counts, search and drawer. To add an approved shape in 6c, use its stable place ID and target period. A mapped record accepts explicit GeoJSON or `reuse_from` pointing to an approved shape of the same place in another period. Cite the source and locator and explain in both languages what establishes the location or unchanged extent. Set the dated name, use, category and location confidence. The validator rejects duplicate records, missing or circular geometry references, invalid geometry and unaudited sources. The c. 1550 research layers remain behind the internal build boundary.
+
+| Place | Local walkthrough |
+| --- | --- |
+| Monaita | Search for Bab al-Unaydar at c. 1100. The approved location and the earlier reference marker resolve to one gate. |
+| Bib-Rambla gate | Open `?period=c1800&feature=gate.bib-rambla` and switch to c. 1850. Both records identify the original street junction before dismantling. The gate and square have separate search results at c. 1850. |
+| Bib-Rambla square | At c. 1492 the [Patronato’s monument entry](https://www.alhambra-patronato.es/edificios-lugares/puerta-de-bibarrambla) identifies the Nasrid square beside the gate. At c. 1550 the municipal record describes its enlargement. Both drawers explain the unmapped limits. Compare the [1796 outline](#job-6c3-first-c-1800-geometry) with the [1853 outline](#job-6c4-first-c-1850-geometry) and its cadastral reference. |
+| Madraza Yusufiyya | The c. 1100 drawer records the absence of the institution and cites its foundation in 1349. The source opens in the whole catalog. |
+
+At the end of 6b the local map had 2, 59, 2, 1 and 5 mapped places in slider order. The [outline browser check](../e2e/period-outline.spec.ts) switches between a shared polygon, a synthetic revised polygon and a source-only state. It reads the MapLibre geometry and camera after each switch and checks that a parcel marker does not duplicate the polygon.
+
+Verification on 3 December 2026 passed both builds, the restricted-data check, the continuity register check, lint and 124 unit tests. Twelve focused Chromium desktop and emulated mobile WebKit checks passed for the polygon comparison, bilingual drawers, both Bib-Rambla source round trips and counts at all five stops. The catalog contains 152 works and 177 audited associations.
+
+### Job 6c1 first c. 1100 geometry
+
+The local c. 1100 map has two lines and two points. Switch either line to c. 1492 in its drawer to compare its extent across the two periods. The catalog contains 153 works and 178 audited associations.
+
+| Place | c. 1100 decision | Evidence and limits |
+| --- | --- | --- |
+| Alcazaba Qadima wall | Approximate northern stretch from Monaita to the site of Las Pesas, about 350 m. | The municipal survey identifies the stretch and attributes towers along it to the last Zirid reign. The five vertices follow the first five points of the registered northern wall, anchored to the gate sites. The remainder of the c. 1492 circuit requires independent dating. [PGOM, ficha 53, p. 149](https://laccobius.granada.org/urbanismo.nsf/in/NUEVOPGOM/%24file/MEMORIA_ORDENACION_PGOM_08012024.pdf#page=150) |
+| Monaita Gate | Point on the surviving gate at the western end of the line. | The standing gate fixes its location. Its early approach and adjoining walls need a phased plan. The parallel wall in trenches 2–3 of the 2000 excavation has a provisional date. [TABULA excavation record](https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/17621) |
+| Aynadamar | Approximate 647 m of the incoming channel, from the northern edge of Map 4 to its first depicted fork. | Martín Martín et al. explicitly reconstruct this reach for Zirid Granada. The longer chronology proposed by Trillo concerns the organization of water distribution. The upstream route to Alfacar and individual urban branches require separate spatial evidence. [Map 4, p. 135 and discussion, pp. 136–137](https://doi.org/10.17561/at.27.9097) · [Trillo, abstract](https://journals.uco.es/index.php/meridies/article/view/11794) |
+| Placeta de las Escuelas, 1 | Point on parcel 7552005VG4175B. | The 2011 report measures 8.5 m of exposed wall, up to 4.02 m high (§3, p. 8). Page 9 locates the plot and p. 10 shows an elevation. The 2025 report shows the site and surviving fabric (figs. 1–5). Placing both ends requires a measured plan tied to the parcel. [2011 report](https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/6426) · [2025 monitoring](https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/36925) |
+
+**Reproducing the two lines.** Both lines generalize cartography by Martín Martín et al. (2025). Map 4 is the authors’ Zirid reconstruction. Their Map 5 credits Orihuela Uzal and García Pulido (2008) and covers the eleventh to thirteenth centuries. The wall uses vertices 0 through 4 of the registered `qadima_north` chain on Map 5 with both ends fixed at the gate sites. The municipal survey supplies the period attribution. [Article and figures](https://doi.org/10.17561/at.27.9097) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Registration and controls](../data/reconstruction/water-urban-registration.json)
+
+For the canal, render PDF pages 9 and 12 at 144 dpi (1191 × 1684 pixels, origin top left). The two map frames align horizontally. Grid rows 250, 319 and 674 on page 9 coincide with rows 222, 291 and 646 on page 12. Take the following centerline pixels from page 9, subtract 28 from each y, and multiply each row vector `[x, y − 28, 1]` by `affine_pixel_to_utm`. Convert the resulting EPSG:25830 coordinates to WGS84 longitude and latitude. [Affine matrix and residuals](../data/reconstruction/water-urban-audit.json)
+
+```text
+(657,266) (655,291) (652,321) (649,350) (645,380) (642,410) (637,439)
+(630,462) (622,479) (615.5,490) (613,508) (610,522) (606.5,531)
+```
+
+The fit uses Monaita, Sagrario, Bab al-Difaf, Fajalauza and the Darro–Genil confluence. Its RMS error is 8.37 m. Independent check errors are 14.58 m at Elvira, 10.60 m at Las Pesas before fixing the wall endpoint, and 3.45 m at San Miguel Bajo. At zoom 14 in Granada, the RMS and largest independent error are about 2 and 4 CSS pixels respectively. The historical positional error remains unquantified, so the public drawers identify both lines as approximate.
+
+Verification on 3 December 2026 passed the public and internal builds, continuity and data validation, lint, and 125 unit tests. Fourteen focused browser checks passed on desktop Chromium and emulated mobile WebKit, covering bilingual search and period switching, source navigation, map selection at both points and per-stop counts. [Line navigation checks](../e2e/public-period-states.spec.ts) · [Local c. 1100 preview](http://localhost:5173/granada-historica/?period=c1100)
+
+### Job 6c2 first c. 1550 geometry
+
+The [local c. 1550 map](http://localhost:5173/granada-historica/?period=c1550) shows five places: one precinct, one canal with two separate reaches, and three points. Four places in this batch already have a c. 1492 state that visitors can compare in the drawer. The fifth place is the existing glass workshop. The catalog contains 156 works and 182 audited associations.
+
+| Reviewed place | Decision for c. 1550 | Evidence and remaining question |
+| --- | --- | --- |
+| Alhambra | Approximate polygon of the royal precinct, including the outer defense beside the Torre de los Picos. | The building accounts date construction of the Arrabal bastion to 1492–1495. The palace of Charles V was under construction inside the precinct in 1550. Other projecting defenses still need individually dated outlines. [Vílchez, pp. 151–152 and fig. 12](https://cuadernosdelaalhambra.alhambra-patronato.es/index.php/cdalhambra/article/download/153/151#page=12) · [Patronato, palace chronology](https://www.alhambra-patronato.es/la-historia-del-palacio) |
+| Acequia Real | Two approximate axes, about 43 m through the Patio de la Acequia and 10 m across the outer ditch at the Torre del Agua. | Excavation identifies the central channel of the courtyard. Vílchez locates the ditch crossing and distinguishes it from the elevated channel inside the walls. The connecting bed, bed levels and masonry still need evidence for this date. [Courtyard archaeology](https://www.alhambra-patronato.es/patio-de-la-acequia-del-generalife-ocho-siglos-en-un-jardin) · [Vílchez, fig. 8 and the 1701 works](https://cehgr.es/index.php/cehgr/article/view/115) |
+| Former Great Mosque | Same site point as c. 1492, now identified as the church serving the cathedral. | Espinar’s 1507 plan places the altars, courtyard and chapel and includes proposed works. Fernández-Puertas also uses a plan from 1705. Registering their corners to a common survey and dating the intervening construction would allow a footprint. [Espinar, pp. 255 and 260–261](https://doi.org/10.3989/alqantara.2019.008) · [Fernández-Puertas, pp. 56–57 and plate 11](https://revistaseug.ugr.es/index.php/meaharabe/article/view/14380) |
+| Former Madraza | One council-house point. The city acquired the building in 1501 and incorporated the council chamber by 1513. | The oratory survives. An early measured plan showing both the former school and its adjoining chamber would establish the council premises before their Baroque enlargement. [UGR, construction phases](https://lamadraza.ugr.es/sede/palacio-de-la-madraza/sobre-el-palacio-de-la-madraza/) |
+
+**Geometry provenance.** The four M10.5 candidates remain recorded as internal proposals in the [continuity register](../data/research/continuity-register.json). The [public records](../data/periods/public-states.json) carry their own geometry decisions. The Alhambra candidate followed the modern surviving wall in detail. For c. 1550, simplify the [audited c. 1492 exterior ring](../data/periods/c1492/areas.geojson) derived from OSM way 92528618. Apply Douglas–Peucker with a 14 m tolerance independently between zero-based vertices 0, 56, 62, 64 and 109. The three intermediate anchors preserve the bend around the Arrabal defenses identified in fig. 12. Use 88,800 m per longitude degree and 111,000 m per latitude degree in this local calculation. The maximum measured vertex deviation is 12.53 m, about 3.3 CSS pixels at zoom 14. This measures simplification of modern survey geometry. Historical edge error remains unquantified. [Survey objects and attribution](https://www.openstreetmap.org/way/92528618) · [OpenStreetMap reuse terms](https://www.openstreetmap.org/copyright)
+
+For the canal, the two end points of the courtyard reach are the midpoints of the southern short edge of OSM way 268563936 and the northern short edge of way 674283323, rounded to seven decimal places. They bound the central part of the 49 m courtyard described by the Patronato. Way 1447884970 supplies the ends of the exterior ditch crossing. The tower immediately south and Vílchez’s fig. 8 distinguish it from way 1070349167 **inside** the fortification. The study also documents rebuilding at the crossing. These modern controls establish location at city scale. No historical sheet was traced or fitted, and no numerical error for the position of the 1550 channels is known. [Courtyard south](https://www.openstreetmap.org/way/268563936) · [Courtyard north](https://www.openstreetmap.org/way/674283323) · [Ditch crossing](https://www.openstreetmap.org/way/1447884970)
+
+Verification on 3 December 2026 passed both builds, continuity and data validation, lint, and 126 unit tests. Twenty public browser checks passed across desktop Chromium and emulated mobile WebKit, including bilingual period switching, source round trips, the mosque pilot link and layer counts. Two additional internal-browser checks confirmed access to the Madraza research record. The local development preview also rendered the precinct and both canal reaches over the basemap.
+
+### Job 6c3 first c. 1800 geometry
+
+The local map has four selectable places at c. 1800. The dated engraving is Francisco Dalmau’s city survey engraved by Francisco Ribera, BNE MR/45/1. The BNE digitization is available in the Biblioteca Virtual de Andalucía. The municipal manuscript has its own catalog entry. The 1819 survey extends into the surrounding territory. [1796 engraving](https://www.bibliotecadigitaldeandalucia.es/catalogo/es/consulta/registro.do?id=1018955) · [Municipal manuscript](https://www.granada.org/inet/wcartografia.nsf/xtod/8EEAA834F1C6B43BC12573F0002F9A6F?open=)
+
+| Place | c. 1800 geometry | What the sources establish |
+| --- | --- | --- |
+| Bib-Rambla square | Approximate polygon of the open square, about 0.63 ha. | The engraving names the square and depicts its building fronts. The trace closes the street mouths along the fronts. |
+| Alcaicería | Approximate polygon of the plaza-facing sector, about 0.27 ha. | The street pattern matches the market identified on Ventura Sabatel’s reconstruction of the pre-fire area. The polygon stops at the transverse lane by the Sagrario. The full perimeter, individual shops and gates remain unresolved. [Pérez Ruiz et al., p. 2784, first figure](https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/5127) |
+| Darro | Two open reaches beside the Zacatín, about 127 m combined. | The centerlines follow visible water upstream of the Puente del Carbón. They break at the intervening crossing. Neither line represents a bank. |
+| Bibarrambla Gate | Point at Arco de las Orejas and Salamanca, shared with c. 1492 and c. 1850. | The Patronato identifies the original site and the nineteenth-century dismantling. The 1796 engraving gives the surrounding street context. The width of the arch requires a measured plan. [Patronato’s account](https://www.alhambra-patronato.es/la-puerta-de-bibarrambla2) |
+
+**Reproducing the alignment.** Use the main city sheet in [BVA image 10730226](https://www.bibliotecadigitaldeandalucia.es/catalogo/i18n/catalogo_imagenes/imagen_id.do?idImagen=10730226&formato=jpg&registrardownload=0), 3400 × 2289 pixels, with the origin at top left. The atlas publishes generalized observations on the 1796 work. The digital reproduction stays with the library. Using east and south in metres relative to (−3.599°, 37.176°), fit a four-parameter similarity by ordinary least squares to the first three controls. Use 88,800 m per degree of longitude and 111,000 m per degree of latitude. Modern building controls are footprint or roof-part centroids. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
+| Landmark and modern reference | Sheet pixel (x, y) | Longitude, latitude | Residual |
+| --- | --- | --- | ---: |
+| Cathedral apse, center of the radial plan · [OSM 1525113070](https://www.openstreetmap.org/way/1525113070) | 1976.8, 1331.6 | −3.59889924, 37.17667641 | 6.35 m |
+| Cathedral bell tower · [OSM 438126631](https://www.openstreetmap.org/way/438126631) | 1990.4, 1410.4 | −3.59984905, 37.17643478 | 7.21 m |
+| San Antón cloister courtyard · [OSM 850391937](https://www.openstreetmap.org/way/850391937) | 2323.6, 1550.4 | −3.60039034, 37.17260805 | 1.41 m |
+| Independent check, Iglesia del Sagrario · [OSM 124069121](https://www.openstreetmap.org/way/124069121) | 2052.4, 1357.2 | −3.59903124, 37.17592690 | 8.08 m |
+| Independent check, crossing at the Puente del Carbón · [audited bridge, middle vertex](../data/periods/c1492/lines.geojson) | 2133.6, 1335.2 | −3.598396, 37.1751453 | 1.54 m |
+
+The fitted transform gives east = 866.211368 + 0.318867802x − 1.116969065y and south = −2714.057596 + 1.116969065x + 0.318867802y. Control RMSE is 5.61 m. At MapLibre zoom 14 in Granada, the larger independent discrepancy is about 2.1 CSS pixels. The bridge check uses the atlas’s probable crossing. These checks support interpretation at neighborhood scale and leave individual frontage positions approximate.
+
+The following are the original sheet pixel observations for the [public WGS84 geometries](../data/periods/public-states.json). Close the two polygon rings back to their first vertex. For the river, retain the gap between the two runs.
+
+| Trace | Sheet pixels in vertex order |
+| --- | --- |
+| Square | (2050.4,1424.4), (2061.6,1470.8), (2138.8,1452.8), (2138.8,1448.8), (2155.6,1444.0), (2146.8,1420.0), (2134.0,1396.4), (2115.2,1404.4), (2096.0,1413.6), (2078.0,1416.8) |
+| Market sector | (2072.4,1372.8), (2080.4,1413.2), (2097.6,1411.2), (2126.0,1396.8), (2106.4,1353.6) |
+| Upper river reach | (2078.4,1222.0), (2092.8,1242.0), (2102.4,1260.0), (2105.2,1269.6) |
+| Lower river reach | (2107.6,1280.0), (2112.0,1296.8), (2119.6,1314.4), (2128.8,1330.0) |
+
+Verification on 3 December 2026 passed continuity and data validation, both builds, lint, 127 unit tests and 18 focused browser checks in desktop Chromium and mobile WebKit. These covered bilingual place comparison, source round trips and layer counts. The catalog has 158 works and 185 audited associations. Eight works cover c. 1800. The local preview rendered the plaza, market sector, gate and river together over the modern basemap.
+
+### Job 6c4 first c. 1850 geometry
+
+The local c. 1850 map has five selectable places. Three former reference markers now have survey-based geometry. Their cadastral links still locate the underlying observations. The gate and Santa Cruz la Real remain points. The comparison uses José Contreras’s 1853 manuscript, AMGR 00.000.03, reproduced in figure 12 of the IGN study. Del Cid’s figure 1.101 helps identify buildings and crossings on the damaged manuscript, and p. 230 discusses the proposed planting in Bib-Rambla. [Municipal archive](https://www.granada.org/inet/wcartografia.nsf/xtod/55BE14150FCF4953C12573F00032839E?open=) · [IGN reproduction, PDF p. 21](https://www.ign.es/resources/acercaDe/libDigPub/Planimetria_Urbana_Granada.pdf#page=21) · [Del Cid, figs. 1.100–1.101](https://hdl.handle.net/10481/42149)
+
+| Place | Reading of the 1853 plan | Limits and comparison |
+| --- | --- | --- |
+| Bib-Rambla | Approximate open square bounded by the surrounding fronts, including the side by the Casa de los Miradores. | The 1796 and 1853 outlines are independently registered. Differences below the alignment uncertainty cannot establish a street realignment. The planted rectangle on the later drawing was a proposal. |
+| Alcaicería | The rebuilt sector facing the square, ending at the cross street. | The municipal account dates the fire and reconstruction. The polygon describes a group of blocks. The complete perimeter, shops and internal passages require more detailed evidence. [Municipal planning study](https://www.granada.org/urbanismo.nsf/c3abb01dbb6ecb39c125812100281f63/3dba4fc4a3c66eb2c125811400392846/$FILE/Memoria.pdf) |
+| Darro | Three open reaches near the Zacatín, Puente del Carbón and Plaza del Carmen, about 170 m in total. | The breaks preserve crossings. The line extends farther downstream than the 1796 trace. This difference measures the area reviewed. Excavation at Reyes Católicos 23 documents the later vault, completed in 1858. [Excavation record](https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/33590) |
+| Bibarrambla Gate | Continue using the original street junction at Arco de las Orejas and Salamanca. | The sheet resolves the plaza approaches. The Patronato places the gate here before dismantling in 1873–1884. The arch width still needs a measured plan. [Patronato’s account](https://www.alhambra-patronato.es/la-puerta-de-bibarrambla2) |
+
+**Reproducing the alignment.** Extract the embedded 1241 × 930 image in figure 12 of the IGN PDF (page 21, image Im28). Coordinates start at the upper left of that image. The atlas publishes generalized observations from the historical manuscript. The reproductions and interpretive drawing remain with their publishers. Apply the same local east/south axes as in 6c3, using the following three modern courtyard or roof centers to fit a similarity transform. Two other landmarks were withheld from the fit. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
+| Landmark | Pixel (x, y) | Longitude, latitude | Residual |
+| --- | --- | --- | ---: |
+| Cathedral apse · [roof center](https://www.openstreetmap.org/way/1525113070) | 585.4, 512.1 | −3.59889924, 37.17667641 | 1.58 m |
+| Archbishop’s Palace · [courtyard](https://www.openstreetmap.org/way/1069967607) | 604.9, 546.0 | −3.59968546, 37.17579238 | 2.18 m |
+| Former Carmen convent, now the town hall · [courtyard](https://www.openstreetmap.org/way/207379266) | 663.9, 536.6 | −3.59847952, 37.17435681 | 1.04 m |
+| Independent check, Sagrario · [church](https://www.openstreetmap.org/way/124069121) | 609.7, 528.1 | −3.59903124, 37.17592690 | 6.70 m |
+| Independent check, San Antón · [cloister](https://www.openstreetmap.org/way/850391937) | 695.7, 607.9 | −3.60039034, 37.17260805 | 10.75 m |
+
+With (−3.599°, 37.176°) as origin, east = 686.505672 + 1.350551323x − 2.865374061y and south = −2445.447460 + 2.865374061x + 1.350551323y, in metres. Convert back using 88,800 m per longitude degree and 111,000 m per latitude degree. The fit has 1.67 m RMS residual, one reproduction pixel represents about 3.17 m, and the larger independent discrepancy is 10.75 m (2.8 CSS pixels at MapLibre zoom 14 in Granada). Use the traces at neighborhood scale.
+
+| Trace | Reproduction pixels in vertex order |
+| --- | --- |
+| Square, close ring | (610.6,565.1), (626.1,562.9), (633.4,561.0), (637.9,560.0), (638.7,549.6), (636.3,543.9), (625.3,547.0), (610.6,550.7) |
+| Market sector, close ring | (635.4,543.4), (630.4,525.6), (621.1,529.3), (626.9,545.9) |
+| Darro, upper | (633.1,498.0), (634.7,504.1), (636.6,510.6), (639.4,518.4) |
+| Darro, middle | (641.1,523.1), (643.7,528.0), (645.9,532.0) |
+| Darro, lower | (647.9,535.3), (653.0,542.3), (659.0,550.4), (661.1,553.0) |
+
+Verification on 3 December 2026 passed continuity and data validation, catalog identity checks, both builds, lint and 128 unit tests. Eighteen public and two internal browser checks passed on desktop Chromium and mobile WebKit. Clicking each of the four reviewed places in the local preview opened its dated record. The catalog contains 159 works and 187 audited associations, including 11 works for c. 1850. Mapped place totals in slider order are 4, 59, 5, 4 and 5.
+
+### Job 6d comparison and expansion
+
+The public map gained 38 place-period geometries. Each count below is a unique selectable place at that stop. A canal drawn in two disconnected reaches counts as one line. The 59 places at c. 1492 include the 58-feature reconstruction and the separate Horno del Vidrio excavation marker.
+
+| Stop | Before 6d | Points | Lines | Areas | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| c. 1100 | 4 | 4 | 6 | 3 | 13 |
+| c. 1492 | 59 | 17 | 24 | 18 | 59 |
+| c. 1550 | 5 | 12 | 1 | 2 | 15 |
+| c. 1800 | 4 | 6 | 2 | 4 | 12 |
+| c. 1850 | 5 | 10 | 2 | 4 | 16 |
+
+**What changed on the map**
+
+- **Zirid Granada.** Map 4 separates the citadel, Axares and the right-bank sector of the medina. Each has its own area. The river and irrigation traces follow the same reconstruction. The Tableros point marks the surviving southern abutment. The medieval name of the crossing and the bounds of the early bath remain open. [Martín Martín et al., map 4, p. 135, CC BY 4.0](https://doi.org/10.17561/at.27.9097) · [Tableros monument record](https://turismo.granada.org/es/monumento/fortaleza/puerta-tableros-puente-del-cadi)
+- **Morisco Granada.** The Corral del Carbón changes from a Nasrid funduq to the playhouse recorded after its sale in 1531. The area approximates the surviving central courtyard. At the imperial palace a point locates the courtyard foundations during construction. The new cathedral site, Royal Chapel, Baño del Nogal, Campo del Príncipe and two parish churches can be selected individually. [Patronato, Corral del Carbón](https://www.alhambra-patronato.es/descubrir/monumentos-andalusies/corral-del-carbon) · [Courtyard location, © OpenStreetMap contributors](https://www.openstreetmap.org/way/207379357)
+- **The two surveyed cities.** Dalmau and Contreras each supply an outline for the Alhambra precinct, a smaller footprint for the palace of Charles V, a line along the Genil and a crossing point for the Puente del Carbón. The cathedral apse is independently identifiable on both plans. On the 1853 plan, Del Cid’s numbered key also locates the Hospital Real, Puerta de Elvira, San Cristóbal, Lonja, Capilla Real and San Matías. The drawings generalize individual towers, wall breaks and roof bays. [Dalmau, 1796](https://www.bibliotecadigitaldeandalucia.es/catalogo/es/consulta/registro.do?id=1018955) · [Contreras, 1853, IGN fig. 12](https://www.ign.es/resources/acercaDe/libDigPub/Planimetria_Urbana_Granada.pdf#page=21) · [Del Cid, fig. 1.101](https://hdl.handle.net/10481/42149)
+- **Defensive continuity.** Elvira can be followed at all five stops. At c. 1100 the marker gives the approximate approach. At c. 1550 it identifies the fortified entrance before the barbicans came down. At c. 1800 it identifies the outer arch after the forecourt was levelled. The municipal survey dates the barbican demolition to 1612. [PGOM, entry 22, p. 127](https://www.granada.org/urbanismo.nsf/in/NUEVOPGOM/%24file/MEMORIA_ORDENACION_PGOM_08012024.pdf#page=128)
+
+**Reproducing the outlines.** The trace file records the source sheet, pixel frame, registration and vertices for each polygon and river or canal traced in this batch. The two later Alhambra traces use their respective city survey’s rotation and scale, translated to the centre of the imperial palace courtyard. The Genil uses the city alignment without that translation. The independent centre-city errors reported in 6c3 and 6c4 do not measure error at the Alhambra or the Genil. Use those outlines at city scale. [Trace observations](../data/reconstruction/job-6d-traces.json) · [Palace courtyard control, © OpenStreetMap contributors](https://www.openstreetmap.org/way/86505608)
+
+**What remains to map.** All 272 register entries across 82 places have a disposition. In 151 comparisons the audited catalog has no dated attestation for that place and stop. Another 20 have historical evidence but insufficient spatial evidence for a shape. Twenty-seven c. 1550 candidate geometries remain in specialist review. The register also records 18 phase exclusions, 53 approved geometries and three parcel reference points. These counts describe the continuity review. The original c. 1492 reconstruction is inventoried separately.
+
+| Stop | No dated attestation | Extent unresolved | Candidate in review | Examples of outstanding decisions |
+| --- | ---: | ---: | ---: | --- |
+| c. 1100 | 30 | 5 | 0 | Date the Bañuelo foundation and bound Garnata al-Yahud. Locate the early Elvira road and the Axares and lower-medina wall sections. |
+| c. 1492 | 0 | 1 | 0 | Establish the edges of Bib-Rambla before the documented enlargement. |
+| c. 1550 | 26 | 12 | 27 | Register the frontages of Bib-Rambla, the limits of the potters’ quarter and the Generalife terraces. Each private variant retains its audit and decision. |
+| c. 1800 | 48 | 1 | 0 | Establish which part of the Molinos gate was standing at this stop. |
+| c. 1850 | 47 | 1 | 0 | Locate the remaining Maristán fabric during the demolition sequence. |
+
+Each deferred entry names a next source and the spatial question it must answer. The source ledger now has 159 works and 199 audited associations. [Continuity register](../data/research/continuity-register.json) · [Source ledger](../data/research/source-coverage.json)
+
+**Visual comparison.** The city screenshots use centre (−3.5926, 37.1774), zoom 14.15. The neighborhood screenshots use (−3.5989, 37.1756), zoom 16. Both use a 1440 × 900 viewport. The series show the three Zirid areas and, at the same neighbourhood scale, the transition from the playhouse courtyard to the later surveyed market blocks. The basemap credits appear on each frame. Run `node scripts/compare-period-maps.mjs` to capture all ten original frames and the selectable place IDs, geometry types and labels reported by MapLibre. [City comparison](qa/6d/city.jpg) · [Neighborhood comparison](qa/6d/neighborhood.jpg)
+
+**Visitor checks.** Desktop Chromium and mobile WebKit exercised the slider, search and drawer in Spanish and English. The Bibarrambla gate retains its location between c. 1550 and c. 1800. The palace of Charles V changes from a construction-site point to Dalmau’s surveyed footprint and restores its earlier title on the return trip. Public layer counts were reconciled against the data at every stop. [Browser checks](../e2e/public-period-states.spec.ts)
+
+Local verification on 3 December 2026 passed both builds, the catalog and continuity checks, lint and all 129 unit tests. The final public build passed its layer reconciliation in both browsers. Seven internal browser checks passed and the suite skipped its three desktop-only cases on mobile WebKit.
+
 ### Handoff
 
 | Date | State | Evidence |
@@ -318,3 +524,10 @@ To repeat the reconciliation, run `npm run build` followed by `npm run sources:r
 | 3 December 2026 | 5a · Complete | [Automated release checks](#job-5a-automated-release-checks) passed for both builds on the working tree based on `0b20f1e`. Next is 5b, the bilingual walkthrough and accessibility review. |
 | 3 December 2026 | 5b · Complete | [Bilingual walkthroughs and accessibility](#job-5b-bilingual-walkthroughs-and-accessibility) passed on the local release build. Next is 5c, deployment and live verification. |
 | 3 December 2026 | 5c · Complete | [Public release](#job-5c-public-release) at `4cc99b3`. All 16 live checks passed. The five-stop breadth milestone is complete. |
+| 3 December 2026 | 6a · Complete | [Continuity register and spatial batches](#job-6a-continuity-register). Verified 232 baseline comparisons, 263 total entries and all 39 internal candidate variants. Next is 6b, loading approved shapes by stop. |
+| 3 December 2026 | 6b · Complete locally | [Public period states and verification](#job-6b-public-period-states). Next is 6c1, the c. 1100 wall, Monaita, Aynadamar and Placeta batch. |
+| 3 December 2026 | 6c1 · Complete locally | [Four c. 1100 geometry decisions and tracing evidence](#job-6c1-first-c-1100-geometry). Next is 6c2, the first c. 1550 spatial batch. |
+| 3 December 2026 | 6c2 · Complete locally | [Four c. 1550 decisions and geometry provenance](#job-6c2-first-c-1550-geometry). Next is 6c3, the c. 1800 spatial batch. |
+| 3 December 2026 | 6c3 · Complete locally | [Four c. 1800 decisions and local survey alignment](#job-6c3-first-c-1800-geometry). Next is 6c4, the c. 1850 comparison. |
+| 3 December 2026 | 6c4 · Complete locally | [Four c. 1850 decisions and local survey alignment](#job-6c4-first-c-1850-geometry). Next is 6d, comparison and expansion across the five stops. |
+| 3 December 2026 | 6d · Complete locally | [All five stops compared, 38 new geometries, reviewed register and remaining shape decisions](#job-6d-comparison-and-expansion). |

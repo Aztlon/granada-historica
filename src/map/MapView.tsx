@@ -172,6 +172,7 @@ const allFilters = (...filters: ExpressionSpecification[]): ExpressionSpecificat
 
 interface MapViewProps {
   featureCollection: AtlasMapCollection
+  periodId: string
   historicalVisible: boolean
   historicalOpacity: number
   modernVisible: boolean
@@ -194,6 +195,7 @@ setWorkerUrl(workerUrl)
 
 export function MapView({
   featureCollection,
+  periodId,
   historicalVisible,
   historicalOpacity,
   modernVisible,
@@ -247,15 +249,21 @@ export function MapView({
 
   const renderedData = useMemo<FeatureCollection>(() => ({
     type: 'FeatureCollection',
-    features: featureCollection.features.map(feature => ({
-      type: feature.type,
-      id: feature.id,
-      geometry: feature.geometry,
-      properties: {
+    features: featureCollection.features.flatMap((feature): Feature[] => {
+      const properties = {
         id: feature.id, name: feature.properties.name, category: feature.properties.category,
         subtype: feature.properties.subtype, confidence_location: feature.properties.confidence.location,
-      },
-    })) as Feature[],
+      }
+      const covered = feature.properties.covered_parts
+      if (covered && feature.geometry.type === 'MultiLineString') {
+        return feature.geometry.coordinates.map((coordinates, index) => ({
+          type: 'Feature', id: feature.id + '/' + index,
+          geometry: { type: 'LineString', coordinates },
+          properties: { ...properties, covered: covered.includes(index), secondary_part: index > 0 },
+        }))
+      }
+      return [{ type: 'Feature', id: feature.id, geometry: feature.geometry, properties }]
+    }),
   }), [featureCollection])
   const areaLabelData = useMemo(() => buildAreaLabelCollection(renderedData), [renderedData])
   const getInitialSources = useEffectEvent(() => ({
@@ -397,11 +405,17 @@ export function MapView({
     )
   }, [historicalOpacity, historicalVisible, modernStrength, modernVisible, selectedFeatureId, visibleCategories])
 
+  const focusRequest = useRef<{ id: string | null; period: string; pending: boolean } | null>(null)
   useEffect(() => {
+    const previous = focusRequest.current
+    // Keep the camera when comparing the same place. An initial internal deep link
+    // can acquire its geometry after the map and its research chunk finish loading.
+    const requested = previous?.id !== selectedFeatureId || (previous.period === periodId && previous.pending)
+    const mapped = featureCollection.features.some(f => f.id === selectedFeatureId)
+    focusRequest.current = { id: selectedFeatureId, period: periodId, pending: Boolean(selectedFeatureId && requested && !mapped) }
     const map = mapRef.current
-    if (!map?.getSource(SOURCE_ID) || !selectedFeatureId) return
-    focusFeature(map, featureCollection, selectedFeatureId)
-  }, [featureCollection, selectedFeatureId])
+    if (requested && mapped && map?.getSource(SOURCE_ID)) focusFeature(map, featureCollection, selectedFeatureId)
+  }, [featureCollection, periodId, selectedFeatureId])
 
   useEffect(() => {
     const map = mapRef.current
@@ -796,7 +810,7 @@ function addHistoricalLayers(map: Map) {
     type: 'line',
     source: SOURCE_ID,
     filter: allFilters(geometryFilter('LineString'), ['==', ['get', 'id'], '']),
-    paint: { 'line-color': '#a73249', 'line-width': 7, 'line-opacity': 0.88 },
+    paint: { 'line-color': ['case', ['==', ['get', 'covered'], true], '#6b4888', '#a73249'], 'line-width': 7, 'line-opacity': 0.88 },
   })
   map.addLayer({
     id: 'historical-selection-point',
@@ -861,7 +875,7 @@ function addHistoricalLabels(map: Map) {
       [
         'in',
         ['get', 'subtype'],
-        ['literal', ['urban_sector', 'palatine_city', 'palatine_estate']],
+        ['literal', ['urban_sector', 'palatine_city', 'palatine_estate', 'cultivated_land']],
       ],
     ),
     layout: {
@@ -1023,7 +1037,7 @@ function addConfidenceLine(map: Map, confidence: Confidence, dasharray: number[]
     filter: allFilters(geometryFilter('LineString'), confidenceFilter(confidence)),
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: {
-      'line-color': CATEGORY_COLOR,
+      'line-color': ['case', ['==', ['get', 'covered'], true], '#6b4888', CATEGORY_COLOR],
       'line-width': confidence === 'secure' ? 4 : 3.5,
       'line-opacity': confidence === 'disputed' ? 0.75 : 0.94,
       ...(dasharray.length > 0 ? { 'line-dasharray': dasharray } : {}),
@@ -1137,7 +1151,7 @@ function applyMapState(
       [
         'in',
         ['get', 'subtype'],
-        ['literal', ['urban_sector', 'palatine_city', 'palatine_estate']],
+        ['literal', ['urban_sector', 'palatine_city', 'palatine_estate', 'cultivated_land']],
       ],
       categories,
     ),
@@ -1185,7 +1199,7 @@ function applyMapState(
 
   const selected = selectedFeatureId ?? ''
   const selectedFilter: ExpressionSpecification = ['==', ['get', 'id'], selected]
-  map.setFilter('keykeeper-route', allFilters(geometryFilter('LineString'), categories, selectedFilter))
+  map.setFilter('keykeeper-route', allFilters(geometryFilter('LineString'), categories, selectedFilter, ['!=', ['get', 'secondary_part'], true]))
   map.setFilter('keykeeper-place', allFilters(['!=', ['geometry-type'], 'LineString'], categories, selectedFilter))
   map.setPaintProperty('keykeeper-route', 'icon-opacity', historicalOpacity)
   map.setPaintProperty('keykeeper-place', 'icon-opacity', historicalOpacity)

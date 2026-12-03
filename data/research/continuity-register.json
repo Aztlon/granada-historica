@@ -1,0 +1,3261 @@
+{
+  "spatial_batches": {
+    "6c1": {
+      "period_id": "c1100",
+      "place_ids": [
+        "walls.alcazaba-qadima-inner",
+        "gate.monaita",
+        "water.acequia-aynadamar",
+        "site.placeta-escuelas-1"
+      ]
+    },
+    "6c2": {
+      "period_id": "c1550",
+      "place_ids": [
+        "water.acequia-real-alhambra",
+        "religious.medina-great-mosque",
+        "royal.alhambra",
+        "religious.madraza-yusufiyya"
+      ]
+    },
+    "6c3": {
+      "period_id": "c1800",
+      "place_ids": [
+        "water.darro",
+        "urban.plaza-bib-rambla",
+        "gate.bib-rambla",
+        "commerce.alcaiceria"
+      ]
+    },
+    "6c4": {
+      "period_id": "c1850",
+      "place_ids": [
+        "water.darro",
+        "urban.plaza-bib-rambla",
+        "gate.bib-rambla",
+        "commerce.alcaiceria"
+      ]
+    }
+  },
+  "places": {
+    "land.huertas-san-anton": {
+      "origin": "additional_place",
+      "periods": {
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "In 1853 Contreras shows cultivated plots beyond San Antón. The 1835 land regulations place the start of the farming district of Jaragüí Alto on that street. The polygon outlines a group of market gardens near the later Calle Alhamar. The map label is descriptive and the full district boundary remains uncertain. The 157-house project was approved in 1925. The first residents moved in late in 1928 and the city named the neighborhood Fígares in 1929.",
+          "extent_note": "Partial agricultural area on the 1853 sheet.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.garcia-pulido-catastros-2016",
+            "source.granada-pgom-urban-history",
+            "source.hidalgo-elites-2019"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "next_source_id": "source.garcia-pulido-catastros-2016",
+          "question": "Which survey fixes the plot boundaries and the division between neighboring pagos?"
+        }
+      }
+    },
+    "bridge.cadi": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "uncertain",
+          "extent": "approved_geometry",
+          "finding": "The point locates the surviving south-bank abutment. The Zirid attribution of the river defence and its disputed identification as the Cadí bridge are separate questions.",
+          "finding_source_id": "source.granada-tableros-cadi",
+          "audited_source_ids": [
+            "source.granada-tableros-cadi",
+            "source.alhambra-banuelo",
+            "source.ujaen-water-route-2025"
+          ],
+          "next_source_id": "source.granada-tableros-cadi",
+          "question": "Can a second abutment be located and independently dated to reconstruct the span?"
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.granada-tableros-cadi",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the surviving south-bank abutment separately from evidence for the lost span or a functioning crossing."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the surviving south-bank abutment separately from evidence for the lost span or a functioning crossing."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the surviving south-bank abutment separately from evidence for the lost span or a functioning crossing."
+        }
+      }
+    },
+    "bridge.carbon": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The bridge belongs to the fourteenth-century Nasrid phase.",
+          "finding_source_id": "source.ugr-puente-carbon",
+          "next_source_id": "source.ugr-puente-carbon",
+          "question": "Keep this phase separate from any separately attested early site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The New Bridge, known after the conquest as Carbón Bridge, linked the Zacatín to the funduq on the opposite bank. The line shows the probable crossing axis opposite the entrance. The deck length and the ends of the abutments around 1550 remain uncertain.",
+          "audited_source_ids": [
+            "source.galera-zacatin-1999",
+            "source.ugr-puente-carbon"
+          ],
+          "candidate_variant_id": "c1550.bridge.carbon",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.galera-zacatin-1999",
+          "question": "Can a registered excavation plan fix both abutments and the deck span?",
+          "extent_note": "Public geometry limited to the documented crossing axis.",
+          "finding_source_id": "source.galera-zacatin-1999"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Can both banks and the abutments be registered to establish the width of the crossing?",
+          "finding": "The gap between open river reaches on the 1796 plan locates the crossing. The point marks its approximate centre. Width and abutments require a larger-scale plan.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can both banks and the abutments be registered to establish the width of the crossing?",
+          "finding": "The gap between open river reaches on the 1853 plan locates the crossing. The point marks its approximate centre. Width and abutments require a larger-scale plan.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853"
+          ]
+        }
+      }
+    },
+    "burial.fajjarin-assal": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.junta-porteria-santo-domingo-2012",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Separate dated graves from the reconstructed cemetery edge."
+        },
+        "c1550": {
+          "existence": "replaced",
+          "extent": "phase_inapplicable",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.junta-belen-2008",
+          "question": "Which dated deeds or excavation phases establish individual successor plots by 1550?",
+          "extent_note": "The active cemetery had closed. Later plots have no dated outline for 1540–1560.",
+          "finding": "By about 1550 the al-Assal cemetery had fallen out of use. Following the 1501 ban on Muslim burials, the council agreed in 1513 to settle the former cemetery grounds. At Belén 3, thirteen graves survived under later deposits. The extent of occupied plots around 1550 remains unknown.",
+          "finding_source_id": "source.junta-porteria-santo-domingo-2012",
+          "audited_source_ids": [
+            "source.junta-porteria-santo-domingo-2012",
+            "source.junta-belen-2008"
+          ]
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate dated graves from the reconstructed cemetery edge."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate dated graves from the reconstructed cemetery edge."
+        }
+      }
+    },
+    "civic.hospital-real": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The hospital admitted patients in 1526. The frieze dates completion of the Chapel Courtyard to 1536. The probable outline follows the open space between the surviving galleries. The extent of work in the other courts around 1550 remains uncertain.",
+          "audited_source_ids": [
+            "source.granada-hospital-real",
+            "source.ugr-patio-capilla-2023"
+          ],
+          "candidate_variant_id": "c1550.civic.hospital-real",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.ugr-patio-capilla-2023",
+          "question": "Which building accounts locate work in the other courts after the 1549 fire?",
+          "extent_note": "Cloister beside the hospital chapel. The extent of work in the other courts around 1550 remains uncertain.",
+          "finding_source_id": "source.ugr-patio-capilla-2023"
+        },
+        "c1850": {
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which courtyard and wing boundaries can be identified on the dated survey?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Del Cid identifies this building as number 08 in her reading of the 1853 plan. The point locates the building identified in that key.",
+          "finding_source_id": "source.del-cid-cartografia",
+          "audited_source_ids": [
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "civic.lonja-mercaderes": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The city council commissioned the exchange in 1518. The line follows the probable frontage of the trading arcade on Calle Oficios. The upper floor served the Royal Chapel.",
+          "audited_source_ids": [
+            "source.granada-lonja-mercaderes"
+          ],
+          "candidate_variant_id": "c1550.civic.lonja-mercaderes",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.granada-lonja-mercaderes",
+          "question": "Can a measured early plan fix the depth of the trading floor?",
+          "extent_note": "The alignment of the street-facing ground-floor arcade.",
+          "finding_source_id": "source.granada-lonja-mercaderes"
+        },
+        "c1850": {
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Can the survey distinguish the limits of the Lonja from the adjoining chapel?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Del Cid identifies this building as number 44 in her reading of the 1853 plan. The point locates the building identified in that key.",
+          "finding_source_id": "source.del-cid-cartografia",
+          "audited_source_ids": [
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "civic.maristan": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "Muhammad V founded the hospital in the fourteenth century.",
+          "finding_source_id": "source.alhambra-maristan",
+          "next_source_id": "source.alhambra-maristan",
+          "question": "Keep this phase separate from any separately attested early site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The mint occupied the Maristán from 1497. The probable outline follows the inherited 26.16 × 15 m courtyard. Excavation located furnaces on its eastern flank. The workshop layout around 1550 remains uncertain.",
+          "audited_source_ids": [
+            "source.alhambra-maristan",
+            "source.alhambra-maristan-mint-2023",
+            "source.salmeron-maristan-2023"
+          ],
+          "candidate_variant_id": "c1550.civic.maristan",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.salmeron-maristan-2023",
+          "question": "Which dated mint survey locates the workshops in use around 1550?",
+          "extent_note": "Former hospital courtyard used by the mint. The workshop layout around 1550 remains uncertain.",
+          "finding_source_id": "source.salmeron-maristan-2023"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the hospital plot, mint and surviving fabric through its demolition sequence."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The north and west wings were demolished in 1843. Part of the south range survived where it met neighbouring houses and was incorporated into housing.",
+          "finding_source_id": "source.patronato-maristan-recorrido-2022",
+          "audited_source_ids": ["source.alhambra-maristan-mint-2023", "source.amgr-cartografia-9-1853", "source.patronato-maristan-recorrido-2022"],
+          "next_source_id": "source.alhambra-maristan-mint-2023",
+          "question": "Can the eastern fabric and additions at the courtyard corners be delimited for the years immediately after demolition?",
+          "extent_note": "Probable outline of the south range only. Contreras locates the block. The published demolition sequence identifies the surviving wing."
+        }
+      }
+    },
+    "civic.real-chancilleria": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The main courtyard dates to around 1540. The probable outline follows the open court behind the Plaza Nueva entrance. The design for the present façade facing the square dates to 1587.",
+          "audited_source_ids": [
+            "source.granada-chancilleria"
+          ],
+          "candidate_variant_id": "c1550.civic.real-chancilleria",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.granada-chancilleria",
+          "question": "Which dated floor plan locates the courtrooms in use around 1550?",
+          "extent_note": "The open court bounded by the surviving galleries.",
+          "finding_source_id": "source.granada-chancilleria"
+        }
+      }
+    },
+    "civic.university-curia": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The 1535 accounts document paving the courtyard. The university moved here in 1538 and stayed until 1769. The probable outline follows the college courtyard in the present ecclesiastical Curia.",
+          "audited_source_ids": [
+            "source.ugr-old-university-building-1975",
+            "source.ugr-history-timeline"
+          ],
+          "candidate_variant_id": "c1550.civic.university-curia",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.ugr-old-university-building-1975",
+          "question": "Can a measured period plan distinguish the college rooms from the teaching rooms?",
+          "extent_note": "The open court bounded by the surviving galleries.",
+          "finding_source_id": "source.ugr-old-university-building-1975"
+        }
+      }
+    },
+    "commerce.alcaiceria": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-alcaiceria",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the market fronts before drawing the perimeter of the shops."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.porras-protocolos-1544-1551",
+          "question": "Can the sixteenth-century shop abuttals be tied to a measured doorway or parcel?",
+          "extent_note": "The polygon marks a probable shop sector between Bib-Rambla, the Sagrario site and the Zacatín.",
+          "finding": "Deeds from 1544–1551 place a silk shop beside the customs office and other shops at the market gates. The polygon marks a probable shop sector between Bib-Rambla, the Sagrario site and the Zacatín. The recorded neighbours do not locate individual parcels on the map.",
+          "finding_source_id": "source.porras-protocolos-1544-1551",
+          "audited_source_ids": [
+            "source.porras-protocolos-1544-1551",
+            "source.tabula-alcaiceria-2008"
+          ]
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The pre-fire market plan identifies the market blocks facing the square on the 1796 engraving.",
+          "finding_source_id": "source.tabula-alcaiceria-2008",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796",
+            "source.tabula-alcaiceria-2008"
+          ],
+          "extent_note": "The polygon covers only the sector between the plaza and the transverse lane beside the Sagrario.",
+          "next_source_id": "source.tabula-alcaiceria-2008",
+          "question": "Which additional blocks can be matched to the eighteenth-century market plans?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "extent_note": "The generalised polygon covers the rebuilt sector on the plaza side of the cross street on the 1853 sheet.",
+          "finding": "The municipal study records the 1843 fire and rebuilding of the market.",
+          "finding_source_id": "source.granada-centre-plan",
+          "audited_source_ids": [
+            "source.granada-centre-plan",
+            "source.amgr-cartografia-9-1853"
+          ],
+          "public_reference_source_id": "source.granada-centre-plan",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which shops and perimeter walls can be tied to the rebuilding plans?"
+        }
+      }
+    },
+    "commerce.corral-carbon": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The funduq was built in the first half of the fourteenth century.",
+          "finding_source_id": "source.alhambra-corral-carbon",
+          "next_source_id": "source.alhambra-corral-carbon",
+          "question": "Keep this phase separate from any separately attested early site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The Patronato dates the conversion to a playhouse after the 1531 sale. The area approximates the surviving central courtyard. The arrangement of its stage and galleries in 1550 remains open.",
+          "audited_source_ids": [
+            "source.alhambra-corral-carbon",
+            "source.ugr-puente-carbon"
+          ],
+          "candidate_variant_id": "c1550.commerce.corral-carbon",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.alhambra-corral-carbon",
+          "question": "Can an early measured plan locate the galleries and stage around the courtyard?",
+          "finding_source_id": "source.alhambra-corral-carbon"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the open courtyard from the occupied ranges around it."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the open courtyard from the occupied ranges around it."
+        }
+      }
+    },
+    "gate.alfajjarin": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.junta-cuesta-pescado-2023",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.junta-aguado-2009",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        }
+      }
+    },
+    "gate.alhambra-arms": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The Arms Gate dates to the thirteenth century.",
+          "finding_source_id": "source.alhambra-arms-gate",
+          "next_source_id": "source.alhambra-arms-gate",
+          "question": "Keep this phase separate from any separately attested early site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The opening of the Cart Gate around 1532 reduced the importance of the Arms entrance. The line follows the probable bent passage inside the surviving tower. The uphill route from Granada around 1550 remains uncertain.",
+          "candidate_variant_id": "c1550.gate.alhambra-arms",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.vilchez-foso-alhambra-2011",
+          "question": "Which dated survey locates the approach to the tower around 1550?",
+          "extent_note": "Entrance to the Alcazaba. The uphill route from Granada around 1550 remains uncertain.",
+          "finding_source_id": "source.vilchez-foso-alhambra-2011",
+          "audited_source_ids": [
+            "source.alhambra-arms-gate",
+            "source.vilchez-foso-alhambra-2011"
+          ]
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        }
+      }
+    },
+    "gate.alhambra-arrabal": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.alhambra-gates",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Separate the older gate opening from the later artillery bastion at Los Picos."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.alhambra-arrabal-study-2022"
+          ],
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.alhambra-arrabal-study-2022",
+          "question": "Can a surveyed threshold refine the figure 12 registration?",
+          "extent_note": "Probable position of inner opening only.",
+          "finding": "The line marks the probable position of the inner Nasrid opening beside the Torre de los Picos. Around 1550 it led into an enclosure protected by the bastion built in 1492–1495. The Puerta de Hierro was the outer exit towards the Generalife.",
+          "finding_source_id": "source.alhambra-arrabal-study-2022"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate the older gate opening from the later artillery bastion at Los Picos."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate the older gate opening from the later artillery bastion at Los Picos."
+        }
+      }
+    },
+    "gate.alhambra-justice": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The monumental gate was built under Yusuf I in 1348.",
+          "finding_source_id": "source.alhambra-gates",
+          "next_source_id": "source.alhambra-gates",
+          "question": "Keep this phase separate from any separately attested early site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The gatehouse built in 1348 still admitted visitors to the Alhambra through a double bend. The Catholic Monarchs ordered the installation of the Virgin and Child. The probable outline follows the surviving outer walls. Residents requested the altarpiece at the exit in 1588.",
+          "candidate_variant_id": "c1550.gate.alhambra-justice",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.patronato-justice-gate",
+          "question": "Can a dated plan register the interior bends and forecourt independently?",
+          "extent_note": "Double-bend entrance to the fortress. Can a dated plan register the interior bends and forecourt independently?",
+          "finding_source_id": "source.patronato-justice-gate",
+          "audited_source_ids": [
+            "source.jimenez-tienza-pilar-2004",
+            "source.patronato-justice-gate"
+          ]
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which measured plan locates the 1853 ramp and internal turns?",
+          "extent_note": "The probable passage is located at the surviving gatehouse.",
+          "finding": "Key 89 identifies the Justice Gate tower on the southern approach. The probable passage is located at the surviving gatehouse. The drawing leaves its internal turns unresolved.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "gate.alhambra-seven-floors": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.alhambra-gates",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Date each tower and the surviving or demolished passage before drawing its ground plan."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Bab al-Gudur connected the upper medina with the exterior. An artillery bastion stood in front of it in the Christian period. The line approximates the approach to the opening from the medina. The explosion of 1812 and twentieth-century reconstruction limit the precision of the interior route.",
+          "candidate_variant_id": "c1550.gate.alhambra-seven-floors",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.vilchez-foso-alhambra-2011",
+          "question": "Can a registered pre-1812 plan fix the sixteenth-century turn and bastion entrance?",
+          "extent_note": "Passage between the upper medina and the south gate. The explosion of 1812 and twentieth-century reconstruction limit the precision of the interior route.",
+          "finding_source_id": "source.patronato-siete-suelos",
+          "audited_source_ids": [
+            "source.patronato-siete-suelos",
+            "source.vilchez-foso-alhambra-2011"
+          ]
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Date each tower and the surviving or demolished passage before drawing its ground plan."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Date each tower and the surviving or demolished passage before drawing its ground plan."
+        }
+      }
+    },
+    "gate.bib-rambla": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.alhambra-bib-rambla-gate",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Locate the original street opening independently of the reassembled arch."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The point locates the gate beside the square at Salamanca and Arco de las Orejas. The later demolition record distinguishes its original site from the relocated arch.",
+          "finding_source_id": "source.alhambra-bib-rambla-gate",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.alhambra-bib-rambla-gate",
+          "question": "Can the width of the gate be measured on a contemporary survey of the original site?",
+          "audited_source_ids": [
+            "source.alhambra-bib-rambla-gate"
+          ]
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "extent_note": "The Patronato fixes the original junction. The 1796 sheet resolves the plaza approaches at block scale.",
+          "finding": "The gate remained at its original site until its nineteenth-century dismantling (1873–1884).",
+          "finding_source_id": "source.alhambra-bib-rambla-gate",
+          "audited_source_ids": [
+            "source.alhambra-bib-rambla-gate",
+            "source.dalmau-ribera-1796"
+          ],
+          "next_source_id": "source.alhambra-bib-rambla-gate",
+          "question": "Can the excavation plan or a measured elevation establish the width of the arch in 1796?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "extent_note": "The 1853 reproduction resolves the approaches to the square only. Keep the original junction point located by the Patronato.",
+          "finding": "The gate remained at its original site until its nineteenth-century dismantling (1873–1884).",
+          "finding_source_id": "source.alhambra-bib-rambla-gate",
+          "audited_source_ids": [
+            "source.alhambra-bib-rambla-gate"
+          ],
+          "next_source_id": "source.alhambra-bib-rambla-gate",
+          "question": "Can the excavation or a surveyed elevation locate the arch jambs before dismantling?"
+        }
+      }
+    },
+    "gate.elvira": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The municipal survey dates the entrance to the eleventh century. The point approximates its site near Calle Elvira. The surviving outer arch belongs to the later Nasrid enlargement.",
+          "finding_source_id": "source.granada-elvira-gate",
+          "audited_source_ids": [
+            "source.granada-elvira-gate"
+          ],
+          "next_source_id": "source.granada-elvira-gate",
+          "question": "Can a phased plan separate the earlier entrance, outer arch and barbicans at this stop?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The fortified gate still had its outer defences. The point marks the entrance arch. The municipal survey dates demolition of the barbicans to 1612.",
+          "candidate_variant_id": "c1550.gate.elvira",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.granada-elvira-gate",
+          "question": "Can a phased plan separate the earlier entrance, outer arch and barbicans at this stop?",
+          "finding_source_id": "source.granada-elvira-gate",
+          "audited_source_ids": [
+            "source.granada-elvira-gate"
+          ]
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.granada-elvira-gate",
+          "question": "Can a phased plan separate the earlier entrance, outer arch and barbicans at this stop?",
+          "finding": "After the barbicans came down in 1612, the forecourt was levelled and houses were built against the wall. The point locates the outer arch before the losses during the French occupation.",
+          "finding_source_id": "source.granada-elvira-gate",
+          "audited_source_ids": [
+            "source.granada-elvira-gate"
+          ]
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Can a phased plan separate the earlier entrance, outer arch and barbicans at this stop?",
+          "finding": "Del Cid identifies this building as number 13 in her reading of the 1853 plan. The point locates the building identified in that key.",
+          "finding_source_id": "source.del-cid-cartografia",
+          "audited_source_ids": [
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "gate.fajalauza": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-pepri-islamic-city",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The gate linked the Albaicín with the potteries outside the walls, documented from 1517. The line approximates the approach to the north opening from Cruz de Piedra. An earlier bent passage has been proposed. The San Antonio chapel and restorations came later. The interior turn in 1550 remains untraced.",
+          "audited_source_ids": [
+            "source.agencia-fajalauza",
+            "source.granada-fajalauza",
+            "source.junta-fajalauza-2008"
+          ],
+          "candidate_variant_id": "c1550.gate.fajalauza",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.agencia-fajalauza",
+          "question": "Can a pre-alteration plan establish the inner turn and both jamb positions in 1550?",
+          "extent_note": "Approach from the extramural potteries. The interior turn in 1550 remains untraced.",
+          "finding_source_id": "source.agencia-fajalauza"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can a measured elevation date the form of the opening in 1796?",
+          "extent_note": "The point marks the probable passage at the surviving gate site.",
+          "finding": "On the 1796 engraving the road crosses the wall beside cultivated plots. The point marks the probable passage at the surviving gate site. The arch opening remains unmeasured.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        }
+      }
+    },
+    "gate.guadix": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-albaicin-wall-route",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.granada-albaicin-wall-route",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        }
+      }
+    },
+    "gate.mawrur": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.junta-aguado-2009",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.granada-mauror-gate",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        }
+      }
+    },
+    "gate.molinos": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.junta-hoteles-belen-2020",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Locate the opening relative to the dated demolition and subsequent street widening."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.junta-hoteles-belen-2020",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Locate the opening relative to the dated demolition and subsequent street widening."
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Remains survived at the foot of the Vistillas until 1833. The 1796 engraving shows the road approaching this junction.",
+          "finding_source_id": "source.junta-hoteles-belen-2020",
+          "audited_source_ids": ["source.dalmau-ribera-1796", "source.junta-hoteles-belen-2020"],
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Does a measured pre-demolition drawing locate the jambs or establish the width of the surviving opening?",
+          "extent_note": "The approximate line covers the final 84 m of the Vistillas approach to Escoriaza. The outline of the gate remains unknown."
+        },
+        "c1850": {
+          "existence": "removed",
+          "extent": "phase_inapplicable",
+          "finding": "The Molinos gate was definitively demolished in 1833.",
+          "finding_source_id": "source.junta-hoteles-belen-2020",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Distinguish the former site from any contemporary surviving fragments."
+        }
+      }
+    },
+    "gate.monaita": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "extent_note": "The public period state reuses the verified point at surviving masonry. The approach and returns require separate review.",
+          "finding": "The gate served the early enclosure. Later alterations changed its access.",
+          "finding_source_id": "source.granada-monaita",
+          "audited_source_ids": [
+            "source.granada-ziri-wall",
+            "source.granada-elvira-gate",
+            "source.granada-pgom-muralla-ziri",
+            "source.junta-monaita-wall-2000",
+            "source.granada-monaita"
+          ],
+          "public_reference_source_id": "source.granada-monaita",
+          "next_source_id": "source.granada-monaita",
+          "question": "Identify the early gate and returns on the excavation plan before outlining the approach."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Abû Irmeis measured a three-metre opening in the outer arch. The line locates its probable threshold at the entrance to the vaulted passage. Mármol mentions the gate late in the sixteenth century. The uphill approach and the inner exit around 1550 remain uncertain.",
+          "candidate_variant_id": "c1550.gate.monaita",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.irmeis-monaita-2001",
+          "question": "Can the excavated ramp and inner exit be located and dated specifically to the mid-sixteenth century?",
+          "extent_note": "Entrance to the citadel enclosure. The uphill approach and the inner exit around 1550 remain uncertain.",
+          "finding_source_id": "source.irmeis-monaita-2001",
+          "audited_source_ids": [
+            "source.irmeis-monaita-2001"
+          ]
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        }
+      }
+    },
+    "gate.pescado": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.junta-cuesta-pescado-2023",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.junta-cuesta-pescado-2023",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the original opening and date the adjoining towers or street approach."
+        }
+      }
+    },
+    "gate.puerta-granadas": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Machuca designed the gate and laid its foundations in 1545–1548 on the wall line. The point marks the works at the top of Cuesta de Gomérez. Their height around 1550 is unknown. Juan de Orea carved the arms in 1552, and the gate was completed in the 1590s.",
+          "audited_source_ids": [
+            "source.alhambra-puerta-granadas-study",
+            "source.granada-puerta-granadas",
+            "source.vilchez-bab-jandaq"
+          ],
+          "candidate_variant_id": "c1550.gate.puerta-granadas",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.alhambra-puerta-granadas-study",
+          "question": "Can a phased excavation plan establish the foundation perimeter and the masonry standing by 1550?",
+          "extent_note": "Construction of the ceremonial entrance. Can a phased excavation plan establish the foundation perimeter and the masonry standing by 1550?",
+          "finding_source_id": "source.alhambra-puerta-granadas-study"
+        }
+      }
+    },
+    "quarter.albayyazin": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Distinguish the named suburb from the later parish limits."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "deferred_sensitive_spatial_claim",
+          "next_source_id": "source.ugr-urban-transformation",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Distinguish the named suburb from the later parish limits."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the named suburb from the later parish limits."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the named suburb from the later parish limits."
+        }
+      }
+    },
+    "quarter.alcazaba-qadima": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The outline follows the enclosure labelled Alcazaba de Granada in the eleventh-century reconstruction. The bends generalize the hillside and walls at city scale.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.granada-pgom-urban-history",
+            "source.ujaen-water-route-2025"
+          ],
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Which stretches of the reconstructed enclosure can be checked against dated standing fabric?"
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.granada-pepri-islamic-city",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify the occupation or enclosure edges contemporary with this stop."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the occupation or enclosure edges contemporary with this stop."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the occupation or enclosure edges contemporary with this stop."
+        }
+      }
+    },
+    "quarter.alfajjarin": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-centre-plan",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Separate the documented pottery sites from the limits of the potters’ quarter."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.alhambra-casa-girones-2018",
+            "source.garrido-alfareros-2024"
+          ],
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.garrido-alfareros-2024",
+          "question": "Can an excavation plan locate the kiln walls within each plot or identify another active workshop between them?",
+          "extent_note": "Two separate modern plot locators. The kilns and historical property lines are untraced.",
+          "finding": "The Jarrería and Salvador pottery sites have production phases spanning the mid-sixteenth century.",
+          "finding_source_id": "source.garrido-alfareros-2024"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate the documented pottery sites from the limits of the potters’ quarter."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property or street registers refine the edges around Campo del Príncipe?",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "finding": "A property record from 1830–1846 locates a house in Realejo Alto on the corner of Molinos, in San Cecilio parish. Santo Domingo, Campo del Príncipe and the blocks linking them can be identified on the 1853 plan. The polygon approximates the core of the neighborhood that succeeded the potters’ quarter. Its extent had changed since the Nasrid period.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.amgr-realejo-molinos",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-realejo-molinos"
+        }
+      }
+    },
+    "quarter.antequeruela": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The named quarter is associated with settlement after 1410.",
+          "finding_source_id": "source.granada-centre-plan",
+          "next_source_id": "source.granada-centre-plan",
+          "question": "Identify any independently attested earlier quarter under its own identity."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.granada-centre-plan",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Locate the settled sector separately from the parish and the wider Realejo."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Locate the settled sector separately from the parish and the wider Realejo."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which property or street registers refine the edges around Campo del Príncipe?",
+          "extent_note": "Approximate occupied core on the 1853 plan.",
+          "finding": "An 1849 report records unsafe houses in the lanes of Antequeruela and a fallen wall at Calle de Montero and Carril de San Cecilio. The 1853 plan locates the hillside settlement above Campo del Príncipe. The medieval name survived. The edge between houses, gardens and open hillside remains uncertain.",
+          "audited_source_ids": [
+            "source.amgr-antequeruela-1849",
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-antequeruela-1849"
+        }
+      }
+    },
+    "quarter.axares": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The authors distinguish a suburb between the citadel and the Darro. Its approximate area follows the bank and enclosure. Individual property lines remain unknown.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.granada-casa-zafra",
+            "source.ujaen-water-route-2025",
+            "source.junta-carmen-negro-2005"
+          ],
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Which excavated parcels constrain the edge of settlement beside the Darro?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.horno-vidrio-espino",
+            "source.junta-horno-vidrio-2009",
+            "source.lara-axares-2017",
+            "source.monte-piedad-hornos"
+          ],
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.lara-axares-2017",
+          "question": "Which occupied plots and lanes can be placed above the Gloria terrace at mid-century?",
+          "extent_note": "Approximate residential sector. Monte de Piedad documents a separate workshop. The excavation at Espino and Horno del Vidrio identifies an earlier house.",
+          "finding": "Casa de Castril and the first phase of Gloria 5 anchor sixteenth-century housing on the river-side terraces.",
+          "finding_source_id": "source.lara-axares-2017"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated limits between the river bank, the suburb and the citadel."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which dated street or parcel descriptions refine the uphill limits?",
+          "extent_note": "Approximate occupied sector, extending to the right bank of the Darro.",
+          "finding": "In 1842 Calle Rosal de San Pedro passed from the parish of San Juan de los Reyes to San Pedro y San Pablo. The 1853 plan shows the Carrera del Darro, hillside blocks and both churches. The area locates the core of San Pedro in the former Axares sector. The river guides its southern edge. Its ends and uphill extent are approximate. The full parish boundary remains uncertain.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.junta-rosal-san-pedro"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853"
+        }
+      }
+    },
+    "quarter.garnata-al-yahud": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "uncertain",
+          "extent": "approved_geometry",
+          "finding": "The PGOM identifies the early settlement on the left bank. Vílchez maps one disputed extent for the Zirid period.",
+          "finding_source_id": "source.vilchez-elvira",
+          "audited_source_ids": [
+            "source.granada-pgom-urban-history",
+            "source.granada-realejo-jewish",
+            "source.junta-honda-realejo-2004",
+            "source.ujaen-water-route-2025",
+            "source.vilchez-elvira"
+          ],
+          "next_source_id": "source.vilchez-elvira",
+          "question": "Can eleventh-century evidence distinguish a settlement edge from the wider medina or establish occupation after 1066?",
+          "extent_note": "Published as an attributed reconstruction. The municipal itinerary and the Honda del Realejo excavation qualify its extent."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.granada-centre-plan",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Distinguish the settlement name from a spatially identified Jewish quarter."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the settlement name from a spatially identified Jewish quarter."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the settlement name from a spatially identified Jewish quarter."
+        }
+      }
+    },
+    "quarter.loma": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-centre-plan",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Separate the documented open field from the surrounding orchards and later plaza."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.garrido-alfareros-2024",
+            "source.granada-campo-principe",
+            "source.ugr-palacio-mendoza"
+          ],
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.ugr-palacio-mendoza",
+          "question": "Can a pre-hospital plan fix the sixteenth-century frontage ends or another side of the open field?",
+          "extent_note": "Probable frontage near the principal doorway. Later hospital work altered this elevation.",
+          "finding": "Mendoza acquired an existing house facing the public square in 1540.",
+          "finding_source_id": "source.ugr-palacio-mendoza"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate the documented open field from the surrounding orchards and later plaza."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate the documented open field from the surrounding orchards and later plaza."
+        }
+      }
+    },
+    "quarter.ramla": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Distinguish the quarter from the open market square and its street frontages."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.granada-bib-rambla-square",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Distinguish the quarter from the open market square and its street frontages."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the quarter from the open market square and its street frontages."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which dated street lists refine the district edges towards Trinidad and the Vega?",
+          "extent_note": "Approximate built blocks sharing the Mesones frontage.",
+          "finding": "The neighborhood took its name from the Magdalena parish on Mesones. It grew west from the earlier suburb towards the Augustinian convent and the convent of Gracia. The 1853 plan shows the built blocks west of Mesones. Calle Gracia links the neighborhood, and Calle Paz connects Alhóndiga with Verónica de la Magdalena. The polygon approximates the built core. Its edges towards Trinidad and the Vega and the full parish boundary remain uncertain.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.junta-paz-10"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853"
+        }
+      }
+    },
+    "religious.albaicin-great-mosque": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-salvador",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Separate the inherited mosque courtyard from the later collegiate church."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.agencia-salvador",
+            "source.granada-salvador",
+            "source.lindez-albaicin-plan"
+          ],
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.lindez-albaicin-plan",
+          "question": "Can a pre-restoration survey distinguish the 1550 arcade faces?",
+          "extent_note": "Probable open court only.",
+          "finding": "The former ablutions courtyard served as the Salvador atrium. The probable outline follows the open space between the surviving and restored galleries. Twentieth-century repairs leave the date of individual arches uncertain.",
+          "finding_source_id": "source.lindez-albaicin-plan"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate the inherited mosque courtyard from the later collegiate church."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate the inherited mosque courtyard from the later collegiate church."
+        }
+      }
+    },
+    "religious.cathedral-granada": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The archive records the site preparation and the 1523 foundation stone. The point locates the building works while worship continued in the former Great Mosque. The present façade and nave belong to several campaigns.",
+          "audited_source_ids": [
+            "source.ugr-renaissance-architecture",
+            "source.granada-cathedral",
+            "source.granada-archive-cathedral-1521"
+          ],
+          "candidate_variant_id": "c1550.religious.cathedral-granada",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.granada-archive-cathedral-1521",
+          "question": "Which walls belong to the dated building phase, and can their corners be registered?",
+          "finding_source_id": "source.granada-archive-cathedral-1521"
+        },
+        "c1800": {
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Which walls belong to the dated building phase, and can their corners be registered?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The radial apse is legible on the 1796 plan. The point marks its centre, also used to register the survey around Bib-Rambla.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which walls belong to the dated building phase, and can their corners be registered?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The radial apse is legible on the 1853 plan. The point marks its centre, also used to register the survey around Bib-Rambla.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853"
+          ]
+        }
+      }
+    },
+    "religious.madraza-yusufiyya": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The institution opened in 1349.",
+          "finding_source_id": "source.ugr-madraza",
+          "next_source_id": "source.ugr-madraza",
+          "question": "Keep the later institution distinct from any earlier occupation of the site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The Cabildo occupied the former madrasa after the transfer in 1501. An adjoining building housed the council chamber by 1513.",
+          "extent_note": "The site point identifies the former school. The surviving chapel anchors the site, but the eighteenth-century unified facade includes later work.",
+          "finding_source_id": "source.ugr-madraza",
+          "audited_source_ids": [
+            "source.ugr-madraza"
+          ],
+          "public_reference_source_id": "source.ugr-madraza",
+          "candidate_variant_id": "c1550.religious.madraza-yusufiyya",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.ugr-madraza",
+          "question": "Can a phased measured survey identify the outer walls of both the early council chamber and the former school?"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the dated building phase separately from the surviving parcel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify the dated building phase separately from the surviving parcel."
+        }
+      }
+    },
+    "religious.medina-great-mosque": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.ugr-aljama-mosque-2004",
+          "question": "Can a survey isolate foundations from before the roofed hall was extended in 1122–1123?",
+          "extent_note": "Secure site point within the former mosque site. The pre-extension hall edges remain unresolved.",
+          "finding": "Ibn al-Zubayr dates completion of the pulpit under the judge Ibn Tawba to June 1055. The point locates the mosque at the present Sagrario church. In 1122–1123 the roofed hall was extended towards the courtyard. The limits of the hall around 1100 remain uncertain.",
+          "finding_source_id": "source.ugr-aljama-mosque-2004",
+          "audited_source_ids": [
+            "source.ugr-aljama-mosque-2004"
+          ]
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The converted mosque continued in cathedral use while the new cathedral was under construction.",
+          "extent_note": "The 1507 sketch places the converted church, altars, courtyard and chapel in relation to one another. The Sagrario site point is approved. The intervening works and the later plan of 1705 need independent common survey points.",
+          "finding_source_id": "source.ugr-aljama-mosque-2004",
+          "audited_source_ids": [
+            "source.granada-sagrario",
+            "source.granada-cathedral",
+            "source.ugr-aljama-mosque-2004",
+            "source.espinar-plano-aljama-1507"
+          ],
+          "candidate_variant_id": "c1550.religious.medina-great-mosque",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.espinar-plano-aljama-1507",
+          "question": "Can an oriented survey tie the cistern and chapel to surviving wall alignments and separate completed works from proposals on the 1507 plan?"
+        },
+        "c1800": {
+          "existence": "replaced",
+          "extent": "phase_inapplicable",
+          "finding": "Replacement of the converted mosque by the Baroque Sagrario began in 1705.",
+          "finding_source_id": "source.ugr-aljama-mosque-2004",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Identify the successor church separately and look for any documented retained fabric."
+        },
+        "c1850": {
+          "existence": "replaced",
+          "extent": "phase_inapplicable",
+          "finding": "Replacement of the converted mosque by the Baroque Sagrario began in 1705.",
+          "finding_source_id": "source.ugr-aljama-mosque-2004",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Identify the successor church separately and look for any documented retained fabric."
+        }
+      }
+    },
+    "religious.royal-chapel": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The chapel history dates construction of the Gothic building to 1505–1517. The point distinguishes the burial chapel from the cathedral church next door.",
+          "audited_source_ids": [
+            "source.junta-granada-tourism-plan",
+            "source.royal-chapel-history"
+          ],
+          "candidate_variant_id": "c1550.religious.royal-chapel",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.royal-chapel-history",
+          "question": "Can the chapel outline be distinguished from the adjoining Lonja and cathedral?",
+          "finding_source_id": "source.royal-chapel-history"
+        },
+        "c1850": {
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Can the chapel outline be distinguished from the adjoining Lonja and cathedral?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Del Cid identifies this building as number 45 in her reading of the 1853 plan. The point locates the building identified in that key.",
+          "finding_source_id": "source.del-cid-cartografia",
+          "audited_source_ids": [
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "religious.salvador-collegiate": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.agencia-salvador",
+            "source.granada-salvador",
+            "source.lindez-albaicin-plan"
+          ],
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.lindez-albaicin-plan",
+          "question": "Can the pre-1565 additions and outer walls be registered independently?",
+          "extent_note": "Approximate central prayer-hall sector.",
+          "finding": "The collegiate church, founded in 1527 and confirmed in 1533, used the former prayer hall. The approximate area locates its central portion southeast of the courtyard. The extent of the early additions remains unknown. Work on the new chancel began in 1565, after this period.",
+          "finding_source_id": "source.agencia-salvador"
+        }
+      }
+    },
+    "religious.san-cristobal": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The church was enlarged between 1540 and 1559. Its location is better established than the extent of construction in 1550.",
+          "audited_source_ids": [
+            "source.granada-san-cristobal"
+          ],
+          "candidate_variant_id": "c1550.religious.san-cristobal",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.granada-san-cristobal",
+          "question": "Can the changing church and tower footprints be registered to a dated plan?",
+          "finding_source_id": "source.granada-san-cristobal"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.granada-san-cristobal"
+          ],
+          "next_source_id": "source.granada-san-cristobal",
+          "question": "Can the changing church and tower footprints be registered to a dated plan?",
+          "finding": "The 1804 earthquake affected the tower. The point locates the building within the documentary window. The tower profile after the earthquake remains open.",
+          "finding_source_id": "source.granada-san-cristobal"
+        },
+        "c1850": {
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Can the changing church and tower footprints be registered to a dated plan?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Del Cid identifies this building as number 15 in her reading of the 1853 plan. The point locates the building identified in that key.",
+          "finding_source_id": "source.del-cid-cartografia",
+          "audited_source_ids": [
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "religious.san-jeronimo": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The main cloister was completed in 1519. The probable outline follows its open court beside the church. The second cloister, completed in 1520, and the church had separate building histories.",
+          "audited_source_ids": [
+            "source.aguila-fuentes-2003",
+            "source.granada-san-jeronimo"
+          ],
+          "candidate_variant_id": "c1550.religious.san-jeronimo",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.aguila-fuentes-2003",
+          "question": "Which survey fixes the extent of the adjoining galleries around 1550?",
+          "extent_note": "Open court of the monastic cloister. The second cloister, completed in 1520, and the church had separate building histories.",
+          "finding_source_id": "source.aguila-fuentes-2003"
+        }
+      }
+    },
+    "religious.san-jose": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The freestanding minaret of the Morabitos mosque received a belfry around 1525. The surviving square base fixes the tower’s position. The adjoining church replaced the mosque between 1517 and 1525.",
+          "audited_source_ids": [
+            "source.agencia-san-jose",
+            "source.granada-san-jose"
+          ],
+          "candidate_variant_id": "c1550.religious.san-jose",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.agencia-san-jose",
+          "question": "Can the 1540–1549 choir addition be registered independently?",
+          "extent_note": "The surviving square base fixes the tower’s position.",
+          "finding_source_id": "source.agencia-san-jose"
+        }
+      }
+    },
+    "religious.san-juan-reyes": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The mosque consecrated in 1492 was demolished in 1520 to build the three-aisled church. The probable outline covers the western nave block. The minaret survived beside the chancel. Part of the street wall was rebuilt in the nineteenth century.",
+          "audited_source_ids": [
+            "source.granada-san-juan-reyes"
+          ],
+          "candidate_variant_id": "c1550.religious.san-juan-reyes",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.granada-san-juan-reyes",
+          "question": "Which survey fixes the street wall before the second doorway was formed?",
+          "extent_note": "The probable outline covers the western nave block.",
+          "finding_source_id": "source.granada-san-juan-reyes"
+        }
+      }
+    },
+    "religious.san-luis": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The single-nave church was completed in 1526 on the site of the Pureza mosque. The probable outline follows the interior of the nave and chancel documented by excavation. Side chapels were added in the eighteenth and nineteenth centuries.",
+          "audited_source_ids": [
+            "source.granada-san-luis",
+            "source.rodriguez-san-luis-2025"
+          ],
+          "candidate_variant_id": "c1550.religious.san-luis",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.rodriguez-san-luis-2025",
+          "question": "Which foundations can locate the earlier mosque independently?",
+          "extent_note": "The probable outline follows the interior of the nave and chancel documented by excavation.",
+          "finding_source_id": "source.rodriguez-san-luis-2025"
+        }
+      }
+    },
+    "religious.san-matias": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The municipal account dates the building works to 1533–1541. The point locates the church after the parish moved.",
+          "audited_source_ids": [
+            "source.granada-san-matias"
+          ],
+          "candidate_variant_id": "c1550.religious.san-matias",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.granada-san-matias",
+          "question": "Which dated plan locates the nave and chapels before later alterations?",
+          "finding_source_id": "source.granada-san-matias"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.granada-san-matias"
+          ],
+          "next_source_id": "source.granada-san-matias",
+          "question": "Which dated plan locates the nave and chapels before later alterations?",
+          "finding": "The municipal account dates the vaults that concealed the Mudéjar roof to the eighteenth century. The point identifies the church.",
+          "finding_source_id": "source.granada-san-matias"
+        },
+        "c1850": {
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which dated plan locates the nave and chapels before later alterations?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Del Cid identifies this building as number 74 in her reading of the 1853 plan. The point locates the building identified in that key.",
+          "finding_source_id": "source.del-cid-cartografia",
+          "audited_source_ids": [
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "religious.san-miguel-bajo": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The first campaign built the chancel and the two adjoining bays between 1528 and 1539. The approximate area covers the northern half. Work at the entrance end began in 1551. The exact junction between the campaigns remains uncertain.",
+          "audited_source_ids": [
+            "source.granada-san-miguel-bajo",
+            "source.ugr-urban-transformation"
+          ],
+          "candidate_variant_id": "c1550.religious.san-miguel-bajo",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.ugr-urban-transformation",
+          "question": "Can a measured plan fix the junction between the two building campaigns?",
+          "extent_note": "Parish chancel and two nave bays. The exact junction between the campaigns remains uncertain.",
+          "finding_source_id": "source.ugr-urban-transformation"
+        }
+      }
+    },
+    "religious.santa-cruz-real": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Work at Santo Domingo began in 1512. The nave block already stood when construction resumed in 1532. The probable outline follows it up to the crossing. The crossing dome and the great cloister belong to later campaigns.",
+          "audited_source_ids": [
+            "source.granada-santa-cruz-real",
+            "source.junta-santo-domingo-1992"
+          ],
+          "candidate_variant_id": "c1550.religious.santa-cruz-real",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.junta-santo-domingo-1992",
+          "question": "Can a phased survey locate the sixteenth-century cloister and novitiate?",
+          "extent_note": "Nave block of the Dominican convent church. The crossing dome and the great cloister belong to later campaigns.",
+          "finding_source_id": "source.junta-santo-domingo-1992"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "reference_point",
+          "audited_source_ids": [
+            "source.granada-santa-cruz-real"
+          ],
+          "public_reference_source_id": "source.granada-santa-cruz-real",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?"
+        }
+      }
+    },
+    "route.alhambra-arms-access": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.alhambra-arms-gate",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.alhambra-puerta-granadas-study",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        }
+      }
+    },
+    "route.darro-axis": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.tapia-san-juan-24",
+          "question": "Can a dated abutment, pavement or plan locate a length of approach before the changes to the riverbanks?",
+          "extent_note": "The point marks the approximate right-bank approach.",
+          "finding": "Morales Reyes places the Ibn Tawba bridge of Badis’s reign near present-day Plaza de Santa Ana. The point marks the approximate right-bank approach. Widening of the Carrera and changes to the river channel between 1600 and 1611 obscure the earlier path.",
+          "finding_source_id": "source.morales-santa-ana-2011",
+          "audited_source_ids": [
+            "source.morales-santa-ana-2011",
+            "source.tapia-san-juan-24"
+          ]
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.granada-carrera-darro",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can a street survey locate the parapet and the exact width of the approach?",
+          "extent_note": "The line approximates the street as far as the approach to the crossing.",
+          "finding": "Contreras shows the way upstream from Plaza Nueva along the right bank of the Darro. The Audiencia and Santa Ana identify the square and the first river crossing. The line approximates the street as far as the approach to the crossing. The parapet edge is indistinct in the reproduction.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "route.elvira-axis": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The Zirid inner gate opened onto zanaqat Ilbīra. Its immediate approach follows the foot of the hill.",
+          "finding_source_id": "source.vilchez-elvira",
+          "audited_source_ids": [
+            "source.granada-elvira-gate",
+            "source.vilchez-elvira"
+          ],
+          "next_source_id": "source.vilchez-elvira",
+          "question": "Where is the next excavated or independently dated street segment south of Loarte?",
+          "extent_note": "Probable approach to Loarte. The later outer arch and full Nasrid road are outside the trace."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The council undertook the widening of Calle Elvira in November 1548. The line follows the probable street axis from near the gate towards the lower town. Later construction of the Gran Vía changed street alignments. The width and progress of works on each block in 1550 remain uncertain.",
+          "candidate_variant_id": "c1550.route.elvira-axis",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.junta-western-wall-2006",
+          "question": "Which surveyed frontage fixes the street width or its southern continuation during the 1548 works?",
+          "extent_note": "Approach to the lower town. The width and progress of works on each block in 1550 remain uncertain.",
+          "finding_source_id": "source.junta-western-wall-2006",
+          "audited_source_ids": [
+            "source.junta-western-wall-2006"
+          ]
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can a measured frontage survey refine the intermediate bends?",
+          "extent_note": "The intermediate bends lie farther from the registration landmarks.",
+          "finding": "On the 1796 plan the street enters through Elvira Gate, bends along the foot of the hill and reaches the entrance to Plaza Nueva. The line approximates the centre of the street between the blocks. The intermediate bends lie farther from the registration landmarks.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        }
+      }
+    },
+    "route.molinos-sierra-axis": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.junta-hoteles-belen-2020",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.junta-hoteles-belen-2020",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        }
+      }
+    },
+    "route.zacatin-axis": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-centre-plan",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Distinguish the dated street alignment from later openings, coverings or changes in grade."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.porras-protocolos-1544-1551",
+          "question": "Which gate threshold or measured façade can locate the silversmith along this street?",
+          "extent_note": "The probable street axis runs from the opening at Bib-Rambla to the Tinte junction.",
+          "finding": "The deeds place a silversmith on the Zacatín beside an Alcaicería gate. Records from 1549–1550 also describe shops beside the Darro. The probable street axis runs from the opening at Bib-Rambla to the Tinte junction. The precise gate threshold remains uncertain.",
+          "finding_source_id": "source.porras-protocolos-1544-1551",
+          "audited_source_ids": [
+            "source.porras-protocolos-1544-1551",
+            "source.galera-zacatin-1999"
+          ]
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can a shop survey locate the entrances along this market frontage?",
+          "extent_note": "Individual shop widths remain uncertain.",
+          "finding": "The 1796 plan shows the street between the shops and the Darro. A side street leads to the Carbón crossing. The line follows the probable centreline along the Alcaicería frontage to the opening towards Bib-Rambla. Individual shop widths remain uncertain.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can a post-fire parcel survey locate the individual shop doors and widths on the Zacatín?",
+          "extent_note": "The probable centreline ends at that junction.",
+          "finding": "On the 1853 plan the Zacatín follows the rebuilt market frontage to the side street leading down to the Carbón bridge. The probable centreline ends at that junction. At 23 Reyes Católicos the excavation dates the vault to 1858.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.junta-darro-reyes-catolicos"
+          ]
+        }
+      }
+    },
+    "royal.alhambra": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The palatine city phase dates from the thirteenth century. The early gate study concerns a predecessor on the hill.",
+          "finding_source_id": "source.alhambra-history",
+          "audited_source_ids": [
+            "source.vilchez-bab-jandaq"
+          ],
+          "next_source_id": "source.alhambra-history",
+          "question": "Distinguish the early fortification from the later palatine enclosure."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The 1492–1495 accounts document the Los Picos bastion. Work on the palace of Charles V continued around 1550. The shared outline follows the surviving outer wall at city scale. Individual towers and alterations have their own phases.",
+          "extent_note": "Shared 1492 city-scale outline; period evidence concerns the complex.",
+          "finding_source_id": "source.alhambra-history",
+          "audited_source_ids": [
+            "source.alhambra-history",
+            "source.granada-puerta-granadas",
+            "source.alhambra-charles-v-palace",
+            "source.alhambra-arrabal-study-2022"
+          ],
+          "candidate_variant_id": "c1550.royal.alhambra",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.alhambra-history",
+          "question": "Which other artillery works have dated surveys that can refine the individual projecting defenses?"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Which tower, bastion and breach limits can be resolved on a local survey?",
+          "finding": "Dalmau shows the citadel in 1796. The shared outline follows the surviving outer wall at city scale. Individual towers and alterations have their own phases.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ],
+          "extent_note": "Shared 1492 city-scale outline; period evidence concerns the complex."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.lopez-bravo-paisaje-hidrico",
+            "source.amgr-cartografia-9-1853"
+          ],
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which tower, bastion and breach limits can be resolved on a local survey?",
+          "finding": "Contreras shows the citadel in 1853. The shared outline follows the surviving outer wall at city scale. Individual towers and alterations have their own phases.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "extent_note": "Shared 1492 city-scale outline; period evidence concerns the complex."
+        }
+      }
+    },
+    "royal.casa-castril": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.granada-casa-castril",
+            "source.museo-castril-folleto"
+          ],
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.museo-castril-folleto",
+          "question": "Which parts of the courtyard and rear ranges belong to the 1539 campaign?",
+          "extent_note": "Frente residencial en la Carrera del Darro",
+          "finding": "The Renaissance façade of 1539 faces the Carrera del Darro. The line follows its surviving frontage from the Zafra corner to the eastern return. The museum acquired the neighbouring Casa Latorre in 1962.",
+          "finding_source_id": "source.museo-castril-folleto"
+        }
+      }
+    },
+    "royal.casa-tiros": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.granada-casa-tiros",
+            "source.museo-tiros-folleto"
+          ],
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.museo-tiros-folleto",
+          "question": "Which rear ranges can be independently dated to the 1530s?",
+          "extent_note": "Torre residencial en Pavaneras",
+          "finding": "The museum dates the house to 1530–1535. The tower facing Pavaneras contains the entrance hall and, above it, the Cuadra Dorada. The probable outline follows this front block. The extent of the rear ranges around 1550 remains uncertain.",
+          "finding_source_id": "source.museo-tiros-folleto"
+        }
+      }
+    },
+    "royal.generalife": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The palatine estate developed under the Nasrids.",
+          "finding_source_id": "source.alhambra-generalife",
+          "next_source_id": "source.alhambra-generalife",
+          "question": "Keep this phase separate from any separately attested early site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.patronato-patio-acequia",
+            "source.ugr-generalife-christian-2017",
+            "source.mattei-huertas-generalife",
+            "source.alhambra-plan-director-landscape"
+          ],
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.mattei-huertas-generalife",
+          "question": "Which outer edges and internal terraces can be surveyed for this date?",
+          "extent_note": "Shared 1492 city-scale outline; period evidence concerns the complex.",
+          "finding": "The early governors maintained the palace and cultivated estate. The gallery of the Patio de la Acequia retains arches bearing the Catholic Monarchs’ emblems. The area approximates the palace core and historic cultivated land. Internal divisions and individual parcel edges varied.",
+          "finding_source_id": "source.mattei-huertas-generalife"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.mattei-huertas-generalife",
+          "question": "Which outer edges and internal terraces can be surveyed for this date?",
+          "extent_note": "Shared 1492 city-scale outline; period evidence concerns the complex.",
+          "finding": "The plan published in 1804 shows the Huerta Grande terraces with vegetation between growing levels. The area approximates the palace core and historic cultivated land. Internal divisions and individual parcel edges varied.",
+          "finding_source_id": "source.mattei-huertas-generalife",
+          "audited_source_ids": [
+            "source.mattei-huertas-generalife",
+            "source.alhambra-plan-director-landscape"
+          ]
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.mattei-huertas-generalife",
+          "question": "Which outer edges and internal terraces can be surveyed for this date?",
+          "extent_note": "Shared 1492 city-scale outline; period evidence concerns the complex.",
+          "finding": "In 1847 Salvador Amador surveyed the house and its three cultivated holdings. Parts of the terrace walls can be identified. The area approximates the palace core and historic cultivated land. Internal divisions and individual parcel edges varied.",
+          "finding_source_id": "source.mattei-huertas-generalife",
+          "audited_source_ids": [
+            "source.mattei-huertas-generalife",
+            "source.alhambra-plan-director-landscape"
+          ]
+        }
+      }
+    },
+    "royal.palace-charles-v": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Work on the courtyard foundations was under way in 1540. The point marks its centre while construction continued, before the palace appeared on the plans by Dalmau and Contreras.",
+          "audited_source_ids": [
+            "source.alhambra-charles-v-palace",
+            "source.alhambra-machuca-imperial-works"
+          ],
+          "candidate_variant_id": "c1550.royal.palace-charles-v",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.alhambra-charles-v-palace",
+          "question": "Which walls and roof bays were complete at the date of this representation?",
+          "finding_source_id": "source.alhambra-charles-v-palace"
+        },
+        "c1800": {
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Which walls and roof bays were complete at the date of this representation?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The 1796 plan distinguishes the palace block within the Alhambra. The polygon follows its approximate exterior. The drawing leaves the state of individual roofs open.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which walls and roof bays were complete at the date of this representation?",
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The 1853 plan distinguishes the palace block within the Alhambra. The polygon follows its approximate exterior. The drawing leaves the state of individual roofs open.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853"
+          ]
+        }
+      }
+    },
+    "site.horno-del-vidrio": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "reference_point",
+          "audited_source_ids": [
+            "source.horno-vidrio-espino",
+            "source.monte-piedad-hornos",
+            "source.junta-horno-vidrio-2009"
+          ],
+          "public_reference_source_id": "source.monte-piedad-hornos",
+          "next_source_id": "source.horno-vidrio-espino",
+          "question": "Which phase and spatial limits of this place does the dated association support?"
+        }
+      }
+    },
+    "site.placeta-escuelas-1": {
+      "origin": "additional_place",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "reference_point",
+          "finding": "The dated wall survives within the excavated parcel.",
+          "extent_note": "The 2011 report locates the plot on p. 9 and measures the exposure in elevation on p. 10. The 2025 monitoring figures document the parcel and standing fabric.",
+          "finding_source_id": "source.junta-placeta-escuelas-2011",
+          "audited_source_ids": [
+            "source.junta-placeta-escuelas-2011",
+            "source.placeta-escuelas-demolicion"
+          ],
+          "public_reference_source_id": "source.junta-placeta-escuelas-2011",
+          "next_source_id": "source.junta-placeta-escuelas-2011",
+          "question": "Can an oriented plan tie both ends of the measured 8.5 m exposure to identified parcel corners?"
+        }
+      }
+    },
+    "urban.albaicin": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-pepri-islamic-city",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Separate a documented quarter boundary from the changing hillside settlement."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.granada-san-jose",
+            "source.ugr-urban-transformation"
+          ],
+          "m10_5_decision": "deferred_sensitive_spatial_claim",
+          "next_source_id": "source.ugr-urban-transformation",
+          "question": "Can a dated parish boundary or street description locate an edge beyond these three churches?",
+          "extent_note": "Approximate occupied sector derived from dated institutional sites. Administrative limits remain open.",
+          "finding_source_id": "source.ugr-urban-transformation",
+          "finding": "San José (1525), San Juan de los Reyes and San Miguel Bajo locate three parish sites on the hillside. At San Miguel the chancel stood by 1539 and work on the west end began in 1551. The approximate area between the churches shows the scale of this cluster. Parish boundaries and the makeup of individual streets remain unknown."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Separate a documented quarter boundary from the changing hillside settlement."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which dated street or parcel descriptions refine the uphill limits?",
+          "extent_note": "Approximate occupied sector, extending to the right bank of the Darro.",
+          "finding": "On the 1853 Contreras plan the hillside rises from the Darro towards the Salvador, San Cristóbal and San Luis. Streets connect housing blocks, garden houses and cultivated land. The river locates the southern edge. The northern and eastern edges approximate the transition into cultivation, and the western edge towards Elvira is approximate.",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "finding_source_id": "source.amgr-cartografia-9-1853"
+        }
+      }
+    },
+    "urban.campo-principe": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.granada-campo-principe"
+          ],
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.granada-campo-principe",
+          "question": "Can the plaza frontages after the 1513 works be registered?",
+          "finding": "The municipal account places the new Castilian square on the former Campo de la Loma. The point falls within the present open space. A plan is still needed for the extent of the enlargement before 1550.",
+          "finding_source_id": "source.granada-campo-principe"
+        }
+      }
+    },
+    "urban.late-nasrid-extent": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "period_specific_model",
+          "extent": "phase_inapplicable",
+          "finding": "This polygon models urban occupation specifically at the end of Nasrid rule.",
+          "finding_source_id": "source.granada-pepri-islamic-city",
+          "next_source_id": "source.granada-pepri-islamic-city",
+          "question": "Which sources support an independent built-up extent at this stop?"
+        },
+        "c1550": {
+          "existence": "period_specific_model",
+          "extent": "phase_inapplicable",
+          "finding": "This polygon models urban occupation specifically at the end of Nasrid rule.",
+          "finding_source_id": "source.granada-pepri-islamic-city",
+          "next_source_id": "source.granada-pepri-islamic-city",
+          "question": "Which sources support an independent built-up extent at this stop?"
+        },
+        "c1800": {
+          "existence": "period_specific_model",
+          "extent": "phase_inapplicable",
+          "finding": "This polygon models urban occupation specifically at the end of Nasrid rule.",
+          "finding_source_id": "source.granada-pepri-islamic-city",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Which sources support an independent built-up extent at this stop?"
+        },
+        "c1850": {
+          "existence": "period_specific_model",
+          "extent": "phase_inapplicable",
+          "finding": "This polygon models urban occupation specifically at the end of Nasrid rule.",
+          "finding_source_id": "source.granada-pepri-islamic-city",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which sources support an independent built-up extent at this stop?"
+        }
+      }
+    },
+    "urban.lower-medina": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "This outline covers the western sector between the enclosure, citadel and river. The authors also show settlement across the Darro. This polygon covers the right bank alone.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.granada-pgom-urban-history",
+            "source.ujaen-water-route-2025"
+          ],
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates the edges of settlement on the opposite bank?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "audited_source_ids": [
+            "source.alhambra-corral-carbon",
+            "source.ugr-urban-transformation"
+          ],
+          "m10_5_decision": "deferred_sensitive_spatial_claim",
+          "next_source_id": "source.ugr-urban-transformation",
+          "question": "Which dated riverbank edges and bridge approaches can extend these two sectors?",
+          "extent_note": "Approximate occupied sector derived from dated institutional sites. Administrative limits remain open.",
+          "finding_source_id": "source.ugr-urban-transformation",
+          "finding": "On the right bank the former Great Mosque, city council, Royal Chapel and cathedral works locate the institutional centre. On the left bank the Corral del Carbón, San Matías (works of 1533–1541) and Pavaneras locate another centre. Both areas are approximate. The crossing and the outer limits of the lower town require separate evidence."
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Which adjoining blocks towards Elvira or west of Bib-Rambla belong to the same urban sector?",
+          "extent_note": "The approximate sector follows these blocks to the riverbank.",
+          "finding": "Dalmau places the cathedral, Bib-Rambla and the market blocks beside the Darro crossings. The approximate sector follows these blocks to the riverbank. Its extent towards Elvira and west of the square remains open.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.del-cid-cartografia",
+          "question": "Which dated street lists refine the district edges towards Trinidad and the Vega?",
+          "extent_note": "Approximate built blocks sharing the Mesones frontage.",
+          "finding": "In 1853 this approximate sector includes the university and Trinidad blocks, the cathedral, Bib-Rambla and the Alcaicería rebuilt after the 1843 fire. It reaches the Darro crossings and the Mesones frontage. Lower town is a descriptive atlas name. The edge towards La Magdalena follows the built frontages approximately. The northern limit is also uncertain.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "urban.plaza-bib-rambla": {
+      "origin": "additional_place",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-bib-rambla-square",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Register the plaza frontage before the next documented enlargement or rebuilding."
+        },
+        "c1492": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The original gate and excavated wall constrain the western limit of the Nasrid market square opposite the Alcaicería.",
+          "finding_source_id": "source.bibarrambla-12-excavation",
+          "audited_source_ids": [
+            "source.alhambra-bibarrambla-monumento", "source.barrios-bibarrambla-2017", "source.bibarrambla-12-excavation"
+          ],
+          "next_source_id": "source.barrios-bibarrambla-2017",
+          "question": "Can dated parcels establish the northern and southern ends before the demolition of houses?",
+          "extent_note": "Probable western edge only, c. 52 m. The alignment between excavated sites is inferred."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Works in 1516–1519 regularized the market square and its shopfronts. The expanded space was in place by 1526.",
+          "finding_source_id": "source.barrios-bibarrambla-2017",
+          "audited_source_ids": [
+            "source.granada-bib-rambla-square", "source.barrios-bibarrambla-2017", "source.bibarrambla-12-excavation", "source.bibarrambla-osuna-plan"
+          ],
+          "m10_5_decision": "deferred_analytical_geometry",
+          "next_source_id": "source.bibarrambla-12-excavation",
+          "question": "Can sixteenth-century plot deeds locate individual arcades and setbacks before the surviving drawing?",
+          "extent_note": "Approximate open-space polygon from the documented works and later Osuna drawing, tied to four street mouths."
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Dalmau names the square and depicts its open space and surrounding street fronts in 1796.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ],
+          "extent_note": "The hand-traced outline closes street mouths at the visible building fronts.",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Does the larger manuscript distinguish the projections and entrances along the square?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "extent_note": "Post-fire frontages on the 1853 sheet enclose the open square. Del Cid identifies the planting as a proposal.",
+          "finding": "The municipal account records damage to the square in the 1843 fire.",
+          "finding_source_id": "source.granada-bib-rambla-square",
+          "audited_source_ids": [
+            "source.granada-bib-rambla-square",
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ],
+          "public_reference_source_id": "source.granada-bib-rambla-square",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can a larger-scale alignment plan distinguish the individual street mouths?"
+        }
+      }
+    },
+    "walls.albaicin-north": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.granada-pepri-islamic-city",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Connect dated remains to the correct curtain before drawing a continuous line."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.granada-albaicin-nasrid-wall",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Connect dated remains to the correct curtain before drawing a continuous line."
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can a second independently located tower refine the bend and establish continuity beyond the break?",
+          "extent_note": "The approximate alignment ends before a break in the engraving.",
+          "finding": "Dalmau draws a curtain from Fajalauza to a bend between cultivated plots. The approximate alignment ends before a break in the engraving. The gate provides the local registration point.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Connect dated remains to the correct curtain before drawing a continuous line."
+        }
+      }
+    },
+    "walls.alcazaba-qadima-inner": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The municipal survey dates towers between Monaita and Las Pesas to the last Zirid reign. The 8.5 m exposure at Placeta is a separate observation.",
+          "finding_source_id": "source.granada-pgom-muralla-ziri",
+          "extent_note": "The approximate northern centerline ends at the two gate sites. The remainder of the c1492 circuit needs separate dating.",
+          "audited_source_ids": [
+            "source.granada-ziri-wall",
+            "source.granada-pgom-muralla-ziri",
+            "source.ujaen-water-route-2025",
+            "source.junta-monaita-wall-2000",
+            "source.junta-placeta-escuelas-2011",
+            "source.placeta-escuelas-demolicion"
+          ],
+          "next_source_id": "source.junta-monaita-wall-2000",
+          "question": "Which surveyed sections distinguish the parallel defenses and their construction phases near the gate?"
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.junta-monaita-wall-2000",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Date the surviving Monaita–Las Pesas sector separately from the remainder of the circuit."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Date the surviving Monaita–Las Pesas sector separately from the remainder of the circuit."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Date the surviving Monaita–Las Pesas sector separately from the remainder of the circuit."
+        }
+      }
+    },
+    "walls.alhambra-perimeter": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The mapped circuit represents the Nasrid palatine enclosure. The Sabika had earlier defenses.",
+          "finding_source_id": "source.alhambra-fortified-city-guide",
+          "next_source_id": "source.alhambra-fortified-city-guide",
+          "question": "Keep this phase separate from any separately attested early site."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Three probable curtain alignments are shown: one east of the Justice Gate and two between the Cabezas, Bruja and Capitán towers. Each trace stops at the adjoining tower fabric. The Planta Grande places the new cart opening around 1532. The height and repairs of each curtain in 1550 need further evidence.",
+          "candidate_variant_id": "c1550.walls.alhambra-perimeter",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.vilchez-foso-alhambra-2011",
+          "question": "Which dated building accounts or surveys identify repairs and widths along the remaining curtains?",
+          "extent_note": "Curtain walls between towers on the south slope. The height and repairs of each curtain in 1550 need further evidence.",
+          "finding_source_id": "source.vilchez-foso-alhambra-2011",
+          "audited_source_ids": [
+            "source.vilchez-foso-alhambra-2011"
+          ]
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify standing curtain sections separately from missing towers or later bastions."
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can a measured elevation identify masonry phases along the curtain?",
+          "extent_note": "The approximate alignment ends at that bend.",
+          "finding": "From the Justice Gate tower a curtain can be followed to a change in direction on Contreras’s plan. The approximate alignment ends at that bend. Wall thickness and individual repairs remain unresolved.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia"
+          ]
+        }
+      }
+    },
+    "walls.axares-inner": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "uncertain",
+          "extent": "approved_geometry",
+          "finding": "Excavated wall E-007 crossed the trench at Cuesta de la Victoria. The proposed late 11th- to early 12th-century construction could fall after 1100.",
+          "finding_source_id": "source.rull-victoria-axares-2006",
+          "audited_source_ids": [
+            "source.junta-carmen-negro-2005",
+            "source.rull-victoria-axares-2006"
+          ],
+          "next_source_id": "source.junta-carmen-negro-2005",
+          "question": "Can dated, surveyed remains at Chirimías or Candil establish another section?",
+          "extent_note": "Only the approximately positioned 2.5 m trench crossing is mapped. The Carmen del Negro excavation was outside the enclosure."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.junta-carmen-negro-2005",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Date the hillside curtain independently of the proposed edge of the Axares district."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Date the hillside curtain independently of the proposed edge of the Axares district."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Date the hillside curtain independently of the proposed edge of the Axares district."
+        }
+      }
+    },
+    "walls.mauror-realejo-inner": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.garrido-alfareros-2024",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Connect dated remains to the correct curtain before drawing a continuous line."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.junta-aguado-2009",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Connect dated remains to the correct curtain before drawing a continuous line."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Connect dated remains to the correct curtain before drawing a continuous line."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Connect dated remains to the correct curtain before drawing a continuous line."
+        }
+      }
+    },
+    "walls.medina-lower": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "uncertain",
+          "extent": "approved_geometry",
+          "finding": "Phase I identifies north–south cobble wall E-76 and adjoining tower E-38. The proposed 11th-century date relies on ceramics from the fills.",
+          "finding_source_id": "source.laurel-alta-boqueron",
+          "audited_source_ids": [
+            "source.laurel-alta-boqueron"
+          ],
+          "next_source_id": "source.laurel-alta-boqueron",
+          "question": "Does an adjoining plot expose a dated continuation of E-76 beyond the excavated parcel?",
+          "extent_note": "Figure 23 registers about 1.6 m south of E-38 to the modern parcel with probable positional confidence. The later rammed-earth phases are excluded."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.granada-centre-plan",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Tie dated excavated sections to the western or southern wall before joining them."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Tie dated excavated sections to the western or southern wall before joining them."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Tie dated excavated sections to the western or southern wall before joining them."
+        }
+      }
+    },
+    "water.acequia-arabuleila": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Where can a dated intake, branch or channel section independently verify this reach?",
+          "finding": "This reach follows the canal labelled Acequia Arabuleila in the southeastern part of the map. The figure supports the broad course and leaves individual banks unresolved.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.ujaen-water-route-2025"
+          ]
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-axares": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.tapia-san-juan-24",
+          "question": "Can dated hydraulic fabric fix the late-eleventh-century intake or a branch off this reach?",
+          "extent_note": "The approximate course follows the Axares hillside on the right bank of the Darro.",
+          "finding": "Martín Martín and colleagues date the canal to the late eleventh century. The approximate course follows the Axares hillside on the right bank of the Darro. The intake and branches in use around 1100 remain uncertain.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.tapia-san-juan-24",
+            "source.ujaen-water-route-2025"
+          ]
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.ugr-water-ordinances-2022",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-aynadamar": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Map 4 reconstructs supply from Alfacar for Zirid Granada. Trillo proposes an eleventh- to mid-thirteenth-century chronology for the organization of water distribution.",
+          "extent_note": "Only the incoming trunk visible on Map 4 down to its first depicted fork is traced. Its position is approximate.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.ujaen-water-route-2025",
+            "source.trillo-aynadamar-2012"
+          ],
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Can dated physical remains independently locate the fork or a further reach?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The ordinances regulated supply to the Albaicín. The municipal inventory identifies San Luis as a possible settling tank and Santa Isabel de los Abades as a cistern fed by the Fajalauza branch. The line approximates the corridor between the two along Calle San Luis. The buried conduit and its connection to the gate remain unlocated.",
+          "audited_source_ids": [
+            "source.agencia-aljibes-2022",
+            "source.junta-fajalauza-2008",
+            "source.ugr-water-ordinances-2022"
+          ],
+          "candidate_variant_id": "c1550.water.acequia-aynadamar",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.agencia-aljibes-2022",
+          "question": "Can excavation locate the conduit between the cisterns and its continuation to the gate?",
+          "extent_note": "Approximates the corridor between the two along calle san luis.",
+          "finding_source_id": "source.ugr-water-ordinances-2022"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-cadi": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The 1531 ordinances and a 1533 lease document irrigation with Cadí water. The line approximates the approach around Callejón de Vargas beside San Cecilio. Sixteenth-century records place the intake on the Genil. The weir site and the downstream connections remain uncertain.",
+          "audited_source_ids": [
+            "source.orihuela-garcia-water-2008",
+            "source.ugr-cadi-ordinances-2025"
+          ],
+          "candidate_variant_id": "c1550.water.acequia-cadi",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.orihuela-garcia-water-2008",
+          "question": "Can a dated survey fix the Genil weir, the buried Vargas alignment or the outlet towards the lower channels?",
+          "extent_note": "The line approximates the approach around Callejón de Vargas beside San Cecilio.",
+          "finding_source_id": "source.orihuela-garcia-water-2008"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-gorda": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates the channel beyond the traced reach?",
+          "finding": "The line follows the western reach labelled Acequia Gorda on Map 4. Its eastern endpoint marks the extent traced from the figure.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.ujaen-water-route-2025"
+          ]
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The Cenes inventory dates the Presa Real to the early sixteenth century and places the canal on the right bank of the Genil. The line follows the probable outlet from the intake. The form of the gates around 1550 and the positions of the urban dividers remain uncertain.",
+          "audited_source_ids": [
+            "source.cenes-pgou-presa-real",
+            "source.ugr-water-ordinances-2022"
+          ],
+          "candidate_variant_id": "c1550.water.acequia-gorda",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.cenes-pgou-presa-real",
+          "question": "Can a period survey locate the downstream dividers and distinguish the 1550 sluices from later works?",
+          "extent_note": "The line follows the probable outlet from the intake.",
+          "finding_source_id": "source.cenes-pgou-presa-real"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-real-alhambra": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "later_phase",
+          "extent": "phase_inapplicable",
+          "finding": "The Nasrid royal canal dates to the beginning of the emirate.",
+          "finding_source_id": "source.alhambra-real-acequia",
+          "next_source_id": "source.alhambra-real-acequia",
+          "question": "Distinguish any predecessor system from the royal canal."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Post-conquest regulation documents use and modification of the canal.",
+          "extent_note": "Two approximate axes are approved: the Generalife courtyard channel and the outer ditch crossing at the Torre del Agua. The continuous candidate includes unlocated links and an interior distribution channel.",
+          "finding_source_id": "source.alhambra-real-acequia-2023",
+          "audited_source_ids": [
+            "source.alhambra-real-acequia-2023",
+            "source.patronato-patio-acequia",
+            "source.vilchez-acueducto-2022"
+          ],
+          "candidate_variant_id": "c1550.water.acequia-real-alhambra",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.alhambra-real-acequia-2023",
+          "question": "Which survey locates the early modern bed between the courtyard and the crossing independently of modern diversions?"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-realejo": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Does the cited chronology place this specific feature after the early city, and is a predecessor separately identifiable?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "m10_5_decision": "content_ready_geometry_deferred",
+          "next_source_id": "source.ugr-water-ordinances-2022",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-romayla": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The ordinances place the branch supplying the archbishop’s houses and the Bib-Rambla cistern along the Zacatín. The line approximates the street reach beside the Alcaicería. Another branch served the Corral del Carbón. The fork and the connections to individual users remain unlocated.",
+          "candidate_variant_id": "c1550.water.acequia-romayla",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.ugr-water-ordinances-2022",
+          "question": "Which survey locates the Bib-Rambla cistern inlet or the separate fork towards the Corral del Carbón?",
+          "extent_note": "Approximates the street reach beside the alcaicería.",
+          "finding_source_id": "source.ugr-water-ordinances-2022",
+          "audited_source_ids": [
+            "source.galera-zacatin-1999",
+            "source.ugr-water-ordinances-2022"
+          ]
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.acequia-tarramonta": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1550": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "What dated evidence locates this place or establishes its transformation at this stop?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Identify dated intake, branch and endpoint positions before extending the channel."
+        }
+      }
+    },
+    "water.banuelo": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "uncertain",
+          "extent": "approved_geometry",
+          "finding": "The preserved building fixes the site. Zirid and later construction dates are both proposed.",
+          "finding_source_id": "source.lindez-banuelo",
+          "audited_source_ids": [
+            "source.alhambra-banuelo",
+            "source.lindez-banuelo"
+          ],
+          "next_source_id": "source.lindez-banuelo",
+          "question": "Does an independently dated construction phase place a particular room before 1101?",
+          "extent_note": "Secure location only. The proposed Almoravid date spans the period boundary."
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Records identify the baths and the 1509 repairs. The authors consider continued use until 1567 probable. The point locates the surviving rooms within the present parcel.",
+          "audited_source_ids": [
+            "source.csic-banuelo-2021"
+          ],
+          "candidate_variant_id": "c1550.water.banuelo",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.csic-banuelo-2021",
+          "question": "Which walls of the surviving rooms belong to the Morisco bathing phase?",
+          "finding_source_id": "source.csic-banuelo-2021"
+        },
+        "c1800": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Resolve the foundation chronology or the room plan for the relevant use of the bath."
+        },
+        "c1850": {
+          "existence": "open",
+          "extent": "no_dated_attestation",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Can this place or its successor be identified on the dated sheet, and which bounds are legible?",
+          "extent_note": "Resolve the foundation chronology or the room plan for the relevant use of the bath."
+        }
+      }
+    },
+    "water.darro": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The centreline follows the river drawn past Axares and the medina to the Genil. The bends are approximate and the historical width is unresolved.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.granada-tableros-cadi",
+            "source.ujaen-water-route-2025"
+          ],
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Can the historical banks be located independently of the reconstructed centreline?"
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "In 1549 Siloé inspected the right bank between the Plaza Nueva arch and Gallinería Bridge. In 1550 the merchants were in dispute over the wall below their shops. The line approximates the channel and continues to the Carbón crossing. The survey describes the proposed wall.",
+          "audited_source_ids": [
+            "source.galera-zacatin-1999",
+            "source.ugr-water-ordinances-2022"
+          ],
+          "candidate_variant_id": "c1550.water.darro",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.galera-zacatin-1999",
+          "question": "Can excavation or a contemporary measured plan fix the bank faces beside the shops?",
+          "extent_note": "Public geometry limited to the locally anchored channel reach.",
+          "finding_source_id": "source.galera-zacatin-1999"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The engraving shows the open Darro beside the Zacatín and crossings over the water.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ],
+          "extent_note": "Two centerlines represent about 127 m of visible channel upstream of the Puente del Carbón.",
+          "next_source_id": "source.amgr-cartografia-3-1796",
+          "question": "Which open reaches farther downstream can be aligned to independent controls?"
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "extent_note": "Continuous valley-to-Genil axis with dated covered sections and approximate portals.",
+          "finding": "In 1853 the Darro flowed openly through the valley and along the Carrera del Darro. Purple marks passages beneath Plaza Nueva, the Zacatín crossings and the Puerta Real vault, extended in 1850. Contreras still shows open water between crossings near the Carmen. The vault at 23 Reyes Católicos dates to 1858. Below Puerta Real the river continued to the Genil. The valley axis and present underground course guide the approximate alignment. Vault portals and the confluence are estimated.",
+          "finding_source_id": "source.junta-darro-reyes-catolicos",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.del-cid-cartografia",
+            "source.garcia-perez-darro-2013",
+            "source.junta-darro-reyes-catolicos"
+          ],
+          "public_reference_source_id": "source.junta-darro-reyes-catolicos",
+          "next_source_id": "source.garcia-perez-darro-2013",
+          "question": "Which local controls fix each portal and the 1853 mouth?"
+        }
+      }
+    },
+    "water.genil": {
+      "origin": "c1492_reconstruction",
+      "periods": {
+        "c1100": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.ujaen-water-route-2025",
+          "question": "Which local bank or bridge controls improve the reach at the confluence?",
+          "finding": "The trace follows the Genil on either side of the Darro confluence as reconstructed in Map 4. It represents a generalized channel axis.",
+          "finding_source_id": "source.ujaen-water-route-2025",
+          "audited_source_ids": [
+            "source.ujaen-water-route-2025"
+          ]
+        },
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "The ordinances confirmed in 1538 and printed in 1552 document use of the Genil’s water. The stone bridge fixes the river crossing near the mouth of the Darro. The line approximates the reach between them. The 1550 banks and exact position of the river mouth remain uncertain.",
+          "audited_source_ids": [
+            "source.junta-puente-genil-2006",
+            "source.ugr-cadi-ordinances-2025",
+            "source.ugr-water-ordinances-2022"
+          ],
+          "candidate_variant_id": "c1550.water.genil",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.junta-puente-genil-2006",
+          "question": "Can a sixteenth-century plan fix the mouth or extend the reach up or downstream?",
+          "extent_note": "Public geometry limited to the locally anchored channel reach.",
+          "finding_source_id": "source.junta-puente-genil-2006"
+        },
+        "c1800": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.dalmau-ribera-1796",
+          "question": "Which local bank or bridge controls improve the reach at the confluence?",
+          "finding": "The line follows the approximate centre of the Genil on the 1796 plan either side of the confluence. Alignment is less precise outside the city centre. Channel widths and bank boundaries remain open.",
+          "finding_source_id": "source.dalmau-ribera-1796",
+          "audited_source_ids": [
+            "source.dalmau-ribera-1796"
+          ]
+        },
+        "c1850": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "next_source_id": "source.amgr-cartografia-9-1853",
+          "question": "Which locally registered nineteenth-century sheets resolve the peripheral bends and the position of the Darro mouth?",
+          "finding": "Contreras shows the Genil between Puente Verde and Puente del Genil, near the mouth of the Darro. Both bridges anchor the 1853 plan to the urban channel. Upstream and out into the Vega the line extends the corridor using the modern hydrographic reference. The outlying bends, exact position of the confluence and banks in 1853 remain uncertain.",
+          "finding_source_id": "source.amgr-cartografia-9-1853",
+          "audited_source_ids": [
+            "source.amgr-cartografia-9-1853",
+            "source.junta-puente-genil-2006"
+          ],
+          "extent_note": "Two-bridge registration through the city; approximate DERA reference outside the locally controlled reach."
+        }
+      }
+    },
+    "water.pilar-carlos-v": {
+      "origin": "additional_place",
+      "periods": {
+        "c1550": {
+          "existence": "attested",
+          "extent": "approved_geometry",
+          "finding": "Machuca designed the fountain in 1545 and Niccolò da Corte received the commission. The probable basin footprint uses its measured dimensions of 11.20 × 1.70 m beside the esplanade wall. Alonso de Mena restored the sculpture in 1624.",
+          "audited_source_ids": [
+            "source.aguila-fuentes-2003",
+            "source.alhambra-machuca-imperial-works",
+            "source.jimenez-tienza-pilar-2004"
+          ],
+          "candidate_variant_id": "c1550.water.pilar-carlos-v",
+          "candidate_audit_status": "in_review",
+          "m10_5_decision": "internal_candidate",
+          "next_source_id": "source.aguila-fuentes-2003",
+          "question": "Can a sixteenth-century plan verify the original basin edges against the measured trough?",
+          "extent_note": "Watering trough below the Justice Gate. Can a sixteenth-century plan verify the original basin edges against the measured trough?",
+          "finding_source_id": "source.aguila-fuentes-2003"
+        }
+      }
+    }
+  }
+}

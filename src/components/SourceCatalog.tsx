@@ -84,7 +84,8 @@ export default function SourceCatalog({ periodId, locale, sourceId, onSelectPlac
     requestedRecord.current.open = true
     requestedRecord.current.querySelector('summary')?.focus()
   }, [sourceId])
-  const [allPeriods, setAllPeriods] = useState(false)
+  const [allPeriods, setAllPeriods] = useState(() => Boolean(sourceId &&
+    !browseSources(periodId, '').some(record => record.source.id === sourceId)))
   const [query, setQuery] = useState('')
   const results = useMemo(() => browseSources(allPeriods ? null : periodId, query), [allPeriods, periodId, query])
   const en = locale === 'en'

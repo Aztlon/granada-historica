@@ -42,7 +42,9 @@ import {
 
 import { auditSpatialRelationships } from '../src/data/spatialAudit'
 import { periodRegistrySchema } from '../src/data/periodSchema'
-import { buildSourceIndexes, validateMapReferences } from './place-period-sources'
+import { buildSourceIndexes, getSourceCoverage, validateMapReferences } from './place-period-sources'
+import { publicPeriodStateSchema } from '../src/data/publicPeriodSchema'
+import { indexPublicPeriods } from '../src/data/publicPeriodIndex'
 
 const repositoryRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -218,7 +220,7 @@ async function validate() {
         errors.push(`  - Entidad duplicada en el triaje c. 1550: ${entry.feature_id}`)
       }
       triagedFeatureIds.add(entry.feature_id)
-      if (!featureIds.has(entry.feature_id)) {
+      if (!featureIds.has(entry.feature_id) && !periodMappedIds.has(entry.feature_id)) {
         errors.push(`  - El triaje c. 1550 referencia una entidad inexistente: ${entry.feature_id}`)
       }
       if (entry.research_status === 'ready_for_review' && entry.source_refs.length === 0) {
@@ -1085,6 +1087,8 @@ async function validate() {
 
   errors.push(...auditSpatialRelationships(features).map((error) => `  - ${error}`))
 
+  const states = publicPeriodStateSchema.array().parse(await readJson('data/periods/public-states.json'))
+  const periodMappedIds = new Set(states.filter(state => state.state === 'mapped').map(state => state.place_id))
   const gazetteerResult = gazetteerSchema.safeParse(await readJson('data/gazetteer.json'))
   if (!gazetteerResult.success) {
     errors.push(formatIssues('data/gazetteer.json', gazetteerResult.error.issues))
@@ -1097,7 +1101,7 @@ async function validate() {
       gazetteerIds.add(entry.id)
 
       if (entry.feature_id) {
-        if (!featureIds.has(entry.feature_id)) {
+        if (!featureIds.has(entry.feature_id) && !periodMappedIds.has(entry.feature_id)) {
           errors.push(`  - ${entry.id} enlaza una entidad inexistente: ${entry.feature_id}`)
         }
         if (mappedFeatureIds.has(entry.feature_id)) {
@@ -1177,7 +1181,25 @@ async function validate() {
   }
 
   const auditResult = geometryAuditSchema.safeParse(await readJson('data/geometry-audit.json'))
-  const indexes = buildSourceIndexes()
+  const coverage = getSourceCoverage()
+  const indexes = buildSourceIndexes(coverage)
+  const verified = new Set(auditResult.success ? auditResult.data.filter(a => a.status === 'verified').map(a => a.feature_id) : [])
+  const baseline = features.filter(f => verified.has(f.id) && f.properties.publication_status === 'publishable')
+  indexPublicPeriods(states, new Map(baseline.map(f => [f.id, f.geometry])), 'c1492')
+  for (const state of states) {
+    if (!coverage.placeNames.has(state.place_id)) errors.push(`Unknown stable place ID: ${state.place_id}`)
+    const stop = periods.find(p => p.id === state.period_id && (p.status === 'published' || p.source_access === 'public'))
+    if (!stop) errors.push(`Unknown public period: ${state.period_id}`)
+    if (state.state === 'absent' && stop?.located_sites?.some(site => site.place_id === state.place_id))
+      errors.push(`A mapped site is marked absent: ${state.place_id}/${state.period_id}`)
+    for (const citation of state.citations) {
+      const associations = indexes.catalog[citation.source_id] ?? []
+      // A foundation or demolition in another period can establish absence at this stop.
+      if (!associations.some(a => a.places.some(p => p.id === state.place_id)
+        && (state.state === 'absent' || a.stop_ids.includes(state.period_id))))
+        errors.push(`Missing source association: ${citation.source_id} for ${state.place_id}/${state.period_id}`)
+    }
+  }
   if (!auditResult.success) {
     errors.push(formatIssues('data/geometry-audit.json', auditResult.error.issues))
   } else {
@@ -1189,7 +1211,7 @@ async function validate() {
       }
       auditedFeatureIds.add(entry.feature_id)
 
-      if (!featureIds.has(entry.feature_id)) {
+      if (!featureIds.has(entry.feature_id) && !periodMappedIds.has(entry.feature_id)) {
         errors.push(`  - La revisión geométrica referencia una entidad inexistente: ${entry.feature_id}`)
       }
       for (const sourceId of entry.geometry_source_refs) {

@@ -2,6 +2,7 @@ import { historicalFeatureCollection } from './historicalData'
 import { defaultPeriodId, publicPeriods } from './periods'
 import { mapPath, parseAppRoute } from './pilot'
 import { featureIdSchema } from './schema'
+import { publicPeriodData } from './publicPeriodsData'
 
 export const placePeriodSources = new Map(Object.entries(__PLACE_PERIOD_SOURCES__))
 const mappedPlaces = new Set(historicalFeatureCollection.features.map(feature => feature.id))
@@ -12,7 +13,7 @@ export function readMapNavigation(url: URL, internal: boolean) {
   const period = publicPeriods.find(stop => stop.id === requested)?.id ?? defaultPeriodId
   const candidate = url.searchParams.get('feature')
     ?? (period !== defaultPeriodId ? route.place?.primary_feature_id : null)
-  const featureId = candidate && (mappedPlaces.has(candidate) || placePeriodSources.has(candidate)
+  const featureId = candidate && (mappedPlaces.has(candidate) || publicPeriodData.names.has(candidate) || placePeriodSources.has(candidate)
     || (internal && featureIdSchema.safeParse(candidate).success)) ? candidate : null
   return { route, period, featureId }
 }

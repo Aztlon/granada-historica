@@ -1,0 +1,1220 @@
+{
+  "cameras": {
+    "city": {
+      "center": [
+        -3.5926,
+        37.1774
+      ],
+      "zoom": 14.15
+    },
+    "neighborhood": {
+      "center": [
+        -3.5989,
+        37.1756
+      ],
+      "zoom": 16
+    }
+  },
+  "stops": {
+    "c1100": [
+      {
+        "id": "bridge.cadi",
+        "name": "Puerta de los Tableros · estribo del Darro",
+        "type": "Point",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.elvira",
+        "name": "Puerta de Elvira · acceso zirí",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.monaita",
+        "name": "Puerta Monaita",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "quarter.alcazaba-qadima",
+        "name": "Alcazaba de Granada · recinto zirí",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.axares",
+        "name": "Barrio de Axares · ladera del Darro",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.garnata-al-yahud",
+        "name": "Garnata al-Yahud · sector propuesto",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "disputed"
+      },
+      {
+        "id": "route.darro-axis",
+        "name": "Acceso del Darro · paso de Ibn Tawba",
+        "type": "Point",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "route.elvira-axis",
+        "name": "Calle Elvira · acceso a la medina",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "site.placeta-escuelas-1",
+        "name": "Muralla de la Placeta de las Escuelas, 1",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.lower-medina",
+        "name": "Medina de Granada · sector occidental",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.alcazaba-qadima-inner",
+        "name": "Muralla zirí de Monaita a Las Pesas",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.axares-inner",
+        "name": "Muralla de Axares · Cuesta de la Victoria",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.medina-lower",
+        "name": "Muralla de la medina baja · Laurel Alta del Boquerón",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "water.acequia-arabuleila",
+        "name": "Acequia Arabuleila · tramo oriental",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-axares",
+        "name": "Acequia de Axares · ladera del Darro",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-aynadamar",
+        "name": "Acequia de Aynadamar · llegada a la ciudad zirí",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-gorda",
+        "name": "Acequia Gorda · tramo de la vega",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.banuelo",
+        "name": "Baño del Nogal · fundación discutida",
+        "type": "Point",
+        "theme": "water_infrastructure",
+        "confidence": "secure"
+      },
+      {
+        "id": "water.darro",
+        "name": "Río Darro · cauce de la ciudad zirí",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.genil",
+        "name": "Río Genil · confluencia zirí",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      }
+    ],
+    "c1492": [
+      {
+        "id": "bridge.cadi",
+        "name": "Puerta de los Tableros / Puente del Cadí",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      },
+      {
+        "id": "bridge.carbon",
+        "name": "Puente del Carbón",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      },
+      {
+        "id": "burial.fajjarin-assal",
+        "name": "Necrópolis de Bab al-Fajjarin y al-Assal",
+        "type": "Polygon",
+        "theme": "burial_other",
+        "confidence": "approximate"
+      },
+      {
+        "id": "civic.maristan",
+        "name": "Maristán",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "secure"
+      },
+      {
+        "id": "commerce.alcaiceria",
+        "name": "Alcaicería",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "approximate"
+      },
+      {
+        "id": "commerce.corral-carbon",
+        "name": "Corral del Carbón",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.alfajjarin",
+        "name": "Puerta de los Alfareros",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.alhambra-arms",
+        "name": "Puerta de las Armas",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.alhambra-arrabal",
+        "name": "Puerta del Arrabal",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.alhambra-justice",
+        "name": "Puerta de la Justicia",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.alhambra-seven-floors",
+        "name": "Puerta de los Siete Suelos",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.bib-rambla",
+        "name": "Puerta de Bibarrambla",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.elvira",
+        "name": "Puerta de Elvira",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.fajalauza",
+        "name": "Puerta de Fajalauza",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.guadix",
+        "name": "Puerta de Guadix",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.mawrur",
+        "name": "Puerta del Mauror",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.molinos",
+        "name": "Puerta de la Loma o de los Molinos",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.monaita",
+        "name": "Puerta Monaita",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "gate.pescado",
+        "name": "Puerta del Pescado",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.albayyazin",
+        "name": "Arrabal del Albaicín / al-Bayyazin",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.alcazaba-qadima",
+        "name": "Alcazaba Qadima",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.alfajjarin",
+        "name": "Arrabal de los Alfareros",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.antequeruela",
+        "name": "Antequeruela",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.axares",
+        "name": "Axares",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.garnata-al-yahud",
+        "name": "Garnata al-Yahud",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.loma",
+        "name": "Arrabal de la Loma",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.ramla",
+        "name": "Arrabal del Arenal / la Rambla",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "religious.albaicin-great-mosque",
+        "name": "Mezquita Mayor del Albaicín",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "secure"
+      },
+      {
+        "id": "religious.madraza-yusufiyya",
+        "name": "Madraza Yusufiyya",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "secure"
+      },
+      {
+        "id": "religious.medina-great-mosque",
+        "name": "Mezquita Mayor de la medina",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "secure"
+      },
+      {
+        "id": "route.alhambra-arms-access",
+        "name": "Acceso urbano a la Puerta de las Armas",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "route.darro-axis",
+        "name": "Eje urbano del Darro",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "route.elvira-axis",
+        "name": "Eje de Elvira",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "route.molinos-sierra-axis",
+        "name": "Camino de los Molinos y la sierra",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "route.zacatin-axis",
+        "name": "Eje del Zacatín",
+        "type": "LineString",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "royal.alhambra",
+        "name": "Alhambra",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "probable"
+      },
+      {
+        "id": "royal.generalife",
+        "name": "Generalife",
+        "type": "MultiPolygon",
+        "theme": "royal_elite",
+        "confidence": "probable"
+      },
+      {
+        "id": "site.horno-del-vidrio",
+        "name": "Horno del Vidrio y Monte de Piedad",
+        "type": "Point",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.albaicin",
+        "name": "Albaicín nazarí",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.late-nasrid-extent",
+        "name": "Extensión urbana tardonazarí",
+        "type": "MultiPolygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.lower-medina",
+        "name": "Medina baja",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.plaza-bib-rambla",
+        "name": "Plaza de Bib-Rambla · lado de la muralla",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "walls.albaicin-north",
+        "name": "Cerca septentrional del Albaicín",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.alcazaba-qadima-inner",
+        "name": "Cerca interior de la Alcazaba Qadima",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.alhambra-perimeter",
+        "name": "Muralla de la Alhambra",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "walls.axares-inner",
+        "name": "Cerca interior de Axares",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.mauror-realejo-inner",
+        "name": "Cerca interior del Mauror y el Realejo",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.medina-lower",
+        "name": "Cerca exterior de la ciudad baja",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-arabuleila",
+        "name": "Acequia Arabuleila",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-axares",
+        "name": "Acequia de Axares",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-aynadamar",
+        "name": "Acequia de Aynadamar",
+        "type": "MultiLineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-cadi",
+        "name": "Acequia del Cadí",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-gorda",
+        "name": "Acequia Gorda",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-real-alhambra",
+        "name": "Acequia Real de la Alhambra",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-realejo",
+        "name": "Ramal del Realejo",
+        "type": "MultiLineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-romayla",
+        "name": "Acequia de Romayla",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-tarramonta",
+        "name": "Acequia Tarramonta",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.banuelo",
+        "name": "El Bañuelo",
+        "type": "Polygon",
+        "theme": "water_infrastructure",
+        "confidence": "secure"
+      },
+      {
+        "id": "water.darro",
+        "name": "Río Darro",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      },
+      {
+        "id": "water.genil",
+        "name": "Río Genil",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      }
+    ],
+    "c1550": [
+      {
+        "id": "bridge.carbon",
+        "name": "Puente del Carbón · paso a la alhóndiga",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      },
+      {
+        "id": "civic.hospital-real",
+        "name": "Hospital Real · Patio de la Capilla",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "civic.lonja-mercaderes",
+        "name": "Lonja de Mercaderes · galería de Oficios",
+        "type": "LineString",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "civic.maristan",
+        "name": "Maristán · patio de la Casa de la Moneda",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "civic.real-chancilleria",
+        "name": "Real Chancillería · patio de la Audiencia",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "civic.university-curia",
+        "name": "Universidad y Colegio de Santa Cruz · patio",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "commerce.alcaiceria",
+        "name": "Alcaicería · tiendas de la seda",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "commerce.corral-carbon",
+        "name": "Antigua Alhóndiga Nueva · patio de comedias",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.alhambra-arms",
+        "name": "Puerta de las Armas · paso de la torre",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.alhambra-arrabal",
+        "name": "Puerta del Arrabal · umbral interior",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.alhambra-justice",
+        "name": "Puerta de la Justicia · torre de entrada",
+        "type": "Polygon",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.alhambra-seven-floors",
+        "name": "Puerta de Siete Suelos · acceso desde la medina",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.bib-rambla",
+        "name": "Puerta de Bibarrambla",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.elvira",
+        "name": "Puerta de Elvira · puerta fortificada",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.fajalauza",
+        "name": "Puerta de Fajalauza · acceso de los alfareros",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.monaita",
+        "name": "Puerta Monaita · umbral exterior",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.puerta-granadas",
+        "name": "Puerta de las Granadas · cimentación",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "secure"
+      },
+      {
+        "id": "quarter.alfajjarin",
+        "name": "Realejo · solares alfareros",
+        "type": "MultiPolygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.axares",
+        "name": "Axares · casas de Zafra y Gloria",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "quarter.loma",
+        "name": "Campo de la Loma · frente de los Mendoza",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.albaicin-great-mosque",
+        "name": "Antigua aljama del Albaicín · patio",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.cathedral-granada",
+        "name": "Nueva catedral · solar en obras",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.madraza-yusufiyya",
+        "name": "Cabildo de Granada (antigua Madraza)",
+        "type": "Point",
+        "theme": "commerce_civic",
+        "confidence": "secure"
+      },
+      {
+        "id": "religious.medina-great-mosque",
+        "name": "Iglesia Mayor · antigua mezquita aljama",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "secure"
+      },
+      {
+        "id": "religious.royal-chapel",
+        "name": "Capilla Real",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.salvador-collegiate",
+        "name": "Colegiata del Salvador · oratorio reutilizado",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "approximate"
+      },
+      {
+        "id": "religious.san-cristobal",
+        "name": "San Cristóbal",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-jeronimo",
+        "name": "San Jerónimo · patio del claustro mayor",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-jose",
+        "name": "San José · alminar y campanario",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "secure"
+      },
+      {
+        "id": "religious.san-juan-reyes",
+        "name": "San Juan de los Reyes · cuerpo de tres naves",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-luis",
+        "name": "San Luis · nave y capilla mayor",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-matias",
+        "name": "San Matías",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-miguel-bajo",
+        "name": "San Miguel Bajo · cabecera y primeros tramos",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "approximate"
+      },
+      {
+        "id": "religious.santa-cruz-real",
+        "name": "Santa Cruz la Real · nave de Santo Domingo",
+        "type": "Polygon",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "route.elvira-axis",
+        "name": "Calle Elvira · eje del ensanche",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "route.zacatin-axis",
+        "name": "Zacatín · acceso de los plateros",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "royal.alhambra",
+        "name": "Alhambra · recinto de la Casa Real",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "approximate"
+      },
+      {
+        "id": "royal.casa-castril",
+        "name": "Casa de Castril · fachada de 1539",
+        "type": "LineString",
+        "theme": "royal_elite",
+        "confidence": "secure"
+      },
+      {
+        "id": "royal.casa-tiros",
+        "name": "Casa de los Tiros · torre de Pavaneras",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "probable"
+      },
+      {
+        "id": "royal.generalife",
+        "name": "Generalife · Patio de la Acequia",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "probable"
+      },
+      {
+        "id": "royal.palace-charles-v",
+        "name": "Palacio de Carlos V · patio en obras",
+        "type": "Point",
+        "theme": "royal_elite",
+        "confidence": "probable"
+      },
+      {
+        "id": "site.horno-del-vidrio",
+        "name": "Horno del Vidrio y Monte de Piedad",
+        "type": "Point",
+        "theme": "commerce_civic",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.albaicin",
+        "name": "Albaicín · ladera de las parroquias",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.campo-principe",
+        "name": "Campo del Príncipe · plaza del Realejo",
+        "type": "Point",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "urban.lower-medina",
+        "name": "Ciudad baja · catedral y San Matías",
+        "type": "MultiPolygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.plaza-bib-rambla",
+        "name": "Plaza de Bib-Rambla · plaza ampliada",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "walls.alhambra-perimeter",
+        "name": "Muralla de la Alhambra · lienzos meridionales",
+        "type": "MultiLineString",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "water.acequia-aynadamar",
+        "name": "Acequia de Aynadamar · ramal de San Luis",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-cadi",
+        "name": "Acequia del Cadí · llegada a San Cecilio",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-gorda",
+        "name": "Acequia Gorda · toma de la Presa Real",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      },
+      {
+        "id": "water.acequia-real-alhambra",
+        "name": "Acequia Real · Generalife y Torre del Agua",
+        "type": "MultiLineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.acequia-romayla",
+        "name": "Acequia de Romayla · ramal del Zacatín",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.banuelo",
+        "name": "Baño del Nogal",
+        "type": "Point",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      },
+      {
+        "id": "water.darro",
+        "name": "Río Darro · ribera del Zacatín",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.genil",
+        "name": "Río Genil · puente de piedra y confluencia",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.pilar-carlos-v",
+        "name": "Pilar de Carlos V · pila de la Explanada",
+        "type": "Polygon",
+        "theme": "water_infrastructure",
+        "confidence": "probable"
+      }
+    ],
+    "c1800": [
+      {
+        "id": "bridge.carbon",
+        "name": "Puente del Carbón",
+        "type": "Point",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "commerce.alcaiceria",
+        "name": "Alcaicería · manzanas junto a Bib-Rambla",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.bib-rambla",
+        "name": "Puerta de Bibarrambla",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.elvira",
+        "name": "Puerta de Elvira · arco exterior",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.molinos",
+        "name": "Puerta de los Molinos · acceso por las Vistillas",
+        "type": "LineString",
+        "theme": "walls_gates",
+        "confidence": "approximate"
+      },
+      {
+        "id": "religious.cathedral-granada",
+        "name": "Catedral de Granada",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "secure"
+      },
+      {
+        "id": "religious.san-cristobal",
+        "name": "San Cristóbal",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-matias",
+        "name": "San Matías",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "route.elvira-axis",
+        "name": "Calle de Elvira · de la puerta a Plaza Nueva",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "route.zacatin-axis",
+        "name": "Zacatín · calle de la Alcaicería",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "royal.alhambra",
+        "name": "Alhambra · recinto de 1796",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "approximate"
+      },
+      {
+        "id": "royal.palace-charles-v",
+        "name": "Palacio de Carlos V",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.plaza-bib-rambla",
+        "name": "Plaza de Bib-Rambla",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.darro",
+        "name": "Río Darro · tramos junto al Zacatín",
+        "type": "MultiLineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.genil",
+        "name": "Río Genil · cauce de 1796",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      }
+    ],
+    "c1850": [
+      {
+        "id": "bridge.carbon",
+        "name": "Puente del Carbón",
+        "type": "Point",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "civic.hospital-real",
+        "name": "Hospital Real",
+        "type": "Point",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "civic.lonja-mercaderes",
+        "name": "Lonja",
+        "type": "Point",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "civic.maristan",
+        "name": "Maristán · crujía sur tras el derribo",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "probable"
+      },
+      {
+        "id": "commerce.alcaiceria",
+        "name": "Alcaicería reconstruida · sector de Bib-Rambla",
+        "type": "Polygon",
+        "theme": "commerce_civic",
+        "confidence": "approximate"
+      },
+      {
+        "id": "gate.bib-rambla",
+        "name": "Puerta de Bibarrambla",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "gate.elvira",
+        "name": "Puerta de Elvira",
+        "type": "Point",
+        "theme": "walls_gates",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.cathedral-granada",
+        "name": "Catedral de Granada",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "secure"
+      },
+      {
+        "id": "religious.royal-chapel",
+        "name": "Capilla Real",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-cristobal",
+        "name": "San Cristóbal",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.san-matias",
+        "name": "San Matías",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "probable"
+      },
+      {
+        "id": "religious.santa-cruz-real",
+        "name": "Convento de Santa Cruz la Real",
+        "type": "Point",
+        "theme": "religion_learning",
+        "confidence": "approximate"
+      },
+      {
+        "id": "route.darro-axis",
+        "name": "Carrera del Darro · acceso desde Plaza Nueva",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "route.zacatin-axis",
+        "name": "Zacatín · acceso al puente del Carbón",
+        "type": "LineString",
+        "theme": "urban_structure",
+        "confidence": "probable"
+      },
+      {
+        "id": "royal.alhambra",
+        "name": "Alhambra · recinto de 1853",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "approximate"
+      },
+      {
+        "id": "royal.palace-charles-v",
+        "name": "Palacio de Carlos V",
+        "type": "Polygon",
+        "theme": "royal_elite",
+        "confidence": "approximate"
+      },
+      {
+        "id": "urban.plaza-bib-rambla",
+        "name": "Plaza de Bib-Rambla",
+        "type": "Polygon",
+        "theme": "urban_structure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.darro",
+        "name": "Río Darro · Zacatín y plaza del Carmen",
+        "type": "MultiLineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      },
+      {
+        "id": "water.genil",
+        "name": "Río Genil · cauce de 1853",
+        "type": "LineString",
+        "theme": "water_infrastructure",
+        "confidence": "approximate"
+      }
+    ]
+  }
+}
