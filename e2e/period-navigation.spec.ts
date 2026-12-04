@@ -24,6 +24,28 @@ for (const layer of ['points', 'lines', 'areas']) {
   }
 }
 
+test('selects El Zenete on the 1492 map and shows its approximate boundaries', async ({ page, hasTouch }) => {
+  await useLocalBasemap(page)
+  await page.goto('?feature=quarter.zenete&period=c1492&lang=es')
+  const drawer = page.getByRole('dialog', { name: 'El Zenete', exact: true })
+  await expect(drawer.getByText(/^Barrio histórico.*hoy parte del Albaicín Bajo/)).toBeVisible()
+  await expect(drawer.getByText(/Los cierres hacia la Alhacaba y la Calderería son aproximados/)).toBeVisible()
+  await expect(page.locator('.map-status')).toHaveCount(0)
+  await drawer.getByRole('button', { name: 'Cerrar el panel informativo' }).click()
+  const canvas = page.locator('.maplibregl-canvas')
+  const bounds = await canvas.boundingBox()
+  if (!bounds) throw new Error('Missing atlas map')
+  // The fit centers the polygon in the part of the map left clear of the drawer.
+  const mobile = await page.evaluate(() => matchMedia('(max-width: 720px)').matches)
+  const position = {
+    x: (bounds.width - (mobile ? 0 : 340)) / 2,
+    y: (bounds.height - (mobile ? 170 : 0)) / 2,
+  }
+  if (hasTouch) await canvas.tap({ position })
+  else await canvas.click({ position })
+  await expect(drawer.getByRole('combobox', { name: 'Periodo de este lugar' })).toHaveValue('c1492')
+})
+
 test('restores a place, its sources and its coverage gaps across reload and history', async ({ page }) => {
   await page.goto('?feature=bridge.cadi&lang=es&ref=pilot#atlas')
   const chooser = page.getByRole('combobox', { name: 'Periodo de este lugar' })

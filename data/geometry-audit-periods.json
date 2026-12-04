@@ -584,6 +584,21 @@
   },
   {
     "period_id": "c1492",
+    "feature_id": "quarter.zenete",
+    "status": "verified",
+    "reviewed_on": "2026-12-04",
+    "geometry_source_refs": [
+      "source.seco-cenete-1966",
+      "source.junta-western-wall-2006",
+      "source.junta-molino-san-andres-2005",
+      "source.granada-pepri-islamic-city",
+      "source.openstreetmap"
+    ],
+    "check_method": "Se contrasta la descripción de Seco de Lucena con la intervención de Elvira, el sondeo de Molino de la Corteza de San Andrés y el viario de OpenStreetMap. El polígono comparte el borde alto con Qadima y queda dentro de la envolvente de la Medina baja, sin solapar los recintos vecinos.",
+    "notes": "La escritura de 1449 acredita el barrio. La referencia de fachada en Elvira y los cierres hacia Alhacaba y Calderería son aproximados. El cierre septentrional usa el encuentro reconstruido entre la Puerta de Elvira y Monaita."
+  },
+  {
+    "period_id": "c1492",
     "feature_id": "quarter.albayyazin",
     "status": "verified",
     "reviewed_on": "2026-09-23",

@@ -44,25 +44,31 @@
       "inventory_status": "mapped",
       "name_attestation": {
         "status": "contemporary_documentary",
-        "attested_name": "Zenete",
-        "date_note": "Descripción de Mármol, siglo XVI.",
-        "note": "Arrabal bajo la Alcazaba.",
+        "attested_name": "Sened",
+        "date_note": "Escritura granadina del 17 de diciembre de 1449; Zenet en los habices de comienzos del siglo XVI.",
+        "note": "Barrio de ladera bajo la Alcazaba Qadima.",
         "source_refs": [
           "source.seco-cenete-1966"
         ]
       },
       "survival": {
         "status": "landscape_continuity",
-        "note": "Permanece el eje de la calle del Zenete."
+        "note": "La calle Zenete conserva el nombre del barrio, hoy parte del Albaicín Bajo."
       },
       "parent_ids": [
         "urban.albaicin"
       ],
-      "related_ids": [],
-      "source_refs": [
-        "source.seco-cenete-1966"
+      "related_ids": [
+        "quarter.alcazaba-qadima",
+        "urban.lower-medina",
+        "route.elvira-axis"
       ],
-      "notes": "La envolvente sitúa el núcleo de la ladera."
+      "source_refs": [
+        "source.seco-cenete-1966",
+        "source.junta-western-wall-2006",
+        "source.junta-molino-san-andres-2005"
+      ],
+      "notes": "La extensión reconstruida en 1492 pertenece a la medina. Los cierres hacia la Alhacaba y la Calderería son aproximados."
     },
     {
       "id": "quarter.fajalauza",

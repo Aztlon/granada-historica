@@ -688,6 +688,15 @@
       "notes": "Revisar topónimo, límites y persistencia como unidad reconocible en la ciudad morisca."
     },
     {
+      "feature_id": "quarter.zenete",
+      "priority": "defer",
+      "research_status": "ready_for_review",
+      "expected_change": "altered",
+      "geometry_action": "reconstruct_variant",
+      "source_refs": ["source.seco-cenete-1966"],
+      "notes": "Fuera del corte interno M10.5. El estado público de c. 1550 conserva su propia envolvente aproximada, basada en los habices y el eje de la calle del Zenete."
+    },
+    {
       "feature_id": "quarter.garnata-al-yahud",
       "priority": "high",
       "research_status": "not_started",

@@ -254,6 +254,17 @@
       "associations": [
         {
           "role": "area",
+          "stop_ids": ["c1492"],
+          "historical_basis": [1449, "medieval_granada"],
+          "represented_dates": "1449 y testimonios de comienzos del siglo XVI",
+          "place_ids": ["quarter.zenete"],
+          "geographic_scope": "Ladera del Zenete entre la Alcazaba Qadima y Elvira",
+          "supports": "La escritura nombra el Sened y su mezquita. Los habices y la reconstrucción topográfica sitúan el eje del barrio entre el Aljibe de Cuevas y el callejón del Sauco.",
+          "locator": "pp. 45, 47 y 49, escritura del 17 de diciembre de 1449 y Libro de los Habices",
+          "uncertainty": "La documentación confirma el barrio y sus referencias, con un perímetro aproximado."
+        },
+        {
+          "role": "area",
           "stop_ids": [
             "c1550"
           ],
@@ -1967,9 +1978,36 @@
         }
       ]
     },
+    "source.junta-molino-san-andres-2005": {
+      "status": "audited",
+      "associations": [
+        {
+          "role": "area",
+          "stop_ids": ["c1492"],
+          "historical_basis": ["medieval_granada"],
+          "represented_dates": "Época nazarí",
+          "place_ids": ["quarter.zenete"],
+          "geographic_scope": "Molino de la Corteza de San Andrés, 9",
+          "supports": "El sondeo del antiguo Zenete documenta el patio de una posible casa nazarí.",
+          "locator": "PDF p. 1, sector A, segunda fase y foto 2",
+          "uncertainty": "La intervención documenta un solar. La extensión del barrio se apoya en otras fuentes."
+        }
+      ]
+    },
     "source.junta-western-wall-2006": {
       "status": "audited",
       "associations": [
+        {
+          "role": "area",
+          "stop_ids": ["c1492"],
+          "historical_basis": ["medieval_granada"],
+          "represented_dates": "Granada islámica",
+          "place_ids": ["quarter.zenete"],
+          "geographic_scope": "Ladera del Zenete",
+          "supports": "Sitúa el Zenete entre la cerca de la Alcazaba Cadima, la calle Elvira, la cuesta de Alhacaba y la Calderería.",
+          "locator": "p. 1830, descripción del barrio del Zenete",
+          "uncertainty": "Describe los corredores que enmarcan el barrio. Su unión en ambos extremos es aproximada."
+        },
         {
           "role": "area",
           "stop_ids": [

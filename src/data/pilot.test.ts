@@ -44,7 +44,8 @@ describe('M7 pilot route', () => {
   })
 
   it('contains complete English pilot translations', () => {
-    expect(Object.keys(englishFeatureTranslations)).toHaveLength(6)
+    const pilotFeatureIds = pilotRoute.stops.flatMap(stop => [stop.primary_feature_id, ...stop.related_feature_ids])
+    expect(Object.keys(englishFeatureTranslations)).toEqual(expect.arrayContaining([...new Set(pilotFeatureIds)]))
   })
 
   it('calculates the nearest stop locally', () => {

@@ -2792,6 +2792,215 @@
     },
     {
       "type": "Feature",
+      "id": "quarter.zenete",
+      "properties": {
+        "id": "quarter.zenete",
+        "name": "El Zenete",
+        "historical_name": "Sened",
+        "modern_name": "Albaicín Bajo (ladera del Zenete)",
+        "aliases": [
+          "Cenete",
+          "Zenet",
+          "Arrabal del Zenete"
+        ],
+        "modern_search_terms": [
+          "Albaicín Bajo",
+          "Bajo Albaicín",
+          "Calle Zenete",
+          "Calle Elvira",
+          "Cruz de Quirós",
+          "Carril de la Lona",
+          "Cuesta de la Alhacaba",
+          "Calderería"
+        ],
+        "category": "urban_structure",
+        "subtype": "historical_quarter",
+        "period": {
+          "from_year": null,
+          "to_year": null,
+          "from_precision": "unknown",
+          "to_precision": "unknown",
+          "note": "El topónimo Sened está documentado en una escritura de 1449 y pervive como Zenet en los habices de comienzos del siglo XVI."
+        },
+        "present_c1492": "secure",
+        "confidence": {
+          "location": "approximate",
+          "time": "secure"
+        },
+        "evidence_basis": [
+          "documentary",
+          "archaeology",
+          "toponymy",
+          "scholarly_reconstruction"
+        ],
+        "summary": "Barrio de la ladera occidental, bajo la Alcazaba Qadima y por encima de la calle Elvira.",
+        "context_1492": "Una escritura granadina de 1449 sitúa una propiedad cerca de la mezquita del Sened. En la parte baja de la ladera, una excavación en Molino de la Corteza de San Andrés documentó el patio de una posible casa nazarí.",
+        "after_1492": "Los habices de comienzos del siglo XVI recogen la forma Zenet y vinculan a uno de sus vecinos con la calle Elvira.",
+        "today": "La ladera forma parte del actual Albaicín Bajo. La calle Zenete conserva el nombre del barrio.",
+        "evidence_note": "El borde alto sigue la cerca reconstruida de la Alcazaba Qadima bajo el Carril de la Lona y Cruz de Quirós. El borde bajo se aproxima a la fachada de ladera de la calle Elvira. Los cierres hacia la Alhacaba y la Calderería son aproximados. El sector representa la extensión del barrio, con independencia de la densidad de su caserío.",
+        "geometry_method": "reconstructed_from_multiple_sources",
+        "geometry_source_refs": [
+          "source.seco-cenete-1966",
+          "source.junta-western-wall-2006",
+          "source.junta-molino-san-andres-2005",
+          "source.granada-pepri-islamic-city",
+          "source.openstreetmap"
+        ],
+        "citations": [
+          {
+            "source_id": "source.seco-cenete-1966",
+            "locator": "pp. 45, 47 y 49, escritura del 17 de diciembre de 1449 y Libro de los Habices",
+            "supports": "Documenta el nombre Sened en 1449, su descenso desde el Carril de la Lona hasta Elvira y la calle principal entre el Aljibe de Cuevas y el callejón del Sauco."
+          },
+          {
+            "source_id": "source.junta-western-wall-2006",
+            "locator": "p. 1830, descripción del barrio del Zenete",
+            "supports": "Sitúa el barrio entre la cerca de la Alcazaba Cadima, la calle Elvira, la cuesta de la Alhacaba y la Calderería."
+          },
+          {
+            "source_id": "source.junta-molino-san-andres-2005",
+            "locator": "PDF p. 1, sector A, segunda fase y foto 2",
+            "supports": "Identifica el solar con el antiguo Zenete, dentro de la medina, y documenta estructuras de época nazarí."
+          },
+          {
+            "source_id": "source.granada-pepri-islamic-city",
+            "locator": "Memoria urbana, pp. 63–64 y 88, recintos y eje de Elvira",
+            "supports": "Aporta el contexto cartográfico de la cerca de la Alcazaba Qadima y el eje de Elvira en la medina."
+          },
+          {
+            "source_id": "source.openstreetmap",
+            "locator": "Calle Elvira (669904988), Cuesta Alhacaba (409476268), Calle Zenete (60085885 y 876564580) y Calderería Nueva (6065752)",
+            "supports": "Alineaciones actuales para situar las referencias viarias; los cierres del barrio son interpretativos."
+          }
+        ],
+        "publication_status": "publishable"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.5975658,
+              37.1820543
+            ],
+            [
+              -3.5994918,
+              37.1821936
+            ],
+            [
+              -3.59934,
+              37.18212
+            ],
+            [
+              -3.5993,
+              37.18195
+            ],
+            [
+              -3.59919,
+              37.1818
+            ],
+            [
+              -3.59908,
+              37.18149
+            ],
+            [
+              -3.59903,
+              37.18128
+            ],
+            [
+              -3.59898,
+              37.18093
+            ],
+            [
+              -3.59902,
+              37.18039
+            ],
+            [
+              -3.59895,
+              37.18005
+            ],
+            [
+              -3.59886,
+              37.17978
+            ],
+            [
+              -3.59874,
+              37.1795
+            ],
+            [
+              -3.59851,
+              37.179
+            ],
+            [
+              -3.59837,
+              37.1788
+            ],
+            [
+              -3.59809,
+              37.1785
+            ],
+            [
+              -3.59793,
+              37.17833
+            ],
+            [
+              -3.59778,
+              37.17806
+            ],
+            [
+              -3.59757,
+              37.17772
+            ],
+            [
+              -3.59717,
+              37.17783
+            ],
+            [
+              -3.59685,
+              37.1779
+            ],
+            [
+              -3.59665,
+              37.17798
+            ],
+            [
+              -3.59674,
+              37.17816
+            ],
+            [
+              -3.5962925,
+              37.1782738
+            ],
+            [
+              -3.5970345,
+              37.1787728
+            ],
+            [
+              -3.5974805,
+              37.1792352
+            ],
+            [
+              -3.5977196,
+              37.1798952
+            ],
+            [
+              -3.5978224,
+              37.1804939
+            ],
+            [
+              -3.5976883,
+              37.1812049
+            ],
+            [
+              -3.5975658,
+              37.1820543
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "quarter.garnata-al-yahud",
       "properties": {
         "id": "quarter.garnata-al-yahud",

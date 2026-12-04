@@ -31,7 +31,7 @@ describe('multi-period research contracts', () => {
   it('validates the complete initial c. 1550 inventory', () => {
     const inventory = c1550ResearchInventorySchema.parse(c1550InventoryJson)
 
-    expect(inventory.existing_entity_triage).toHaveLength(58)
+    expect(inventory.existing_entity_triage).toHaveLength(59)
     expect(inventory.candidate_entities).toHaveLength(23)
     expect(inventory.change_themes).toHaveLength(6)
   })

@@ -7,15 +7,15 @@ import {
 } from './entityPresentation'
 
 describe('entity presentation registries', () => {
-  it('covers the 58 public and 17 research-only information sheets without overlap', () => {
+  it('covers the 59 public and 17 research-only information sheets without overlap', () => {
     const publicRegistry = entityPresentationRegistrySchema.parse(publicRegistryJson)
     const researchRegistry = entityPresentationRegistrySchema.parse(researchRegistryJson)
     const publicIds = new Set(publicRegistry.presentations.map(({ entity_id }) => entity_id))
     const researchIds = new Set(researchRegistry.presentations.map(({ entity_id }) => entity_id))
 
-    expect(publicRegistry.presentations).toHaveLength(58)
+    expect(publicRegistry.presentations).toHaveLength(59)
     expect(researchRegistry.presentations).toHaveLength(17)
-    expect(publicIds.size).toBe(58)
+    expect(publicIds.size).toBe(59)
     expect(researchIds.size).toBe(17)
     expect([...researchIds].filter((id) => publicIds.has(id))).toEqual([])
   })

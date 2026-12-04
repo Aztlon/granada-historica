@@ -1,5 +1,25 @@
 {
   "features": {
+    "quarter.zenete": {
+      "name": "El Zenete",
+      "historical_name": "Sened",
+      "modern_name": "Lower Albaicín (Zenete hillside)",
+      "aliases": ["Cenete", "Zenet", "Zenete district"],
+      "modern_search_terms": ["Albaicín Bajo", "Bajo Albaicín", "Lower Albaicín", "Calle Zenete", "Calle Elvira", "Cruz de Quirós", "Carril de la Lona", "Cuesta de la Alhacaba", "Calderería"],
+      "period_note": "A deed from 1449 names Sened. The name appears as Zenet in early sixteenth-century endowment records.",
+      "summary": "Neighborhood on the western hillside below the Alcazaba Qadima and above Calle Elvira.",
+      "context_1492": "A Granada deed from 1449 places a property near the mosque in Sened. Farther down the slope, an excavation at Molino de la Corteza de San Andrés uncovered the courtyard of a possible Nasrid house.",
+      "after_1492": "Early sixteenth-century endowment records use the name Zenet and associate one of its residents with Calle Elvira.",
+      "today": "The hillside forms part of today's lower Albaicín. Calle Zenete preserves the neighborhood's name.",
+      "evidence_note": "The uphill edge follows the reconstructed enclosure of the Alcazaba Qadima below Carril de la Lona and Cruz de Quirós. The downhill edge approximates the uphill frontage of Calle Elvira. The edges near Alhacaba and Calderería are approximate. The polygon shows the neighborhood's extent, which included areas of different building density.",
+      "citation_supports": [
+        "Documents the name Sened in 1449, the slope from Carril de la Lona to Elvira, and the main street from Aljibe de Cuevas to Callejón del Sauco.",
+        "Places the neighborhood between the Alcazaba Qadima enclosure, Calle Elvira, Cuesta de la Alhacaba, and Calderería.",
+        "Identifies the plot as part of historic Zenete in the medina and records Nasrid structures.",
+        "Provides cartographic context for the Alcazaba Qadima enclosure and Calle Elvira in the medina.",
+        "Modern street alignments help locate the landmarks. The ends of the polygon are approximate."
+      ]
+    },
     "gate.bib-rambla": {
       "name": "Bibarrambla Gate",
       "historical_name": "Bab al-Ramla",
